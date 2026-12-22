@@ -35,7 +35,7 @@ export function Path() {
       for (const b of blocks.sort((a, b) => view.depth(...a.at) - view.depth(...b.at))) {
         const repo = Number.isInteger(b.t) ? b.t : null, passed = b.t <= walked + 0.05
         if (repo === null) view.box(...b.at, 0, 0.4, 0.55, passed ? [242, 238, 230] : [70, 63, 54])
-        else for (let y = 0; y < tall(repo); y += 0.95) view.box(...b.at, y, y + 0.78, 1.9, repo === at ? [255, 75, 31] : passed ? [242, 238, 230] : [92, 83, 70])
+        else for (let y = 0; y < (passed && repo !== at ? 0.9 : tall(repo)); y += 0.95) view.box(...b.at, y, y + 0.78, 1.9, repo === at ? [255, 75, 31] : passed ? [242, 238, 230] : [92, 83, 70])
       }
       if (Math.abs(goal - walked) > 0.004) wake()
     }
@@ -51,15 +51,15 @@ export function Path() {
       <div className="walk-view"><canvas ref={canvas} aria-hidden="true" /></div>
       <div className="walk-text">
         <h2 id="walk-h">Fourteen public projects, in order</h2>
-        <p>Each tower is one repository. Taller towers were worked on for longer. Checked on {show(checkedAt)}.</p>
+        <p>Each tower is one repository. Taller towers have more time between their first day and their last change. Checked on {show(checkedAt)}.</p>
         <ol ref={list}>
           {repos.map((r, i) => (
             <li key={r.name} className={i === now ? 'is-now' : ''}>
               <p>{show(r.created)}</p>
-              <h3><a href={r.url} rel="noreferrer">{r.name.replaceAll('-', ' ')}</a></h3>
+              <h3>{r.name.replaceAll('-', ' ')}</h3>
               <p>{r.about}</p>
               <p>{r.languages.join(', ')}. {days[i] ? `Last change after ${days[i]} ${days[i] === 1 ? 'day' : 'days'}.` : 'Last change on the same day.'}</p>
-              <p className="note">Closest skill: {SKILLS.find((s) => s.id === r.skill)!.name}</p>
+              <p><a href={r.url} rel="noreferrer" aria-label={`Open ${r.name} on GitHub`}>Open on GitHub</a>, closest skill: {SKILLS.find((s) => s.id === r.skill)!.name}</p>
             </li>
           ))}
         </ol>

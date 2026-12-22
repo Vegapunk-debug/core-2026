@@ -18,7 +18,7 @@
       "repo": "ai-multi-modal-agent",
       "url": "https://github.com/Vegapunk-debug/ai-multi-modal-agent",
       "kind": "Take-home assignment, solo",
-      "why": "Real-time voice, evaluation and latency are uncommon in student portfolios.",
+      "why": "It covers real-time voice, evaluation and response time in one project.",
       "evidence": [
         "30 test functions, some run with several inputs",
         "A golden set for checking the answer grader",

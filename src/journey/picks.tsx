@@ -7,8 +7,9 @@ export function Picks() {
       <div className="thirds">
         {portfolio.picks.map((p) => (
           <div key={p.repo}>
-            <p className="pick"><a href={p.url} rel="noreferrer">{p.repo.replaceAll('-', ' ')}</a></p>
+            <p className="pick">{p.repo.replaceAll('-', ' ')}</p>
             <p>{p.kind}. {p.why}</p>
+            <p><a href={p.url} rel="noreferrer" aria-label={`Open ${p.repo} on GitHub`}>Open on GitHub</a></p>
             <h3>What the repository shows</h3>
             <ul className="bullets">{p.evidence.map((e) => <li key={e}>{e}</li>)}</ul>
           </div>

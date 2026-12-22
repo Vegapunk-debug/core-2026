@@ -8,7 +8,6 @@
 .walk li.is-now { border-color: var(--signal); }
 .walk li h3 { font: 800 clamp(2rem, 4.6vw, 4.6rem)/0.94 'Anybody Variable', sans-serif; font-variation-settings: 'wdth' 84; letter-spacing: -0.04em; overflow-wrap: anywhere; transition: font-variation-settings 0.4s; }
 .walk li.is-now h3 { font-variation-settings: 'wdth' 112; }
-.walk li h3 a { text-decoration-thickness: 3px; text-underline-offset: 0.12em; }
 @media (max-width: 860px) {
   .sheet .walk { grid-template-columns: minmax(0, 1fr); gap: 0; }
   .walk-view { grid-column: 1; grid-row: 1; height: 46vh; top: 3.9rem; margin: 0 -1rem; background: var(--ink); z-index: 1; }
