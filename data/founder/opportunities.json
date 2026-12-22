@@ -131,5 +131,20 @@
       "november-job-cuts"
     ],
     "trend": "ai-job-cuts"
+  },
+  {
+    "id": "work-proof",
+    "name": "Proof of who did the work",
+    "user": "Students applying for a first job",
+    "problem": "A polished project no longer shows whether the student understands it.",
+    "today": "Certificates, or long interviews.",
+    "smallest": "A five-minute recorded walk through a project, with questions based on its code.",
+    "firstStep": "Ask three people who hire what would make them trust a student's project.",
+    "fails": "Employers may not want one more thing to watch.",
+    "evidence": [
+      "november-job-cuts",
+      "navier-stokes-dispute"
+    ],
+    "trend": "ai-job-cuts"
   }
 ]
