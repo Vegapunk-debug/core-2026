@@ -25,7 +25,8 @@ varying float vTop, vDigit, vHeat, vDown;
 float tileShare() { float d = aMeta.y * 0.45; return smoothstep(d, d + 0.55, uMix); }
 
 mat3 tileTurn(float t) {
-  float moved = smoothstep(3.0, 12.0, distance(aPlaceA.xyz, aPlaceB.xyz)) * step(0.35, aMeta.z);
+  // All or nothing: part of a turn would leave the tile tilted when it lands.
+  float moved = step(7.0, distance(aPlaceA.xyz, aPlaceB.xyz)) * step(0.35, aMeta.z);
   float r = mix(aTurn.x, aTurn.z, t) * 1.5707963 + moved * t * 6.2831853;
   float y = mix(aTurn.y, aTurn.w, t);
   float cr = cos(r), sr = sin(r), cy = cos(y), sy = sin(y);
