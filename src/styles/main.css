@@ -20,8 +20,8 @@ h3 { font-size: 1.0625rem; font-weight: 650; }
 .note { font-size: 0.9rem; }
 
 @view-transition { navigation: auto; }
-.sheet main { padding: 9rem clamp(1rem, 4vw, 3rem) 4rem; display: grid; gap: 1.4rem; }
-.sheet main > * { min-width: 0; }
+.sheet .body { padding: 9rem clamp(1rem, 4vw, 3rem) 4rem; display: grid; gap: 1.4rem; }
+.sheet .body > * { min-width: 0; }
 .sheet h1 { font-size: clamp(2.1rem, 4.5vw, 3.6rem); max-width: 18ch; }
 .lead { max-width: 60ch; }
 .filters { display: flex; flex-wrap: wrap; gap: 1rem; }

@@ -15,12 +15,14 @@
     <script type="module" src="/src/journey/page.tsx"></script>
   </head>
   <body class="sheet">
-    <a class="skip" href="#app">Skip to the content</a>
+    <a class="skip" href="#main">Skip to the content</a>
     <header id="header"></header>
-    <div class="band" id="band">
-      <h1>Projects in public</h1>
-      <p class="lead">Built from public repositories only. Nothing here is called an internship, because no repository says it was one.</p>
-    </div>
-    <main id="app" tabindex="-1"></main>
+    <main id="main" tabindex="-1">
+      <div class="band" id="band">
+        <h1>Projects in public</h1>
+        <p class="lead">Built from public repositories only. Nothing here is called an internship, because no repository says it was one.</p>
+      </div>
+      <div class="body" id="app"></div>
+    </main>
   </body>
 </html>

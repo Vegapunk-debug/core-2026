@@ -15,12 +15,14 @@
     <script type="module" src="/src/lab/page.tsx"></script>
   </head>
   <body class="sheet">
-    <a class="skip" href="#app">Skip to the content</a>
+    <a class="skip" href="#main">Skip to the content</a>
     <header id="header"></header>
-    <div class="band" id="band">
-      <h1>Change something and see what AI does</h1>
-      <p class="lead">Every result is calculated here, in your browser, while you watch. Each experiment also says what it leaves out.</p>
-    </div>
-    <main id="app" tabindex="-1"></main>
+    <main id="main" tabindex="-1">
+      <div class="band" id="band">
+        <h1>Change something and see what AI does</h1>
+        <p class="lead">Every result is calculated here, in your browser, while you watch. Each experiment also says what it leaves out.</p>
+      </div>
+      <div class="body" id="app"></div>
+    </main>
   </body>
 </html>
