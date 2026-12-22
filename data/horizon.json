@@ -90,6 +90,26 @@
         "startups": "Permission, logging and undo are products, not extras.",
         "daily": "Give an assistant the smallest access that works."
       }
+    },
+    {
+      "id": "open-models",
+      "claim": "A model that anyone can download will match the best closed models of December 2026 on most public tests before the end of 2027.",
+      "low": 50,
+      "high": 75,
+      "reasoning": "Google, Alibaba and Mistral all shared strong models in 2026, and Mistral's has about a trillion numbers. Open models have often followed closed ones after a delay.",
+      "assumes": "Large companies keep sharing their models, and public tests stay comparable.",
+      "wrongIf": "No downloadable model reaches those scores by 31 December 2027.",
+      "sourceDate": "2026-10-06",
+      "sources": [
+        "https://mistral.ai/news/mistral-large-4",
+        "https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/"
+      ],
+      "effects": {
+        "students": "You can study and change a strong model on rented or shared hardware.",
+        "jobs": "Skills in running and adapting models matter more than access to one company's product.",
+        "startups": "The model alone is not an advantage. Data, trust and customers are.",
+        "daily": "More private assistants that run on your own devices."
+      }
     }
   ],
   "unknown": []
