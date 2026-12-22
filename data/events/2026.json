@@ -169,6 +169,28 @@
     "verifiedAt": "2026-12-22"
   },
   {
+    "id": "delhi-declaration",
+    "date": "2026-02-21",
+    "datePrecision": "day",
+    "title": "Countries endorse the New Delhi Declaration",
+    "summary": "Nature reported that 86 countries and two international organisations backed a statement on inclusive AI as the India AI Impact Summit closed.",
+    "category": "policy",
+    "entities": [
+      "India",
+      "86 countries"
+    ],
+    "impact": "The host was a developing country, and access to AI was treated as seriously as its dangers.",
+    "sources": [
+      {
+        "url": "https://www.nature.com/articles/d44151-026-00036-6",
+        "kind": "secondary"
+      }
+    ],
+    "vendorClaim": false,
+    "confidence": "high",
+    "verifiedAt": "2026-12-22"
+  },
+  {
     "id": "gpt-5-4",
     "date": "2026-03-05",
     "datePrecision": "day",
