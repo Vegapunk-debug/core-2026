@@ -890,6 +890,27 @@
     "verifiedAt": "2026-12-22"
   },
   {
+    "id": "meta-muse",
+    "date": "2026-09-08",
+    "datePrecision": "day",
+    "title": "Meta launches Muse, a personal agent",
+    "summary": "The app can book, plan, email and write documents for its user, shown through a cartoon helper.",
+    "category": "product",
+    "entities": [
+      "Meta"
+    ],
+    "impact": "Agents reached an ordinary phone app, along with the risk of letting software act in your name.",
+    "sources": [
+      {
+        "url": "https://edition.cnn.com/2026/09/23/tech/meta-muse-ai-agent",
+        "kind": "secondary"
+      }
+    ],
+    "vendorClaim": false,
+    "confidence": "high",
+    "verifiedAt": "2026-12-22"
+  },
+  {
     "id": "gpt-6-1-sol",
     "date": "2026-09-29",
     "datePrecision": "day",
