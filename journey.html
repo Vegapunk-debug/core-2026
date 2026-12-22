@@ -6,27 +6,14 @@
     <title>Journey: CORE 2026</title>
     <meta name="description" content="Public projects with real dates, languages and evidence." />
     <link rel="icon" href="data:," />
-    <script type="module" src="/src/journey.ts"></script>
+    <script type="module" src="/src/journey/page.tsx"></script>
   </head>
   <body class="sheet">
     <header id="header"></header>
     <div class="band" id="band">
       <h1>Projects in public</h1>
-      <p class="lead" id="journey-note"></p>
+      <p class="lead">Built from public repositories only. Nothing here is called an internship, because no repository says it was one.</p>
     </div>
-    <main>
-      <div id="picks"></div>
-      <section aria-labelledby="private-h">
-        <h2 id="private-h">Private details</h2>
-        <p>Add internship roles, companies, dates and results here. They are saved in this browser only and never appear on the public site.</p>
-        <label class="stack">My notes <textarea id="notes" rows="7"></textarea></label>
-      </section>
-      <section aria-labelledby="data-h">
-        <h2 id="data-h">Your data</h2>
-        <p>Everything you enter stays in this browser. Nothing is sent anywhere. Export a copy before you clear your browser.</p>
-        <div class="row"><button type="button" id="export">Export my data</button><label class="file">Import a copy <input type="file" id="import" accept="application/json" /></label><button type="button" id="erase">Delete my data</button></div>
-        <p id="data-status" role="status"></p>
-      </section>
-    </main>
+    <main id="app"></main>
   </body>
 </html>
