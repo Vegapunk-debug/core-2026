@@ -837,5 +837,26 @@
     "vendorClaim": true,
     "confidence": "high",
     "verifiedAt": "2026-12-22"
+  },
+  {
+    "id": "deepseek-r1",
+    "date": "2025-01-22",
+    "datePrecision": "day",
+    "title": "DeepSeek-R1 learns to reason by trial and error",
+    "summary": "The Chinese company DeepSeek described training a model to reason using rewards for correct answers, and shared the model openly.",
+    "category": "model",
+    "entities": [
+      "DeepSeek"
+    ],
+    "impact": "It showed that a strong reasoning model could come from outside the largest American companies.",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2501.12948",
+        "kind": "primary"
+      }
+    ],
+    "vendorClaim": true,
+    "confidence": "high",
+    "verifiedAt": "2026-12-22"
   }
 ]
