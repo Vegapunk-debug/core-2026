@@ -496,6 +496,27 @@
     "verifiedAt": "2026-12-22"
   },
   {
+    "id": "diffusion-models",
+    "date": "2020-06-19",
+    "datePrecision": "day",
+    "title": "Images made by removing noise",
+    "summary": "Researchers at UC Berkeley trained a network to undo noise step by step until a clear picture appeared.",
+    "category": "research",
+    "entities": [
+      "UC Berkeley"
+    ],
+    "impact": "This is the approach behind many of the image generators people use today.",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2006.11239",
+        "kind": "primary"
+      }
+    ],
+    "vendorClaim": false,
+    "confidence": "high",
+    "verifiedAt": "2026-12-22"
+  },
+  {
     "id": "alphafold-nature",
     "date": "2021-07-15",
     "datePrecision": "day",
