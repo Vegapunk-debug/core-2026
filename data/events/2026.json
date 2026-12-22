@@ -517,6 +517,27 @@
     "verifiedAt": "2026-12-22"
   },
   {
+    "id": "us-executive-order-14409",
+    "date": "2026-06-02",
+    "datePrecision": "day",
+    "title": "A US order on advanced AI and security",
+    "summary": "Executive Order 14409 calls for stronger cyber defence and a voluntary way for developers to share powerful models with the government before release.",
+    "category": "policy",
+    "entities": [
+      "United States"
+    ],
+    "impact": "It chose cooperation over a licence system, so much depends on what companies agree to do.",
+    "sources": [
+      {
+        "url": "https://www.whitehouse.gov/presidential-actions/2026/06/promoting-advanced-artificial-intelligence-innovation-and-security/",
+        "kind": "primary"
+      }
+    ],
+    "vendorClaim": false,
+    "confidence": "high",
+    "verifiedAt": "2026-12-22"
+  },
+  {
     "id": "claude-fable-5",
     "date": "2026-06-09",
     "datePrecision": "day",
