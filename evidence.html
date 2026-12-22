@@ -20,7 +20,9 @@
       <form class="filters" role="search">
         <label>Search <input id="q" type="search" autocomplete="off" /></label>
         <label>Period <select id="period"><option value="">All years</option><option value="before">Before 2026</option><option value="2026">2026</option></select></label>
+        <label>Subject <select id="category"><option value="">All</option></select></label>
         <label>Confidence <select id="confidence"><option value="">Any</option><option value="high">High</option><option value="medium">Medium</option><option value="low">Low</option></select></label>
+        <button type="reset">Clear</button>
       </form>
       <p id="count" role="status"></p>
       <div class="scroller" tabindex="0" role="region" aria-label="Events table">

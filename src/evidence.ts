@@ -8,6 +8,8 @@ openPage('evidence')
 const q = byId<HTMLInputElement>('q')
 const period = byId<HTMLSelectElement>('period')
 const confidence = byId<HTMLSelectElement>('confidence')
+const category = byId<HTMLSelectElement>('category')
+category.append(...[...new Set(EVENTS.map((e) => e.category))].sort().map((c) => el('option', { value: c }, c[0].toUpperCase() + c.slice(1))))
 
 /** One column a year, then one a month for 2026. Every tile is one event. */
 const columns = [...new Set(EVENTS.map((e) => (e.date.startsWith('2026') ? e.date.slice(0, 7) : e.date.slice(0, 4))))]
@@ -30,6 +32,7 @@ function draw() {
     if (column && !e.date.startsWith(column)) return false
     if (period.value === '2026' && !in2026) return false
     if (period.value === 'before' && in2026) return false
+    if (category.value && e.category !== category.value) return false
     if (confidence.value && e.confidence !== confidence.value) return false
     const text = [e.title, e.summary, e.impact, e.category, ...e.entities, formatDate(e)].join(' ').toLowerCase()
     return words.every((w) => text.includes(w))
@@ -43,6 +46,9 @@ function draw() {
     el('td', { class: 'measure' }, e.verifiedAt))))
 }
 
-for (const control of [q, period, confidence]) control.addEventListener('input', draw)
-document.querySelector('form')!.addEventListener('submit', (e) => e.preventDefault())
+for (const control of [q, period, category, confidence]) control.addEventListener('input', draw)
+const form = document.querySelector('form')!
+form.addEventListener('submit', (e) => e.preventDefault())
+// The fields are cleared after this event, so draw once they are.
+form.addEventListener('reset', () => { column = ''; setTimeout(draw) })
 draw()
