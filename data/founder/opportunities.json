@@ -191,5 +191,19 @@
       "rag-paper"
     ],
     "trend": "longer-tasks"
+  },
+  {
+    "id": "energy-hours",
+    "name": "A planner that runs AI jobs at cheaper hours",
+    "user": "Labs and small teams that rent computing power",
+    "problem": "Training jobs run whenever someone presses the button, whatever the price.",
+    "today": "Guessing, or starting jobs by hand at night.",
+    "smallest": "A script for one provider that delays a job until the price falls below a limit.",
+    "firstStep": "Collect one month of prices and work out what one team would have saved.",
+    "fails": "The saving may be too small for a small team to care about.",
+    "evidence": [
+      "nvidia-rubin"
+    ],
+    "trend": "longer-tasks"
   }
 ]
