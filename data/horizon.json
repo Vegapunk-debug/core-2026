@@ -1,0 +1,55 @@
+{
+  "scheduled": [
+    {
+      "date": "2027-01-01",
+      "title": "Colorado's rewritten AI law takes effect",
+      "why": "Companies using automated systems for important decisions about people in Colorado get new duties, including telling people about bad outcomes.",
+      "sources": [
+        "https://leg.colorado.gov/bills/sb26-189",
+        "https://crimsonumbrella.com/insights/state-ai-laws-in-2027"
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "title": "California's rules for automated decisions apply",
+      "why": "Covered businesses must give notice and offer a way to opt out or appeal.",
+      "sources": [
+        "https://crimsonumbrella.com/insights/state-ai-laws-in-2027"
+      ]
+    },
+    {
+      "date": "2027-05-03",
+      "title": "Second UN Global Dialogue on AI Governance in New York",
+      "why": "Two days for all member states to continue the talks that began in Geneva.",
+      "sources": [
+        "https://www.un.org/global-dialogue-ai-governance/en/faq"
+      ]
+    },
+    {
+      "date": "2027-06-21",
+      "title": "Geneva AI Summit",
+      "why": "The next meeting in the series that began at Bletchley Park in 2023.",
+      "sources": [
+        "https://www.itu.int/hub/2026/11/the-next-chapter-for-ai-in-geneva/"
+      ]
+    },
+    {
+      "date": "2027-12-02",
+      "title": "EU rules for high-risk uses of AI apply",
+      "why": "Systems used in areas such as hiring and education must meet strict duties before sale in the EU.",
+      "sources": [
+        "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+      ]
+    },
+    {
+      "date": "2028-08-02",
+      "title": "EU rules for AI inside products apply",
+      "why": "The same idea reaches AI built into products such as lifts and toys.",
+      "sources": [
+        "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+      ]
+    }
+  ],
+  "forecasts": [],
+  "unknown": []
+}
