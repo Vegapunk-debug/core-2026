@@ -8,6 +8,7 @@ import { Path } from './path.tsx'
 import { Scorer } from './scorer.tsx'
 import { Opportunities } from './opportunities.tsx'
 import { Calculators } from './calculators.tsx'
+import { Decision } from './decision.tsx'
 
 mountHeader('founder')
 
@@ -21,6 +22,7 @@ function Page() {
       <Scorer me={me} change={change} />
       <Opportunities />
       <Calculators />
+      <Decision />
       <YourData me={me} blocked={blocked} />
     </>
   )

@@ -28,3 +28,5 @@
 .thirds > div { display: grid; gap: 0.8rem; align-content: start; border-top: 6px solid var(--ink); padding-top: 0.8rem; }
 .thirds .answer { min-height: 2.5em; }
 .thirds .answer + p { min-height: 4.5em; }
+.facts-list { border: 0; padding: 0; margin: 0; display: grid; gap: 0.5rem; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
