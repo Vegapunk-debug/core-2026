@@ -754,5 +754,73 @@
         "why": "The average and the spread tell the real story."
       }
     ]
+  },
+  {
+    "id": "product",
+    "name": "Product",
+    "at": [
+      5,
+      2
+    ],
+    "needs": [
+      "evaluation"
+    ],
+    "plain": "Build what someone needs, not what is interesting to build. Watch people use it.",
+    "resources": [
+      {
+        "name": "YC Startup Library",
+        "url": "https://www.ycombinator.com/library"
+      },
+      {
+        "name": "Startup School",
+        "url": "https://www.startupschool.org/"
+      }
+    ],
+    "exercises": [
+      "Ask five people about the last time a problem happened to them.",
+      "Watch one person use your app and say nothing."
+    ],
+    "project": "One tool that five strangers use twice.",
+    "check": "You can name a feature you removed, and why.",
+    "cards": [
+      {
+        "ask": "What is the first question in an interview?",
+        "answer": "When did this last happen to you?"
+      },
+      {
+        "ask": "What does retention show?",
+        "answer": "That people come back without being asked."
+      },
+      {
+        "ask": "What is an MVP for?",
+        "answer": "Learning if people want it, at the lowest cost."
+      },
+      {
+        "ask": "Why show uncertainty in an AI product?",
+        "answer": "So that people know when to check it."
+      }
+    ],
+    "quiz": [
+      {
+        "ask": "A friend says your idea is great. What have you learned?",
+        "options": [
+          "There is demand",
+          "Very little",
+          "The price is right"
+        ],
+        "answer": 1,
+        "why": "Kind words cost nothing. Look for time or money."
+      },
+      {
+        "ask": "Which shows real interest best?",
+        "options": [
+          "A like",
+          "A survey answer",
+          "A payment"
+        ],
+        "answer": 2,
+        "why": "Paying is the hardest thing to fake."
+      }
+    ]
   }
 ]
