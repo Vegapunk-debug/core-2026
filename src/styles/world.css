@@ -16,7 +16,8 @@
 .below > * { background: var(--bg); padding: 0.6rem 0.8rem; margin: 0 -0.8rem; transition: background 0.5s; }
 .below > a, .below > button { margin: 0; }
 .below { display: flex; justify-content: space-between; align-items: end; gap: 1rem 3rem; margin-top: 1.3rem; }
-.below > p:first-child { max-width: 46ch; font-size: clamp(1.05rem, 1.35vw, 1.35rem); line-height: 1.4; }
+.below > div:first-child { max-width: 34rem; }
+.below > div:first-child > p { font-size: clamp(1.05rem, 1.35vw, 1.35rem); line-height: 1.4; }
 .on .below > * { pointer-events: auto; }
 .act { display: flex; flex-wrap: wrap; align-items: center; gap: 0.7rem 1rem; }
 .hint { opacity: 0.85; }
@@ -123,3 +124,17 @@
 @media (min-width: 861px) { .split > article { position: sticky; top: 6.5rem; align-self: start; } }
 .split > article { scroll-margin-top: 5rem; }
 .sheet-3d .axis { font: 650 1.0625rem/1.4 "Instrument Sans Variable", sans-serif; letter-spacing: 0; }
+.night main .history-open { background: none; color: var(--fg); padding: 0.5rem 0 0; font-weight: 650; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.25em; }
+.night main .scene .history-open { color: var(--fg); }
+.night main .scene .history-open:hover { background: none; color: var(--fg) !important; text-decoration-color: var(--signal); }
+.history { position: fixed; inset: 0 0 0 auto; margin: 0; width: min(100%, 44rem); height: 100dvh; max-width: none; max-height: none; border: 0; padding: 0; background: var(--paper); color: var(--ink); overflow-y: auto; overscroll-behavior: contain; }
+.history::backdrop { background: rgb(14 13 11 / 0.6); }
+.history > div { padding: 0 clamp(1rem, 4vw, 2.6rem) 3rem; }
+.history-top { position: sticky; top: 0; background: var(--paper); display: flex; justify-content: space-between; align-items: center; padding: 1.2rem 0 1rem; font: 800 1.6rem/1 'Anybody Variable', sans-serif; border-bottom: 14px solid var(--ink); }
+.night main .history button { background: var(--ink); color: var(--paper); font: 650 1rem/1 'Instrument Sans Variable', sans-serif; }
+.history ol { list-style: none; margin: 0; padding: 0; }
+.history li { display: grid; gap: 0.5rem; padding: 1.3rem 0; border-bottom: 1.5px solid var(--ink); }
+.history h3 { font: 780 clamp(1.5rem, 3vw, 2.3rem)/1 'Anybody Variable', sans-serif; font-variation-settings: 'wdth' 92; letter-spacing: -0.03em; }
+.history[open] { animation: slide 0.45s cubic-bezier(0.2, 0.8, 0.2, 1); }
+@keyframes slide { from { transform: translateX(100%); } }
+@media (prefers-reduced-motion: reduce) { .history[open] { animation: none; } }
