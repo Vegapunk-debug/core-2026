@@ -1068,6 +1068,28 @@
     "verifiedAt": "2026-12-22"
   },
   {
+    "id": "pentagon-stops-anthropic",
+    "date": "2026-10-05",
+    "datePrecision": "day",
+    "title": "The Pentagon stops using Anthropic's tools",
+    "summary": "A US defence official told the BBC that the department had ended its use, months after calling the company a supply chain risk.",
+    "category": "policy",
+    "entities": [
+      "United States",
+      "Anthropic"
+    ],
+    "impact": "Which AI a government will use has become a political decision as well as a technical one.",
+    "sources": [
+      {
+        "url": "https://www.bbc.co.uk/news/articles/c5j9x9pr0240o",
+        "kind": "secondary"
+      }
+    ],
+    "vendorClaim": false,
+    "confidence": "high",
+    "verifiedAt": "2026-12-22"
+  },
+  {
     "id": "gpt-6-for-everyone",
     "date": "2026-10-07",
     "datePrecision": "day",
