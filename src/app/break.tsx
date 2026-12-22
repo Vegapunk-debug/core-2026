@@ -1,20 +1,22 @@
-import { useRef } from 'react'
+import { useEffect, useRef } from 'react'
 import { currentReading, damage, healthyReading } from './model.ts'
 import { percent } from './percent.ts'
 import { usePlay } from './store.ts'
 
 /** Lets the visitor switch off parts of the real network and watch it fail. */
 export function Break() {
-  const play = usePlay(), frame = useRef(0)
+  const play = usePlay(), frame = useRef(0), slider = useRef<HTMLInputElement>(null), { share, order, seed, right } = play.damage
+  // The slider keeps its own position while it is dragged, and follows the buttons otherwise.
+  useEffect(() => { if (slider.current && !frame.current) slider.current.value = String(share) }, [share])
   if (!play.net) return null
-  const { share, order, seed, right } = play.damage, now = currentReading(), sure = percent(now.chances[now.digit])
+  const now = currentReading(), sure = percent(now.chances[now.digit])
   // Dragging can report many values a frame, and only the last one matters.
-  const set = (value: number) => { cancelAnimationFrame(frame.current); frame.current = requestAnimationFrame(() => damage({ share: value })) }
+  const set = (value: number) => { cancelAnimationFrame(frame.current); frame.current = requestAnimationFrame(() => { frame.current = 0; damage({ share: value }) }) }
   return (
     <div className="break">
       <label>
         <span>Switched off <strong className="figure">{share}%</strong></span>
-        <input type="range" min="0" max="100" step="1" defaultValue={share} key={share ? 'broken' : 'whole'} onInput={(e) => set(Number(e.currentTarget.value))}
+        <input type="range" min="0" max="100" step="1" ref={slider} defaultValue={share} onInput={(e) => set(Number(e.currentTarget.value))}
           aria-valuetext={`${share}% switched off. It reads ${now.digit}, ${sure} sure, and gets ${right} of 100 examples right.`} />
       </label>
       <p className="verdicts"><span>Reads <strong className="figure">{now.digit}</strong> {sure} sure</span><span>Gets <strong className="figure">{right}</strong> of 100 examples right</span></p>
