@@ -198,5 +198,74 @@
         "why": "Repeated keys match more than once."
       }
     ]
+  },
+  {
+    "id": "ml",
+    "name": "Machine learning",
+    "at": [
+      2,
+      0
+    ],
+    "needs": [
+      "maths",
+      "data"
+    ],
+    "plain": "Learn a rule from examples, then test it on examples it has never seen.",
+    "resources": [
+      {
+        "name": "Google's Machine Learning Crash Course",
+        "url": "https://developers.google.com/machine-learning/crash-course"
+      },
+      {
+        "name": "An Introduction to Statistical Learning",
+        "url": "https://www.statlearning.com/"
+      }
+    ],
+    "exercises": [
+      "Beat a baseline that always predicts the most common answer.",
+      "Look at 20 mistakes and group them by cause."
+    ],
+    "project": "A model with a clear baseline, one chosen cost and a page of explained mistakes.",
+    "check": "You can say when your model should not be used.",
+    "cards": [
+      {
+        "ask": "What is overfitting?",
+        "answer": "Learning the training examples so closely that new ones go badly."
+      },
+      {
+        "ask": "What does recall measure?",
+        "answer": "The share of real positives that were found."
+      },
+      {
+        "ask": "What does precision measure?",
+        "answer": "The share of positive predictions that were right."
+      },
+      {
+        "ask": "Why keep a baseline?",
+        "answer": "It shows if the model adds anything."
+      }
+    ],
+    "quiz": [
+      {
+        "ask": "A disease affects 1 in 100. A model that always says healthy is how accurate?",
+        "options": [
+          "1%",
+          "50%",
+          "99%"
+        ],
+        "answer": 2,
+        "why": "Accuracy hides the one case that matters."
+      },
+      {
+        "ask": "Training error is low and test error is high. What is this?",
+        "options": [
+          "Overfitting",
+          "Underfitting",
+          "Good fit"
+        ],
+        "answer": 0,
+        "why": "It memorised rather than learned."
+      }
+    ]
   }
 ]
