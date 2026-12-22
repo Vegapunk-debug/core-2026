@@ -13,5 +13,20 @@
       "medicare-portal-breach"
     ],
     "trend": "agent-incident"
+  },
+  {
+    "id": "permission-check",
+    "name": "A permission checker for assistants",
+    "user": "People who connected an AI app to their email or files",
+    "problem": "They gave access once and no longer know what it can reach.",
+    "today": "Searching through settings pages, one service at a time.",
+    "smallest": "A guided checklist for the three most common services that ends with a one-page summary.",
+    "firstStep": "Sit with five friends while they try to list what their AI apps can access.",
+    "fails": "People may care only after something has gone wrong.",
+    "evidence": [
+      "openai-dots",
+      "meta-muse"
+    ],
+    "trend": "agent-incident"
   }
 ]
