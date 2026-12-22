@@ -146,5 +146,20 @@
       "navier-stokes-dispute"
     ],
     "trend": "ai-job-cuts"
+  },
+  {
+    "id": "incident-digest",
+    "name": "A weekly digest of AI incidents for schools",
+    "user": "School leaders and parents",
+    "problem": "They hear about problems late and cannot judge which ones apply to them.",
+    "today": "Newspaper stories and message groups.",
+    "smallest": "A weekly one-page letter with three incidents, each with one action to take.",
+    "firstStep": "Write two issues by hand and send them to ten parents.",
+    "fails": "It depends on people paying for calm information.",
+    "evidence": [
+      "un-brief-children",
+      "character-ai-bankruptcy"
+    ],
+    "trend": "agent-incident"
   }
 ]
