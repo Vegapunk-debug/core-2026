@@ -304,6 +304,27 @@
     "verifiedAt": "2026-12-22"
   },
   {
+    "id": "resnet",
+    "date": "2015-12-10",
+    "datePrecision": "day",
+    "title": "Shortcuts let networks grow much deeper",
+    "summary": "Microsoft researchers added shortcut connections that let information skip layers, which made networks with over a hundred layers trainable.",
+    "category": "research",
+    "entities": [
+      "Microsoft Research"
+    ],
+    "impact": "The same shortcuts are inside today's large language models.",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/1512.03385",
+        "kind": "primary"
+      }
+    ],
+    "vendorClaim": false,
+    "confidence": "high",
+    "verifiedAt": "2026-12-22"
+  },
+  {
     "id": "alphago-nature",
     "date": "2016-01-27",
     "datePrecision": "day",
