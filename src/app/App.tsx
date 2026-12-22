@@ -25,11 +25,13 @@ export function App() {
   const [ready, setReady] = useState(false)
   const [tier] = useState(pickTier)
   const flat = useState(() => query.has('flat') || !canDraw3D())[0]
+  const [preview, setPreview] = useState<string | null>(null)
   const now = useRef({ view, world })
   now.current = { view, world }
   const [header] = useState<Header>(() => mountHeader(viewNow(), (id) => {
     const { view, world } = now.current, shape = VIEWS.find((v) => v.id === (id ?? view))?.shape
     if (shape) world?.show(shape, 1); else world?.release(1)
+    setPreview(world && id !== view ? id : null)
   }))
 
   useEffect(() => {
@@ -70,11 +72,14 @@ export function App() {
     if (shape) world?.show(shape); else world?.release()
   }, [view, world, header])
 
+  useEffect(() => { document.documentElement.classList.toggle('peeking', !!preview) }, [preview])
+
   return (
     <>
       <div className={ready ? 'stage ready' : 'stage'} aria-hidden="true">
         {world ? <Suspense><Stage world={world} tier={tier} onReady={() => setReady(true)} /></Suspense> : null}
       </div>
+      {preview ? <div className="peek" aria-hidden="true"><span className="title">{VIEWS.find((v) => v.id === preview)!.about}</span></div> : null}
       <Story world={world} header={header} active={view === 'story'} />
     </>
   )

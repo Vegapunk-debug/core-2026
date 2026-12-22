@@ -32,6 +32,10 @@
 
 .tile-pad { position: fixed; z-index: 1; left: 50%; top: 9%; width: min(80vw, 66svh); height: min(82vw, 56svh); transform: translateX(-50%); touch-action: none; cursor: crosshair; }
 
+.peek { position: fixed; inset: auto 0 0; padding: 0 clamp(1rem, 2.2vw, 2.4rem) 5rem; pointer-events: none; }
+.peek .title { opacity: 1; font-size: clamp(2.5rem, 7vw, 7.5rem); max-width: 14ch; white-space: normal; width: auto; font-variation-settings: 'wdth' 118, 'wght' 820; text-wrap: balance; }
+.peeking .scene, .peeking .panel { visibility: hidden !important; }
+
 .chapters { position: fixed; inset: auto 0 0; background: var(--bg); transition: background 0.5s; display: flex; gap: 4px; padding: 0 clamp(1rem, 2.2vw, 2.4rem) 0.5rem; }
 .chapters button { flex: 1; background: none !important; color: var(--fg) !important; text-align: left; font-size: 0.8rem; font-weight: 500; line-height: 1; padding: 0.6rem 0 0; min-height: 2.2rem; position: relative; }
 .chapters button::before { content: ''; position: absolute; inset: 0 0 auto; height: 3px; background: currentColor; opacity: 0.45; }
