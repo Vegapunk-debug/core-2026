@@ -1,7 +1,7 @@
 import { EVENTS } from './events'
 import { blocksFor, type Block } from './world/blocks.ts'
 
-const FLOOR = [33, 29, 24], FAR = 34, STEP = 3.2
+const FLOOR = [27, 24, 20], FAR = 44, STEP = 3.2
 const shade = (c: number[], k: number) => `rgb(${c.map((v) => Math.round(v * k)).join(' ')})`
 const ease = (t: number) => 1 - (1 - Math.min(1, Math.max(0, t))) ** 3
 
@@ -14,7 +14,7 @@ export function mountBand(host: HTMLElement, view: string): { show(id: string | 
   const floor: Block[] = []
   for (let x = -FAR * 2; x <= FAR * 2; x++) for (let z = -FAR; z <= FAR; z++) floor.push({ x: x * STEP, z: z * STEP, low: 0, high: 0, wide: STEP - 0.35, deep: STEP - 0.35, colour: FLOOR as Block['colour'] })
 
-  let blocks = blocksFor(view, EVENTS.length) ?? [], shown = view, began = performance.now(), frame = 0, seen = true
+  let blocks = blocksFor(view, EVENTS.length) ?? [], shown = view, began = performance.now(), frame = 0, seen = true, goal = { unit: 10, x: 0, y: 0 }
   let mouse = { x: -999, z: -999 }, target = mouse, unit = 10, midX = 0, midY = 0
 
   const face = (points: [number, number, number][], fill: string) => {
@@ -37,6 +37,9 @@ export function mountBand(host: HTMLElement, view: string): { show(id: string | 
   const draw = (now: number) => {
     frame = 0
     if (!c || !seen) return
+    unit += (goal.unit - unit) * 0.14
+    midX += (goal.x - midX) * 0.14
+    midY += (goal.y - midY) * 0.14
     mouse = { x: mouse.x + (target.x - mouse.x) * 0.16, z: mouse.z + (target.z - mouse.z) * 0.16 }
     c.fillStyle = '#0E0D0B'
     c.fillRect(0, 0, canvas.width, canvas.height)
@@ -50,13 +53,26 @@ export function mountBand(host: HTMLElement, view: string): { show(id: string | 
   }
   const wake = () => { frame ||= requestAnimationFrame(draw) }
 
+  /** Finds the size and place where the whole shape fits beside the title, or below it on a phone. */
+  const aim = () => {
+    let left = Infinity, right = -Infinity, up = Infinity, down = -Infinity
+    for (const b of blocks) {
+      const x = (b.x - b.z) * 0.87, y = (b.x + b.z) * 0.42, r = (b.wide + b.deep) / 2
+      left = Math.min(left, x - r); right = Math.max(right, x + r); up = Math.min(up, y - b.high - r / 2); down = Math.max(down, y - b.low + r / 2)
+    }
+    const { width: w, height: h } = canvas, wide = host.clientWidth > 860
+    const [x0, x1, y0, y1] = wide ? [w * 0.5, w * 0.97, h * 0.15, h * 0.95] : [w * 0.05, w * 0.95, h * 0.56, h * 0.97]
+    const size = Math.min((x1 - x0) / (right - left), (y1 - y0) / (down - up))
+    goal = { unit: size, x: (x0 + x1) / 2 - ((left + right) / 2) * size, y: (y0 + y1) / 2 - ((up + down) / 2) * size }
+  }
   const fit = () => {
-    const ratio = Math.min(devicePixelRatio, 2), box = host.getBoundingClientRect(), wide = box.width > 860
+    const ratio = Math.min(devicePixelRatio, 2), box = host.getBoundingClientRect()
     canvas.width = Math.round(box.width * ratio)
     canvas.height = Math.round(box.height * ratio)
-    unit = ratio * (wide ? Math.min(box.width / 128, box.height / 46) : box.width / 88)
-    midX = canvas.width * (wide ? 0.7 : 0.5)
-    midY = canvas.height * (wide ? 0.62 : 0.74)
+    aim()
+    unit = goal.unit
+    midX = goal.x
+    midY = goal.y
     wake()
   }
   new ResizeObserver(fit).observe(host)
@@ -78,6 +94,7 @@ export function mountBand(host: HTMLElement, view: string): { show(id: string | 
       blocks = found
       shown = next
       began = performance.now()
+      aim()
       wake()
     },
   }
