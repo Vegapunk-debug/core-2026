@@ -7,17 +7,19 @@ import { Path } from './path.tsx'
 import { Picks } from './picks.tsx'
 import { Next } from './next.tsx'
 import { Projects } from './projects.tsx'
+import { Private } from './private.tsx'
 
 openPage('journey')
 
 function Page() {
-  const { me, blocked } = usePersonal()
+  const { me, change, blocked } = usePersonal()
   return (
     <>
       <Path />
       <Picks />
       <Next me={me} />
       <Projects />
+      <Private me={me} change={change} />
       <YourData me={me} blocked={blocked} />
     </>
   )
