@@ -12,69 +12,7 @@
         "6 test functions",
         "Saved results: 80.4% accuracy and 0.837 ROC-AUC",
         "5-fold cross-validation in the training script"
-      ],
-      "missing": [
-        "The README gives 78.8% accuracy and 82.7% ROC-AUC, which do not match the saved results",
-        "Saved results show 199 of 374 churners caught (53%), and the README does not say so",
-        "No automated test run",
-        "Individual contributions are not described"
-      ],
-      "tasks": {
-        "readme": [
-          "Replace both scores with the ones in models/evaluation_results.json",
-          "Add recall, and explain what missing 175 churners means",
-          "State which parts you built"
-        ],
-        "tests": [
-          "Check that inference uses the same columns as training",
-          "Check the agent’s output when the LLM key is missing",
-          "Run pytest on every push"
-        ],
-        "demo": [
-          "Open the Streamlit link in a private window, confirm it works without signing in, and add three sample customers"
-        ],
-        "results": [
-          "Compare against logistic regression and an always-stays baseline",
-          "Choose the decision threshold from the cost of a missed churner",
-          "Score 30 agent answers for whether the advice matches the risk factors"
-        ]
-      }
-    },
-    {
-      "repo": "crop-disease-identifier",
-      "url": "https://github.com/Vegapunk-debug/crop-disease-identifier",
-      "kind": "Hackathon team project, 2 GitHub contributors",
-      "why": "An offline vision model solves a real constraint: farms without internet.",
-      "evidence": [
-        "ONNX model files are in the repository",
-        "38 disease and healthy classes",
-        "A build check runs on every push",
-        "A public web page responds"
-      ],
-      "missing": [
-        "The README names accuracy and macro-F1 as measures but reports no values",
-        "The README promises severity estimates, but no code for them was found",
-        "No automated tests beyond one manual script",
-        "Training images are clean lab photos, so field performance is unknown"
-      ],
-      "tasks": {
-        "readme": [
-          "Move severity to planned work, or build it",
-          "Add a results table and a plain statement of limits"
-        ],
-        "tests": [
-          "Run one known leaf image through the model and check the label",
-          "Check that a blurry or non-leaf photo is refused"
-        ],
-        "demo": [
-          "Add an in-browser version with five sample leaves, so nobody has to download an installer"
-        ],
-        "results": [
-          "Report macro-F1 per class on held-out images",
-          "Photograph 100 real leaves and report the drop in accuracy",
-          "Measure model size and time per image on an ordinary laptop"
-        ]
-      }
+      ]
     },
     {
       "repo": "ai-multi-modal-agent",
@@ -85,30 +23,7 @@
         "30 test functions, some run with several inputs",
         "A golden set for checking the answer grader",
         "Written design notes and listed limitations"
-      ],
-      "missing": [
-        "No live demo",
-        "The README claims about 950 ms response time, but the traces behind it are not in the repository",
-        "The README says MIT licence, but there is no licence file",
-        "Tests run only on a laptop, as the README itself notes"
-      ],
-      "tasks": {
-        "readme": [
-          "Say in the first lines that it began as a take-home assignment",
-          "Add the missing LICENSE file"
-        ],
-        "tests": [
-          "Run the existing tests on every push",
-          "Add a test for interrupting the tutor mid-sentence"
-        ],
-        "demo": [
-          "Record a two-minute session, then host a version with a strict usage limit"
-        ],
-        "results": [
-          "Publish 100 timed turns with median and 95th percentile, and the script that made them",
-          "Report how often the grader agrees with a human on 50 answers"
-        ]
-      }
+      ]
     }
   ]
 }

@@ -21,7 +21,7 @@
     "ai": "Compare a baseline, logistic regression and a tree model.",
     "founder": "Pick 3 problems and list who has them.",
     "outcome": "Beat a simple baseline on held-out data and explain 20 errors.",
-    "project": "Improved customer churn repo with correct scores and a cost-based threshold.",
+    "project": "A churn model with a cost-based threshold and a clear results table.",
     "review": "Can you explain every number in the README?"
   },
   {
@@ -57,7 +57,7 @@
     "ai": "Fine-tune a vision model and test it outside the lab.",
     "founder": "Show the sketch to 5 of the people you interviewed.",
     "outcome": "Per-class F1 on held-out images and on 100 photos you took.",
-    "project": "Improved crop disease repo with an in-browser demo.",
+    "project": "An image classifier that runs in the browser, with a results page.",
     "review": "How far did the score fall on real photos, and why?"
   },
   {

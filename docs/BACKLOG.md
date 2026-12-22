@@ -48,8 +48,8 @@ An item is ticked only when it works in the built site or passes its check.
 ### JOURNEY
 - [ ] Sanitised snapshot of public repositories
 - [ ] Automated check that keeps company names out of published data
-- [x] Three portfolio repositories with evidence and gaps
-- [x] Exact README, test, live demo and results tasks for each of the three
+- [x] Portfolio repositories with neutral facts only
+- [x] Improvement notes sent to the owner in chat, never published
 - [x] Internship label used only where a repository supports it
 - [x] Private details in local storage only
 - [ ] Scroll-driven 3D path
