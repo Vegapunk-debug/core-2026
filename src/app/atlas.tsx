@@ -1,6 +1,7 @@
 import { useEffect, useRef } from 'react'
 import axes from '../../data/atlas.json'
 import type { World } from '../world/world.ts'
+import { Glossary } from './glossary.tsx'
 import { Panel } from './panel.tsx'
 import { poke, play, usePlay } from './store.ts'
 
@@ -43,6 +44,7 @@ export function Atlas({ world }: { world: World | null }) {
           <div className="row"><span>Connected to</span>{related.map((e) => <button type="button" key={e.id} onClick={() => pick(e.id)}>{e.name}</button>)}</div>
         </article>
       </div>
+      <Glossary />
     </Panel>
   )
 }

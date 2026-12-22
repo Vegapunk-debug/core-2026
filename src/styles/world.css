@@ -138,3 +138,10 @@
 .history[open] { animation: slide 0.45s cubic-bezier(0.2, 0.8, 0.2, 1); }
 @keyframes slide { from { transform: translateX(100%); } }
 @media (prefers-reduced-motion: reduce) { .history[open] { animation: none; } }
+.find { display: grid; gap: 0.25rem; max-width: 24rem; font-weight: 650; }
+.words-list { margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 22rem), 1fr)); gap: 0 clamp(1.5rem, 3vw, 3rem); }
+.words-list > div { border-top: 1.5px solid var(--fg); padding: 0.8rem 0 1.5rem; display: grid; gap: 0.4rem; align-content: start; }
+.words-list dt { font: 780 clamp(1.5rem, 2.3vw, 2.2rem)/1 'Anybody Variable', sans-serif; font-variation-settings: 'wdth' 88; letter-spacing: -0.03em; transition: font-variation-settings 0.35s; }
+.words-list > div:hover dt { font-variation-settings: 'wdth' 125; }
+.words-list dd span { display: block; margin-top: 0.3rem; font-size: 0.95rem; }
+@media (prefers-reduced-motion: reduce) { .words-list dt { transition: none; } }
