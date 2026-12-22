@@ -933,6 +933,31 @@
     "verifiedAt": "2026-12-22"
   },
   {
+    "id": "virtual-biotech",
+    "date": "2026-09-17",
+    "datePrecision": "day",
+    "title": "Stanford builds a biotech company staffed by AI agents",
+    "summary": "About 37,000 software agents took on the roles of a drug company. The team said it designed a lung cancer therapy later supported by trials.",
+    "category": "science",
+    "entities": [
+      "Stanford Medicine"
+    ],
+    "impact": "It shows many small agents working as an organisation. The number describes software, not jobs.",
+    "sources": [
+      {
+        "url": "https://med.stanford.edu/news/all-news/2026/09/virtual-biotech-company.html",
+        "kind": "primary"
+      },
+      {
+        "url": "https://www.eurekalert.org/news-releases/1143752",
+        "kind": "primary"
+      }
+    ],
+    "vendorClaim": true,
+    "confidence": "high",
+    "verifiedAt": "2026-12-22"
+  },
+  {
     "id": "gpt-6-1-sol",
     "date": "2026-09-29",
     "datePrecision": "day",
