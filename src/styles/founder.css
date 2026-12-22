@@ -3,3 +3,17 @@
 .path h3 { font-family: 'Anybody Variable', sans-serif; font-size: 1.45rem; font-variation-settings: 'wdth' 92, 'wght' 780; line-height: 1.05; }
 .sheet .path .is-now { border-top: 16px solid var(--signal); }
 .path .is-done h3 { text-decoration: line-through; text-decoration-thickness: 3px; }
+.scale { border: 0; padding: 0; margin: 0; display: grid; gap: 0.3rem; }
+.scale legend { font-weight: 650; padding: 0; margin-bottom: 0.3rem; }
+.scale > div { display: grid; grid-template-columns: repeat(5, 1fr); gap: 4px; }
+.scale input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.scale label span { display: block; text-align: center; padding: 0.55rem 0; border: 1.5px solid var(--ink); font: 750 1.1rem/1 'Anybody Variable', sans-serif; cursor: pointer; }
+.scale label:hover span { background: var(--ink); color: var(--paper); }
+.scale input:checked + span { background: var(--signal); color: var(--ink); }
+.scale input:focus-visible + span { outline: 3px solid var(--signal); outline-offset: 2px; }
+.ends { display: flex; justify-content: space-between; gap: 1rem; font-size: 0.85rem; }
+.sheet section .ends { max-width: none; }
+.huge { font: 850 clamp(5rem, 15vw, 13rem)/0.8 'Anybody Variable', sans-serif; font-variation-settings: 'wdth' 130; letter-spacing: -0.06em; }
+.huge span { font-size: 0.14em; letter-spacing: 0; }
+.warning { border-left: 14px solid var(--signal); padding-left: 0.9rem; font-weight: 600; }
+@media (min-width: 861px) { .verdict { position: sticky; top: 6rem; } }

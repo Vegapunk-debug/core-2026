@@ -5,6 +5,7 @@ import { createRoot } from 'react-dom/client'
 import { mountHeader } from '../header.ts'
 import { YourData, usePersonal } from '../personal.tsx'
 import { Path } from './path.tsx'
+import { Scorer } from './scorer.tsx'
 
 mountHeader('founder')
 
@@ -15,6 +16,7 @@ function Page() {
       <h1>Find out in 30 days if anyone will pay</h1>
       <p className="lead">Most ideas fail because nobody needed them, not because the code was bad. This page helps you find that out early and cheaply.</p>
       <Path me={me} change={change} />
+      <Scorer me={me} change={change} />
       <YourData me={me} blocked={blocked} />
     </>
   )
