@@ -103,5 +103,19 @@
       "navier-stokes-dispute"
     ],
     "trend": "science-check"
+  },
+  {
+    "id": "voice-forms",
+    "name": "Forms you can fill in by talking",
+    "user": "Older people and people who find typing hard",
+    "problem": "Online forms time out and ask for unfamiliar words.",
+    "today": "A relative or a clerk fills them in.",
+    "smallest": "One common form, by voice, that reads every answer back before a person submits it.",
+    "firstStep": "Help three people fill in the real form and write down each pause.",
+    "fails": "Personal details make privacy and trust the hardest part.",
+    "evidence": [
+      "gpt-live"
+    ],
+    "trend": "longer-tasks"
   }
 ]
