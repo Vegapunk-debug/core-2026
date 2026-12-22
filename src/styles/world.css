@@ -1,0 +1,53 @@
+.night { --fg: var(--paper); background: var(--ink); color: var(--fg); }
+.daylight .night { --fg: var(--ink); background: var(--paper); }
+.night main { display: block; }
+.stage { position: fixed; inset: 0; opacity: 0; transition: opacity 1.1s; }
+.stage.ready { opacity: 1; }
+.story { position: relative; }
+.story[hidden] { display: none; }
+
+.scene { position: fixed; inset: auto 0 0; z-index: 2; padding: 0 clamp(1rem, 2.2vw, 2.4rem) 4.6rem; opacity: var(--show, 0); visibility: hidden; pointer-events: none; color: var(--fg); }
+.scene:first-of-type { visibility: visible; --show: 1; --wide: 1; }
+.scene:focus-within { visibility: visible; }
+.title { font-family: 'Anybody Variable', sans-serif; line-height: 0.88; letter-spacing: -0.045em; font-variation-settings: 'wdth' calc(50 + 75 * var(--wide, 0)), 'wght' 820; }
+.title span { display: block; width: max-content; white-space: nowrap; }
+.title.measuring { font-variation-settings: 'wdth' 125, 'wght' 820; }
+.below { display: flex; justify-content: space-between; align-items: end; gap: 1rem 3rem; margin-top: 1.3rem; }
+.below > p:first-child { max-width: 46ch; font-size: clamp(1.05rem, 1.35vw, 1.35rem); line-height: 1.4; }
+.on .below > * { pointer-events: auto; }
+.act { display: flex; flex-wrap: wrap; align-items: center; gap: 0.7rem 1rem; }
+.hint { opacity: 0.85; }
+.figure { font-variant-numeric: tabular-nums; }
+.night button, .button { background: var(--fg); color: var(--ink); border: 0; padding: 0.7rem 1.15rem; font-weight: 600; text-decoration: none; display: inline-block; }
+.daylight .night .scene button, .daylight .night .button { color: var(--paper); }
+.scene button:hover, .button:hover, .scene button[aria-pressed='true'] { background: var(--signal); color: var(--ink) !important; }
+.digits { gap: 0.3rem; }
+.digits button { font: 800 1.3rem/1 'Anybody Variable', sans-serif; padding: 0.7rem 0.75rem; min-width: 2.75rem; }
+.words { display: flex; flex-wrap: wrap; gap: 0.1rem 0.6rem; justify-content: end; max-width: 40rem; }
+.words button { background: none !important; color: var(--fg) !important; padding: 0.15rem 0; font-family: 'Anybody Variable', sans-serif; font-size: clamp(1.5rem, 2.5vw, 2.5rem); line-height: 1.05; transition: font-variation-settings 0.5s cubic-bezier(0.2, 0.8, 0.2, 1); }
+.words button[aria-pressed='true'] { color: var(--signal) !important; }
+
+.tile-pad { position: fixed; z-index: 1; left: 50%; top: 9%; width: min(80vw, 66svh); height: min(82vw, 56svh); transform: translateX(-50%); touch-action: none; cursor: crosshair; }
+
+.chapters { position: fixed; inset: auto 0 0; z-index: 3; display: flex; gap: 4px; padding: 0 clamp(1rem, 2.2vw, 2.4rem) 1rem; }
+.chapters button { flex: 1; background: none !important; color: var(--fg) !important; text-align: left; font-size: 0.8rem; font-weight: 500; line-height: 1; padding: 0.6rem 0 0; min-height: 2.2rem; position: relative; }
+.chapters button::before { content: ''; position: absolute; inset: 0 0 auto; height: 3px; background: currentColor; opacity: 0.45; }
+.chapters button[aria-current]::before { background: var(--signal); opacity: 1; height: 6px; }
+
+.flat .scene { position: static; opacity: 1; visibility: visible; min-height: 100svh; display: grid; align-content: end; padding-top: 7rem; --wide: 1; border-bottom: 1px solid var(--fg); }
+.flat .scene .below > * { pointer-events: auto; }
+.flat-pad { width: min(100%, 52svh); touch-action: none; cursor: crosshair; margin-bottom: 1.5rem; }
+
+@media (max-width: 860px) {
+  .scene { padding-bottom: 3.6rem; }
+  .below { flex-direction: column; align-items: start; margin-top: 0.9rem; }
+  .words { justify-content: start; }
+  .title { line-height: 0.92; }
+  .title.measuring { font-variation-settings: 'wdth' 100, 'wght' 820; }
+  .title { font-variation-settings: 'wdth' calc(50 + 50 * var(--wide, 0)), 'wght' 820; }
+  .chapters { padding-bottom: 0.6rem; }
+  .chapters button { font-size: 0; }
+  .digits button { padding: 0.65rem 0; min-width: 0; width: 1.95rem; font-size: 1.1rem; }
+  .act { gap: 0.5rem 0.8rem; }
+}
+@media (prefers-reduced-motion: reduce) { .stage, .words button { transition: none; } }
