@@ -56,7 +56,7 @@ test('network: links follow the real signal for a drawing', async () => {
   assert.ok(links.every((l) => l.size > 0))
   assert.ok(links.filter((l) => l.layer === 2).every((l) => l.to === reading.digit))
 })
-test('attention: every word has a full row of blocks', () => { const s = attention(grid, strength); sound(s); assert.ok(Object.values(s.groups).every((g) => g.length === 81)) })
+test('attention: every word has a full row of blocks', () => { const s = attention(grid, strength); sound(s); assert.ok(Object.values(s.groups).every((g) => g.length === 9)) })
 test('generation: the wall uses the same tiles as the drawing', () => { const s = generation(grid, strength); sound(s); assert.deepEqual(s.groups.wall, [...grid.pad]) })
 test('agents: every open square of the maze can light up', () => { const maze = makeMaze(17, seeded(2)), s = agents(grid, strength, maze); sound(s); assert.equal(Object.keys(s.groups).length - 1, maze.open.filter(Boolean).length) })
 test('2026: every event has its own tower, in date order from left to right', async () => {

@@ -53,7 +53,7 @@ export function createWorld(tier: Tier): World {
   })
   world.onLive('learning', ({ heat, grid }) => play.trail.forEach(([x, z], n) => {
     const last = n === play.trail.length - 1
-    for (const i of tilesNear(grid, x, z, last ? 2.6 : 1)) heat[i] = Math.max(heat[i], last ? 1 : 0.6)
+    for (const i of tilesNear(grid, x, z, last ? 3.2 : 1.3)) heat[i] = Math.max(heat[i], last ? 1 : 0.6)
   }))
   // Each floor tile stands for one number, so switching the number off drops its tile out of the floor.
   world.onLive('network', ({ press, shape, grid }) => {

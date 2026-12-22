@@ -24,8 +24,8 @@ export class World {
   private live = new Map<string, (live: Live) => void>()
   private uniforms: TileUniforms
   private attributes: Record<string, InstancedBufferAttribute> = {}
-  private key = new DirectionalLight('#FFF1DC', 3)
-  private sky = new HemisphereLight('#FFF6E8', '#2A231B', 0.3)
+  private key = new DirectionalLight('#FFFFFF', 3)
+  private sky = new HemisphereLight('#FFFFFF', '#8A8782', 0.3)
   private ground = new Mesh(new PlaneGeometry(900, 900), new MeshBasicMaterial())
   private scene: Scene | null = null
   private camera: PerspectiveCamera | null = null
@@ -72,7 +72,7 @@ export class World {
     tiles.customDepthMaterial = depth
     tiles.frustumCulled = false
     tiles.castShadow = tiles.receiveShadow = shaded
-    this.key.position.set(-52, 46, 18)
+    this.key.position.set(-34, 60, 44)
     this.key.castShadow = shaded
     this.key.shadow.mapSize.setScalar(tier === 'high' ? 3072 : 2048)
     Object.assign(this.key.shadow.camera, { left: -74, right: 74, top: 62, bottom: -62, near: 1, far: 170 })
@@ -92,9 +92,9 @@ export class World {
       m.lookAt(0, 0, 0)
       studio.add(m)
     }
-    panel([-14, 12, -6], 12, 7, 9, '#FFF0DA')
+    panel([-14, 12, -6], 12, 7, 9, '#FFFFFF')
     panel([3, 16, -13], 20, 3, 6, '#FFFFFF')
-    panel([17, 7, 5], 4, 12, 2.5, '#FFD9C4')
+    panel([17, 7, 5], 4, 12, 2.5, '#FFFFFF')
     const generator = new PMREMGenerator(renderer)
     scene.environment = generator.fromScene(studio, 0.03).texture
     generator.dispose()
@@ -272,13 +272,13 @@ export class World {
     const middle = new Vector3(...pose.look), look = this.spot ? middle.clone().lerp(this.spot, 0.8) : middle
     this.look.lerp(look, this.still ? 1 : Math.min(1, ease * 2))
     this.frame += ((this.framed ? 1 : 0) - this.frame) * ease * 0.6
-    const wide = width > height, away = backAway(pose, width / height) * (1 - 0.42 * this.closer) * (1 + (wide ? 0.5 : 0.08) * this.frame)
+    const wide = width > height, away = backAway(pose, width / height) * (1 - 0.42 * this.closer) * (1 + (wide ? 0 : 0.08) * this.frame)
     const eye = new Vector3(...pose.eye).sub(middle).multiplyScalar(away).add(this.look)
     if (!this.still) { eye.x += this.drift.x * 3; eye.y += this.drift.y * 1.6 }
     camera.position.copy(eye)
     camera.lookAt(this.look)
     Object.assign(camera, { fov: pose.fov, near: 1, far: 700 })
-    camera.setViewOffset(width, height, 0, height * (((pose.lift ?? 0.09) + (wide ? 0 : pose.tall ?? 0)) * (1 - this.frame) + (wide ? 0.155 : 0.225) * this.frame), width, height)
+    camera.setViewOffset(width, height, 0, height * (((pose.lift ?? 0.09) + (wide ? 0 : pose.tall ?? 0)) * (1 - this.frame) + (wide ? pose.lift ?? 0.155 : 0.225) * this.frame), width, height)
     if (this.scene?.fog instanceof Fog) {
       const far = eye.distanceTo(this.look)
       this.scene.fog.near = far * 1.02
@@ -294,10 +294,10 @@ export class World {
     if (this.scene) {
       ;(this.scene.background as Color).copy(tone)
       this.scene.fog?.color.copy(tone)
-      this.scene.environmentIntensity = 0.55 + day * 0.35
+      this.scene.environmentIntensity = 0.35 + day * 0.35
     }
-    this.key.intensity = 3.4 + day * 0.4
-    this.sky.intensity = 0.25 + day * 1.5
+    this.key.intensity = 2.1 + day * 0.3
+    this.sky.intensity = 0.9 + day * 0.7
     this.onDay(day)
   }
 }

@@ -1,10 +1,10 @@
-import { Draft, INK, PAPER, hex, mixed } from '../draft.ts'
+import { Draft, PAPER, SLATE, hex, mixed } from '../draft.ts'
 import { homeX, homeZ, type Grid } from '../grid.ts'
 
 export interface Marker { id: string; date: string; category: string }
 
 export const CATEGORIES = ['model', 'product', 'hardware', 'research', 'science', 'business', 'policy', 'safety', 'society']
-const WIDTH = 128, ROW = 6, SAND = hex('#CFC5B2')
+const WIDTH = 128, ROW = 6, SAND = hex('#DAD4C7')
 
 /** Day of the year. A date that names only a month sits in the middle of that month. */
 export function dayOfYear(date: string): number {
@@ -28,7 +28,7 @@ export function year(grid: Grid, strength: Float32Array, events: Marker[]): Draf
     const z = (row - (CATEGORIES.length - 1) / 2) * ROW
     while (used.some(([ux, uz]) => uz === z && Math.abs(ux - x) < 3.1)) x += 3.1
     used.push([x, z])
-    d.add(`event-${e.id}`, x, 6, z, 2.9, 7, INK)
+    d.add(`event-${e.id}`, x, 6, z, 2.9, 7, SLATE)
   }
   return d
 }

@@ -17,7 +17,7 @@ const outSpot = (k: number): Point => [32, 32.5 - k * 2.55, -10]
 export interface Link { layer: number; from: number; to: number; size: number }
 
 /** The connections that carried the most signal for this drawing: input times weight. */
-export function strongestLinks(net: Net, reading: Reading, keep = 14): Link[] {
+export function strongestLinks(net: Net, reading: Reading, keep = 9): Link[] {
   const inputs = [reading.input, reading.hidden1, reading.hidden2], outputs = [reading.hidden1, reading.hidden2, null]
   return inputs.flatMap((values, layer) => {
     const cols = net.shapes[layer][1], found: Link[] = []
@@ -32,12 +32,13 @@ export function strongestLinks(net: Net, reading: Reading, keep = 14): Link[] {
 
 /** The drawing on the left, two layers of neurons, and ten answers on the right. */
 export function network(grid: Grid, strength: Float32Array, net: Net, reading: Reading): Draft {
-  const d = new Draft(grid, strength, 'night')
+  const d = new Draft(grid, strength, 'lit')
   grid.pad.forEach((i, k) => {
     d.used.add(i)
     const [x, y, z] = cell(k), ink = reading.input[k]
     d.put(i, x, y, z + ink * 1.2, 0.88, 1, ink > 0.05 ? mixed(CLAY, SIGNAL, Math.min(1, ink * 1.5)) : mixed(INK, CLAY, 0.35), 1)
   })
+  d.patch()
   ;[reading.hidden1, reading.hidden2].forEach((values, layer) => {
     const top = Math.max(...values, 1e-6)
     values.forEach((v, k) => {
@@ -47,16 +48,16 @@ export function network(grid: Grid, strength: Float32Array, net: Net, reading: R
   })
   reading.chances.forEach((chance, k) => {
     const [x, y, z] = outSpot(k), win = k === reading.digit, i = d.take(k)
-    d.put(i, x, y, z, 2.3, 1.4, win ? SIGNAL : PAPER, 1)
+    d.put(i, x, y, z, 2.3, 1.4, win ? SIGNAL : PAPER, 1, 1)
     ;(d.groups.answers ??= []).push(i)
-    for (let s = 0; s < Math.round(chance * 12); s++) d.add('bars', x + 2.4 + s * 1.25, y, z, 1.1, 1, win ? SIGNAL : CLAY, 1)
+    for (let s = 0; s < Math.round(chance * 12); s++) d.add('bars', x + 2.4 + s * 1.1, y, z, 1.12, 1, win ? SIGNAL : CLAY, 1)
   })
   for (const { layer, from, to } of strongestLinks(net, reading)) {
     const a = layer === 0 ? cell(from) : spot(layer - 1, from), b = layer === 2 ? outSpot(to) : spot(layer, to)
-    const steps = 34
+    const steps = Math.ceil(Math.hypot(b[0] - a[0], b[1] - a[1], b[2] - a[2]) / 0.2)
     for (let s = 1; s < steps; s++) {
       const t = s / steps, bend = Math.sin(Math.PI * t) * 3.5
-      d.add('links', a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * (t * t * (3 - 2 * t)), a[2] + (b[2] - a[2]) * t + bend, 0.42, 0.42, layer === 2 ? SIGNAL : PAPER, 1)
+      d.add('links', a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * (t * t * (3 - 2 * t)), a[2] + (b[2] - a[2]) * t + bend, 0.3, 0.3, layer === 2 ? SIGNAL : PAPER, 1)
     }
   }
   return d

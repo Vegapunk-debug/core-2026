@@ -23,8 +23,8 @@ function fitTitles(root: HTMLElement): void {
     const widest = Math.max(...[...title.children].map((l) => (l as HTMLElement).offsetWidth))
     title.classList.remove('measuring')
     const box = title.parentElement!, room = box.clientWidth - 2 * parseFloat(getComputedStyle(box).paddingLeft), tall = innerHeight * (wide ? 0.27 : 0.17)
-    // The network needs the space, because visitors watch it while they break it.
-    const share = title.id === 't-network' && wide ? 0.6 : 1
+    // Later scenes leave the upper half to their shape. The network gets more, because visitors watch it while they break it.
+    const share = !wide || title.id === 't-opening' ? 1 : title.id === 't-network' ? 0.6 : 0.72
     title.style.fontSize = `${Math.min((room / widest) * 98, tall / title.children.length) * share}px`
   }
 }

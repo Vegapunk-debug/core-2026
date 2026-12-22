@@ -2,7 +2,7 @@ import { errorAt } from '../../brain/descent.ts'
 import { CLAY, Draft, INK, mixed } from '../draft.ts'
 import { homeX, homeZ, type Grid } from '../grid.ts'
 
-export const HALF_X = 42, HALF_Z = 30, RISE = 15
+export const HALF_X = 42, HALF_Z = 30, RISE = 11
 
 /** The floor becomes the error surface: the height of each tile is the error at that spot. */
 export function learning(grid: Grid, strength: Float32Array): Draft {

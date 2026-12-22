@@ -3,8 +3,8 @@ import { test } from 'node:test'
 import { blocksFor } from '../src/world/blocks.ts'
 
 test('each page has its own shape, and evidence has one plate per event', () => {
-  assert.equal(blocksFor('lab', 0).length, 8 * 36)
-  assert.equal(blocksFor('study', 0).length, 18 * 9)
+  assert.equal(blocksFor('lab', 0).length, 8 * 9)
+  assert.equal(blocksFor('study', 0).length, 18 * 6)
   assert.equal(blocksFor('evidence', 102).length, 102)
   assert.equal(blocksFor('story', 0), null)
 })

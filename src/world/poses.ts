@@ -14,24 +14,22 @@ export interface Pose {
   swell: number
 }
 
-const angled = (look: number, span: number): Pose => ({ eye: [-30, 36, 50], look: [0, look, 0], fov: 32, span, day: 1, swell: 0.3 })
-
 export const POSES: Record<string, Pose> = {
-  opening: { eye: [0, 52, 37], look: [0, 0, 0], fov: 34, span: 33, lift: 0.15, day: 0, swell: 1 },
-  rules: { eye: [8, 48, 50], look: [0, 0, 0], fov: 32, span: 104, lift: 0.13, day: 0.03, swell: 0.2 },
-  learning: { eye: [-30, 62, 68], look: [0, 9, 0], fov: 32, span: 104, lift: 0.2, day: 0.06, swell: 0 },
-  network: { eye: [12, 27, 70], look: [3, 19, -5], fov: 34, span: 96, lift: 0.14, tall: 0.14, day: 0.08, swell: 0.4 },
-  attention: { eye: [-36, 62, 60], look: [0, 6, 4], fov: 32, span: 74, lift: 0.17, day: 0.14, swell: 0.2 },
-  generation: { eye: [0, 21, 92], look: [0, 21, -4], fov: 36, span: 48, lift: 0.13, day: 0.22, swell: 0.5 },
-  agents: { eye: [18, 88, 70], look: [0, 0, 4], fov: 32, span: 62, lift: 0.15, day: 0.86, swell: 0 },
-  year: { eye: [-14, 70, 62], look: [0, 0, 4], fov: 32, span: 146, lift: 0.14, day: 1, swell: 0 },
-  futures: { eye: [0, 40, 74], look: [0, 8, -8], fov: 36, span: 100, lift: 0.17, day: 1, swell: 0.3 },
-  atlas: { eye: [16, 58, 56], look: [0, 0, 0], fov: 32, span: 100, day: 1, swell: 0 },
-  lab: angled(2, 66),
-  study: angled(11, 66),
-  founder: angled(4, 62),
-  journey: angled(4, 86),
-  evidence: { eye: [-14, 20, 62], look: [0, 19, -4], fov: 34, span: 70, day: 1, swell: 0.3 },
+  opening: { eye: [0, 62, 44], look: [0, 0, 0], fov: 34, span: 33, lift: 0.14, day: 0, swell: 1 },
+  rules: { eye: [11, 48, 87], look: [0, 0, 0], fov: 32, span: 104, lift: 0.16, day: 0.03, swell: 0.2 },
+  learning: { eye: [-52, 126, 176], look: [0, 9, 0], fov: 32, span: 104, lift: 0.18, day: 0.06, swell: 0 },
+  network: { eye: [15, 29, 91], look: [3, 19, -5], fov: 34, span: 96, lift: 0.13, tall: 0.14, day: 0.08, swell: 0.4 },
+  attention: { eye: [-55, 55, 104], look: [0, 6, 4], fov: 32, span: 74, lift: 0.19, day: 0.14, swell: 0.2 },
+  generation: { eye: [0, 21, 140], look: [0, 21, -4], fov: 36, span: 48, lift: 0.12, tall: 0.04, day: 0.22, swell: 0.5 },
+  agents: { eye: [23, 81, 113], look: [0, 0, 4], fov: 32, span: 62, lift: 0.15, day: 0.86, swell: 0 },
+  year: { eye: [-21, 66, 124], look: [0, 0, 4], fov: 32, span: 146, lift: 0.13, day: 1, swell: 0 },
+  futures: { eye: [0, 36, 129], look: [0, 8, -8], fov: 36, span: 100, lift: 0.16, day: 1, swell: 0.3 },
+  atlas: { eye: [22, 82, 123], look: [0, 0, 0], fov: 32, span: 100, lift: 0.20, day: 1, swell: 0 },
+  lab: { eye: [-35, 43, 79], look: [0, 2, 0], fov: 32, span: 66, lift: 0.13, day: 1, swell: 0.3 },
+  study: { eye: [-63, 53, 103], look: [0, 11, 0], fov: 32, span: 66, lift: 0.13, day: 1, swell: 0.3 },
+  founder: { eye: [-37, 47, 80], look: [0, 4, 0], fov: 32, span: 62, lift: 0.14, day: 1, swell: 0.3 },
+  journey: { eye: [-23, 42, 79], look: [0, 4, 0], fov: 32, span: 86, lift: 0.17, day: 1, swell: 0.3 },
+  evidence: { eye: [-16, 20, 73], look: [0, 19, -4], fov: 34, span: 70, lift: 0.10, day: 1, swell: 0.3 },
 }
 
 export const smooth = (t: number) => { const v = Math.min(1, Math.max(0, t)); return v * v * (3 - 2 * v) }
