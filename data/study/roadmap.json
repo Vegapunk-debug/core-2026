@@ -1,0 +1,227 @@
+[
+  {
+    "focus": "Close your gaps",
+    "skills": [
+      "python",
+      "maths"
+    ],
+    "job": "Solve easy array and hash map problems.",
+    "ai": "Write a training loop for linear regression by hand.",
+    "founder": "List 20 problems you have seen people struggle with.",
+    "outcome": "Retake the diagnostic and move at least 2 areas up a level.",
+    "project": "A command-line data cleaner with tests.",
+    "review": "Which gaps are left, and do they block next month?"
+  },
+  {
+    "focus": "One honest model",
+    "skills": [
+      "ml"
+    ],
+    "job": "Practise SQL joins and grouping.",
+    "ai": "Compare a baseline, logistic regression and a tree model.",
+    "founder": "Pick 3 problems and list who has them.",
+    "outcome": "Beat a simple baseline on held-out data and explain 20 errors.",
+    "project": "Improved customer churn repo with correct scores and a cost-based threshold.",
+    "review": "Can you explain every number in the README?"
+  },
+  {
+    "focus": "Talk to users",
+    "skills": [
+      "dsa"
+    ],
+    "job": "Do two pointers, sliding window and stacks.",
+    "ai": "Learn how to build a labelled test set.",
+    "founder": "Interview 10 people about what they do today, not about your idea.",
+    "outcome": "10 written interviews and 1 problem that at least 4 people raised.",
+    "project": "A public interview summary with names removed.",
+    "review": "Continue with this problem, or go back to the list?"
+  },
+  {
+    "focus": "Deep learning from scratch",
+    "skills": [
+      "dl"
+    ],
+    "job": "Explain bias, variance and leakage aloud.",
+    "ai": "Build a small network without a framework, then in PyTorch.",
+    "founder": "Sketch the smallest test of the chosen problem.",
+    "outcome": "Match the PyTorch result within 1 percentage point.",
+    "project": "A tiny neural network library with gradient checks.",
+    "review": "Can you write back-propagation on paper?"
+  },
+  {
+    "focus": "Vision in the real world",
+    "skills": [
+      "dl"
+    ],
+    "job": "Do trees and binary search.",
+    "ai": "Fine-tune a vision model and test it outside the lab.",
+    "founder": "Show the sketch to 5 of the people you interviewed.",
+    "outcome": "Per-class F1 on held-out images and on 100 photos you took.",
+    "project": "Improved crop disease repo with an in-browser demo.",
+    "review": "How far did the score fall on real photos, and why?"
+  },
+  {
+    "focus": "Transformers",
+    "skills": [
+      "llm"
+    ],
+    "job": "Practise window functions in SQL.",
+    "ai": "Implement self-attention and train a tiny language model.",
+    "founder": "Offer to do the job by hand for 2 people.",
+    "outcome": "Reproduce attention on a 5-word example with no library.",
+    "project": "A small text generator with its training log.",
+    "review": "First half-year review: which track is behind?"
+  },
+  {
+    "focus": "Retrieval that can be trusted",
+    "skills": [
+      "llm"
+    ],
+    "job": "Do graphs and breadth-first search.",
+    "ai": "Build retrieval and compare 3 ways of splitting documents.",
+    "founder": "Record what the manual version saves people.",
+    "outcome": "A 50-question test set with the retrieval hit rate reported.",
+    "project": "A question-answering app that shows its sources and can say it does not know.",
+    "review": "Which wrong answers would hurt a real user?"
+  },
+  {
+    "focus": "Ship like an engineer",
+    "skills": [
+      "deploy"
+    ],
+    "job": "Describe one system design in 30 minutes.",
+    "ai": "Add containers, automated tests and monitoring.",
+    "founder": "Put up one page that explains the offer and takes sign-ups.",
+    "outcome": "Tests run on every push, and response time is reported at the 95th percentile.",
+    "project": "A model API with a dashboard and a rollback guide.",
+    "review": "Could someone else run this from the README?"
+  },
+  {
+    "focus": "A first working product",
+    "skills": [
+      "deploy",
+      "llm"
+    ],
+    "job": "Turn three projects into resume lines with evidence.",
+    "ai": "Log cost and failures for every request.",
+    "founder": "Build the smallest useful version for the chosen problem.",
+    "outcome": "5 people use it for real work at least twice.",
+    "project": "The first version of your product.",
+    "review": "Did people come back without a reminder?"
+  },
+  {
+    "focus": "Agents with limits",
+    "skills": [
+      "llm"
+    ],
+    "job": "Do dynamic programming basics.",
+    "ai": "Build an agent with 3 tools and an approval step.",
+    "founder": "Fix the most common reason people stop.",
+    "outcome": "Task success rate over 40 fixed tasks, before and after one change.",
+    "project": "An agent with a replayable log of each step.",
+    "review": "What is the worst thing it could do, and what stops it?"
+  },
+  {
+    "focus": "Ask for money",
+    "skills": [
+      "sql"
+    ],
+    "job": "Do 2 mock interviews and log weak answers.",
+    "ai": "Work out the cost per successful task.",
+    "founder": "Ask 10 users to pay, and write down every reason for a no.",
+    "outcome": "At least 1 payment, or 10 written reasons why not.",
+    "project": "A pricing page and a cost calculator for your product.",
+    "review": "Keep going, change the problem, or stop?"
+  },
+  {
+    "focus": "Evaluation",
+    "skills": [
+      "ml",
+      "llm"
+    ],
+    "job": "Practise explaining precision and recall simply.",
+    "ai": "Compare a model judge with human ratings.",
+    "founder": "Track one measure of real use every week.",
+    "outcome": "Agreement between judge and human on 100 answers.",
+    "project": "A reusable evaluation kit used by two of your projects.",
+    "review": "One-year review: job, startup or study? Use the decision guide."
+  },
+  {
+    "focus": "Fine-tuning",
+    "skills": [
+      "dl",
+      "llm"
+    ],
+    "job": "Design a recommendation system aloud.",
+    "ai": "Fine-tune a small open model and compare it with prompting.",
+    "founder": "Interview 5 people who stopped using the product.",
+    "outcome": "Report quality and cost for 3 approaches on the same 100 examples.",
+    "project": "A fine-tuning report with data, code and results.",
+    "review": "Was fine-tuning worth it?"
+  },
+  {
+    "focus": "Security",
+    "skills": [
+      "deploy",
+      "llm"
+    ],
+    "job": "Do heaps and intervals.",
+    "ai": "Attack your own agent with prompt injection, then fix it.",
+    "founder": "Write a plain privacy page for your product.",
+    "outcome": "30 attack attempts with the block rate before and after.",
+    "project": "A security test suite for AI apps.",
+    "review": "Which attack still works?"
+  },
+  {
+    "focus": "Faster and cheaper",
+    "skills": [
+      "deploy"
+    ],
+    "job": "Do 2 timed coding rounds.",
+    "ai": "Try smaller models, caching and batching.",
+    "founder": "Test one new price with new users.",
+    "outcome": "Cut cost per task by 30% without losing more than 2 points of quality.",
+    "project": "A benchmark of cost, speed and quality.",
+    "review": "Which saving mattered most?"
+  },
+  {
+    "focus": "Read and reproduce",
+    "skills": [
+      "dl"
+    ],
+    "job": "Practise a 5-minute project talk.",
+    "ai": "Reproduce one result from a recent paper.",
+    "founder": "Try one way of reaching 50 new people.",
+    "outcome": "1 main result reproduced, with any difference explained.",
+    "project": "A public reproduction with notes on what failed.",
+    "review": "What did the paper leave out?"
+  },
+  {
+    "focus": "Interview season",
+    "skills": [
+      "dsa",
+      "sql",
+      "ml"
+    ],
+    "job": "Apply to 20 well-matched roles and track replies.",
+    "ai": "Rewrite your best three READMEs.",
+    "founder": "Automate the most repetitive part of running the product.",
+    "outcome": "4 mock interviews with scores that rise.",
+    "project": "A portfolio page with three measured projects.",
+    "review": "Where in the process do you lose out?"
+  },
+  {
+    "focus": "Decide with evidence",
+    "skills": [
+      "ml",
+      "llm",
+      "deploy"
+    ],
+    "job": "Compare any offers on learning, pay and time.",
+    "ai": "Write up the hardest technical problem you solved.",
+    "founder": "Review revenue, repeat use and your own energy.",
+    "outcome": "1 written decision based on 18 months of results.",
+    "project": "A public write-up of what you built and learned.",
+    "review": "What would make you change this decision in 6 months?"
+  }
+]
