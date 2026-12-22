@@ -148,6 +148,26 @@
         "startups": "If you sell to schools or employers in Europe, plan for this in 2027.",
         "daily": "People get clearer rights when AI affects a job or a school place."
       }
+    },
+    {
+      "id": "science-check",
+      "claim": "At least one 2026 maths result found mainly by AI will be confirmed by independent experts during 2027.",
+      "low": 70,
+      "high": 90,
+      "reasoning": "OpenAI published two sets of results in 2026 and paid for help with checking them. With that many claims, one surviving careful review is likely.",
+      "assumes": "Experts have time to check, and the full proofs stay public.",
+      "wrongIf": "By the end of 2027 no such result has been accepted by a journal or an independent group of experts.",
+      "sourceDate": "2026-10-15",
+      "sources": [
+        "https://openai.com/index/sharing-ai-progress-in-mathematics",
+        "https://openai.com/index/ten-advances-in-mathematics"
+      ],
+      "effects": {
+        "students": "Reading and checking a proof is worth more than ever.",
+        "jobs": "Researchers spend more time choosing questions and testing answers.",
+        "startups": "Tools that verify results may matter more than tools that produce them.",
+        "daily": "Little change at first. New medicines and materials take years."
+      }
     }
   ],
   "unknown": []
