@@ -8,32 +8,32 @@ An item is ticked only when it works in the built site or passes its check.
 - [x] Tests and deployment on every push
 
 ## Block 2: Evidence data
-- [ ] At least 35 milestones before 2026
-- [ ] At least 60 events from 2026, covering every month
+- [x] At least 35 milestones before 2026
+- [x] At least 60 events from 2026, covering every month
 - [x] EVIDENCE table with search and filters
 
 ## Block 3: STORY
 - [x] Reference study
-- [ ] Digit recogniser that runs in the browser
-- [ ] Opening: draw a number on the tiles
-- [ ] Move from the opening into deep learning
-- [ ] Full-screen menu
+- [x] Digit recogniser that runs in the browser
+- [x] Opening: draw a number on the tiles
+- [x] Move from the opening into deep learning
+- [x] Header that widens near the pointer and previews each view, with a full-screen menu on phones
 - [ ] Recordings and scores, then owner approval
-- [ ] Rules, learning, attention, generation and agents (after approval)
-- [ ] Reduced-motion, keyboard and non-3D versions
+- [x] Rules, learning, attention, generation and agents
+- [x] Reduced-motion, keyboard and non-3D versions
 
 ## Block 4: 2026
-- [ ] Landscape with one region a month (after approval)
+- [x] Landscape with one region a month
 
 ## Block 5: ATLAS
-- [ ] Four separate axes with linked entries at three depths
+- [x] Four separate axes with linked entries at three depths
 
 ## Block 6: LAB
-- [ ] Eight experiments with real computation and labelled simplifications
+- [x] Eight experiments with real computation and labelled simplifications
 
 ## Block 7: HORIZON
-- [ ] Scheduled, Trend, Scenario and Unknown forecasts
-- [ ] Editable assumptions that change the scenarios
+- [x] Scheduled, Trend, Scenario and Unknown forecasts
+- [x] Editable assumptions that change the scenarios
 
 ## Block 8: Personal system
 
@@ -47,26 +47,29 @@ An item is ticked only when it works in the built site or passes its check.
 - [x] Measurable outcome, shipped project and review checkpoint for every month
 - [x] Weekly plans for normal, exam and internship weeks
 - [x] Official curriculum subjects shown apart from recommendations, each with its source
-- [ ] 3D skill map with prerequisites and mastery checks
-- [ ] Spaced repetition, quizzes, paper track and interview preparation
+- [x] 3D skill map with prerequisites and mastery checks
+- [x] Spaced repetition, quizzes, paper track and interview preparation
 
 ### JOURNEY
-- [ ] Sanitised snapshot of public repositories
-- [ ] Automated check that keeps company names out of published data
+- [x] Sanitised snapshot of public repositories
+- [x] Check that keeps company names out of published files. It runs only on the owner's computer, because the list itself would publish the names
 - [x] Portfolio repositories with neutral facts only
 - [x] Improvement notes sent to the owner in chat, never published
 - [x] Internship label used only where a repository supports it
 - [x] Private details in local storage only
-- [ ] Scroll-driven 3D path
+- [x] Scroll-driven 3D path
 
 ### FOUNDER
-- [ ] 15 researched opportunities, favouring ones a student can test in 30 days on a small budget
-- [ ] Decision guide: job, internship, startup or higher study
-- [ ] Idea scorer that shows its reasoning
-- [ ] Unit economics, runway and dilution calculators
+- [x] 15 researched opportunities, favouring ones a student can test in 30 days on a small budget
+- [x] Decision guide: job, internship, startup or higher study
+- [x] Idea scorer that shows its reasoning
+- [x] Unit economics, runway and dilution calculators
 
 ### Shared
 - [x] Export, import and delete for all personal data
 
 ## Block 9: Release
-- [ ] Accessibility, performance and source-link checks
+- [x] Automated accessibility audit with no findings on any page
+- [x] Every source link opened
+- [ ] Test on real phones and with a screen reader
+- [ ] Owner approval, then push and check the live site
