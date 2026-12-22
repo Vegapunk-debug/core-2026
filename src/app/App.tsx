@@ -6,6 +6,7 @@ import { canDraw3D, startingTier } from '../world/quality.ts'
 import type { World } from '../world/world.ts'
 import { loadModel } from './model.ts'
 import { Year } from './year.tsx'
+import { Atlas } from './atlas.tsx'
 import { Story } from './story.tsx'
 
 const Stage = lazy(() => import('../world/stage.tsx'))
@@ -82,6 +83,7 @@ export function App() {
       </div>
       {preview ? <div className="peek" aria-hidden="true"><span className="title">{VIEWS.find((v) => v.id === preview)!.about}</span></div> : null}
       <Story world={world} header={header} active={view === 'story'} />
+      {view === 'atlas' ? <Atlas world={world} /> : null}
       {view === '2026' ? <Year world={world} /> : null}
     </>
   )

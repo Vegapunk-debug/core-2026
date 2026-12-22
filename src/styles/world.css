@@ -84,3 +84,12 @@
   .months-row { flex-wrap: wrap; }
   .night main .months-row button { flex: 1 1 22%; font-size: 1.2rem; }
 }
+.axes { display: grid; gap: 1.4rem; align-content: start; }
+.axes section { display: grid; gap: 0.4rem; }
+.night main .sheet-3d .row button { padding: 0.35rem 0.65rem; font-weight: 500; background: none; color: var(--fg); border: 1.5px solid var(--fg); }
+.night main .sheet-3d .row button:hover { background: var(--fg); color: var(--bg); }
+.night main .sheet-3d .row button[aria-pressed='true'] { background: var(--signal); border-color: var(--signal); color: var(--ink); }
+.sheet-3d .row { gap: 0.4rem; }
+.facts { display: grid; grid-template-columns: 9.5rem 1fr; gap: 0.6rem 1rem; margin: 0; }
+.facts dd { max-width: 60ch; }
+@media (max-width: 860px) { .facts { grid-template-columns: 1fr; gap: 0.1rem; } .facts dd { margin-bottom: 0.6rem; } .axes { order: 2; } }

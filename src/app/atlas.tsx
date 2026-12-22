@@ -1,0 +1,42 @@
+import { useEffect } from 'react'
+import axes from '../../data/atlas.json'
+import type { World } from '../world/world.ts'
+import { Panel } from './panel.tsx'
+import { poke, play, usePlay } from './store.ts'
+
+const all = axes.flatMap((a) => a.entries.map((e) => ({ ...e, axis: a })))
+
+export function Atlas({ world }: { world: World | null }) {
+  const { type } = usePlay(), chosen = all.find((e) => e.id === type) ?? all[0]
+  const related = all.filter((e) => chosen.related.includes(e.id) || e.related.includes(chosen.id))
+  const pick = (id: string) => { play.type = id; poke() }
+  useEffect(() => { world?.focusOn(type ? `type-${type}` : null) }, [type, world])
+  useEffect(() => () => { play.type = null }, [])
+  return (
+    <Panel title="Every kind of AI" lead="People mix these up because they answer four different questions. One product sits in all four rows at once." world={world} prefix="type-" onPick={pick}>
+      <div className="split">
+        <div className="axes">
+          {axes.map((a) => (
+            <section key={a.id}>
+              <h3>{a.name}</h3>
+              <p className="note">{a.note}</p>
+              <div className="row">{a.entries.map((e) => <button type="button" key={e.id} aria-pressed={e.id === chosen.id} onClick={() => pick(e.id)}>{e.name}</button>)}</div>
+            </section>
+          ))}
+        </div>
+        <article aria-live="polite">
+          <p>{chosen.axis.name}{chosen.status ? `. Status: ${chosen.status.toLowerCase()}` : ''}</p>
+          <h2>{chosen.name}</h2>
+          <p className="lead">{chosen.what}</p>
+          <dl className="facts">
+            <dt>Everyday example</dt><dd>{chosen.example}</dd>
+            <dt>How it works</dt><dd>{chosen.how}</dd>
+            <dt>Good at</dt><dd>{chosen.strengths}</dd>
+            <dt>Weak at</dt><dd>{chosen.limits}</dd>
+          </dl>
+          <div className="row"><span>Connected to</span>{related.map((e) => <button type="button" key={e.id} onClick={() => pick(e.id)}>{e.name}</button>)}</div>
+        </article>
+      </div>
+    </Panel>
+  )
+}
