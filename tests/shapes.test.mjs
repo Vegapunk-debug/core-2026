@@ -14,6 +14,7 @@ import { attention } from '../src/world/shapes/attention.ts'
 import { generation } from '../src/world/shapes/generation.ts'
 import { dayOfYear, year } from '../src/world/shapes/year.ts'
 import { futures, pathPoint } from '../src/world/shapes/futures.ts'
+import { atlas } from '../src/world/shapes/atlas.ts'
 import { agents } from '../src/world/shapes/agents.ts'
 
 const net = openModel(JSON.parse(await readFile(new URL('../data/model/digits.json', import.meta.url), 'utf8')))
@@ -69,4 +70,9 @@ test('futures: three paths start together and end apart', () => {
   sound(futures(grid, strength))
   assert.deepEqual(pathPoint(0, 0).map(Math.abs), pathPoint(2, 0).map(Math.abs))
   assert.ok(pathPoint(2, 1)[0] - pathPoint(0, 1)[0] > 80)
+})
+test('atlas: each type of AI has its own block', async () => {
+  const axes = JSON.parse(await readFile(new URL('../data/atlas.json', import.meta.url), 'utf8')), s = atlas(grid, strength, axes)
+  sound(s)
+  assert.equal(Object.keys(s.groups).length, axes.flatMap((a) => a.entries).length)
 })
