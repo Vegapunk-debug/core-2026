@@ -911,6 +911,28 @@
     "verifiedAt": "2026-12-22"
   },
   {
+    "id": "navier-stokes-dispute",
+    "date": "2026-09-08",
+    "datePrecision": "day",
+    "title": "A famous maths problem and a fight over credit",
+    "summary": "A New York University mathematician said an OpenAI effort built on his team's unpublished work. OpenAI then published its own proof on the same problem.",
+    "category": "science",
+    "entities": [
+      "OpenAI",
+      "Tristan Buckmaster"
+    ],
+    "impact": "It raised the question of who deserves credit when people and AI work on the same idea.",
+    "sources": [
+      {
+        "url": "https://techcrunch.com/2026/09/08/openai-fought-dirty-on-career-making-math-problem-says-nyu-mathematician/",
+        "kind": "secondary"
+      }
+    ],
+    "vendorClaim": true,
+    "confidence": "medium",
+    "verifiedAt": "2026-12-22"
+  },
+  {
     "id": "gpt-6-1-sol",
     "date": "2026-09-29",
     "datePrecision": "day",
