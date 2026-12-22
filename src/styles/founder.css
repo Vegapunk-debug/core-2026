@@ -1,8 +1,3 @@
-.path { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); gap: 4px; }
-.sheet .path li { max-width: none; display: grid; gap: 0.5rem; align-content: start; padding: 0.8rem 1rem 1.2rem 0; border-top: 6px solid var(--ink); }
-.path h3 { font-family: 'Anybody Variable', sans-serif; font-size: 1.45rem; font-variation-settings: 'wdth' 92, 'wght' 780; line-height: 1.05; }
-.sheet .path .is-now { border-top: 16px solid var(--signal); }
-.path .is-done h3 { text-decoration: line-through; text-decoration-thickness: 3px; }
 .scale { border: 0; padding: 0; margin: 0; display: grid; gap: 0.3rem; }
 .scale legend { font-weight: 650; padding: 0; margin-bottom: 0.3rem; }
 .scale > div { display: grid; grid-template-columns: repeat(5, 1fr); gap: 4px; }

@@ -5,6 +5,7 @@ import { openPage } from '../page.ts'
 import { YourData, usePersonal } from '../personal.tsx'
 import { Path } from './path.tsx'
 import { Picks } from './picks.tsx'
+import { Next } from './next.tsx'
 
 openPage('journey')
 
@@ -14,6 +15,7 @@ function Page() {
     <>
       <Path />
       <Picks />
+      <Next me={me} />
       <YourData me={me} blocked={blocked} />
     </>
   )
