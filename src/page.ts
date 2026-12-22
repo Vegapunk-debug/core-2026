@@ -4,9 +4,9 @@ import { mountBand } from './band'
 import { byId } from './dom'
 import { mountHeader } from './header'
 
-/** Shared opening of every content page: the header, and the title standing in front of that page's shape. */
-export function openPage(view: string): void {
-  const band = mountBand(byId('band'), view)
+/** Shared opening of every content page: the header, and the title standing in front of a shape, normally that page's own. */
+export function openPage(view: string, shape = view): void {
+  const band = mountBand(byId('band'), shape)
   mountHeader(view, (id) => band.show(id))
 }
 
