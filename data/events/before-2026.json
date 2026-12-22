@@ -793,5 +793,28 @@
     "vendorClaim": false,
     "confidence": "high",
     "verifiedAt": "2026-12-22"
+  },
+  {
+    "id": "nobel-chemistry-2024",
+    "date": "2024-10-09",
+    "datePrecision": "day",
+    "title": "A chemistry Nobel for protein design and prediction",
+    "summary": "Half the prize went to David Baker for designing proteins. Demis Hassabis and John Jumper shared the other half for predicting protein structures with AlphaFold.",
+    "category": "science",
+    "entities": [
+      "David Baker",
+      "Demis Hassabis",
+      "John Jumper"
+    ],
+    "impact": "It recognised AI as a tool that solves problems in other sciences.",
+    "sources": [
+      {
+        "url": "https://www.nobelprize.org/prizes/chemistry/2024/press-release/",
+        "kind": "primary"
+      }
+    ],
+    "vendorClaim": false,
+    "confidence": "high",
+    "verifiedAt": "2026-12-22"
   }
 ]
