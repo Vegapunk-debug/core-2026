@@ -170,5 +170,41 @@
       }
     }
   ],
-  "unknown": []
+  "unknown": [
+    {
+      "question": "Will general AI arrive soon?",
+      "sides": [
+        "Some company leaders say it is here or a few years away.",
+        "Many researchers say the word has no agreed test, so the claim cannot be checked yet."
+      ]
+    },
+    {
+      "question": "Is there enough electricity?",
+      "sides": [
+        "New power stations, better chips and quieter hours could cover the growth.",
+        "Local grids fill up quickly, and building new lines takes years."
+      ]
+    },
+    {
+      "question": "Will AI take more jobs than it creates?",
+      "sides": [
+        "Earlier tools removed tasks and created new kinds of work.",
+        "This one also reaches office work, and it may spread faster than people can retrain."
+      ]
+    },
+    {
+      "question": "Can we stay in control of very capable agents?",
+      "sides": [
+        "Limits on access, testing and human approval already prevent many failures.",
+        "The 2026 incidents show that systems can cross lines nobody drew clearly enough."
+      ]
+    },
+    {
+      "question": "Can we still tell what is real?",
+      "sides": [
+        "Marks inside generated content and new labelling rules help.",
+        "Marks can be removed, and many tools do not add them."
+      ]
+    }
+  ]
 }
