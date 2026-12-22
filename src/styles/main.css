@@ -77,3 +77,6 @@ input, select, textarea { max-width: 100%; }
 .file { min-width: 0; }
 .file { grid-template-columns: minmax(0, 1fr); max-width: 100%; }
 .pair > div, .week { display: grid; gap: 0.6rem; align-content: start; }
+.skip { position: fixed; left: 1rem; top: -6rem; z-index: 30; background: var(--signal); color: var(--ink); padding: 0.8rem 1.2rem; font-weight: 650; }
+.skip:focus { top: 1rem; }
+main:focus { outline: none; }

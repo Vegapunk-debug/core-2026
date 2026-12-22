@@ -15,12 +15,13 @@
     <script type="module" src="/src/evidence.ts"></script>
   </head>
   <body class="sheet">
+    <a class="skip" href="#main">Skip to the content</a>
     <header id="header"></header>
     <div class="band" id="band">
       <h1>Every event and its source</h1>
       <p class="lead">Each source below was opened and read. A company describing its own product is marked as a company claim.</p>
     </div>
-    <main>
+    <main id="main" tabindex="-1">
       <div id="strip" class="strip" role="group" aria-label="Events by year, then by month in 2026"></div>
       <p>One tile for each event. Grey tiles include a company's own claims. Choose a year or month to see only those events.</p>
       <form class="filters" role="search">
