@@ -175,6 +175,27 @@
     "verifiedAt": "2026-12-22"
   },
   {
+    "id": "word2vec",
+    "date": "2013-01-16",
+    "datePrecision": "day",
+    "title": "Words become useful lists of numbers",
+    "summary": "Researchers at Google showed a fast way to turn each word into a list of numbers, so that words used in similar ways end up close together.",
+    "category": "research",
+    "entities": [
+      "Google"
+    ],
+    "impact": "Almost every language system since then starts by turning words into numbers in this spirit.",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/1301.3781",
+        "kind": "primary"
+      }
+    ],
+    "vendorClaim": false,
+    "confidence": "high",
+    "verifiedAt": "2026-12-22"
+  },
+  {
     "id": "alphago-nature",
     "date": "2016-01-27",
     "datePrecision": "day",
