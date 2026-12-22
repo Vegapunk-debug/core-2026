@@ -32,6 +32,8 @@ export function Story({ world, header, active }: { world: World | null; header: 
     const el = root.current!
     const fit = () => fitTitles(el)
     fit()
+    // Measured again once the display font is here, because the fallback is much narrower.
+    void document.fonts.load("820 100px 'Anybody Variable'").then(fit)
     addEventListener('resize', fit)
     return () => removeEventListener('resize', fit)
   }, [])
