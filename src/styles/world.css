@@ -59,3 +59,28 @@
   .act { gap: 0.5rem 0.8rem; }
 }
 @media (prefers-reduced-motion: reduce) { .stage, .words button { transition: none; } }
+
+.panel { position: relative; z-index: 1; }
+.window { height: 58svh; cursor: pointer; }
+.sheet-3d { background: var(--bg); color: var(--fg); min-height: 42svh; padding: 1.6rem clamp(1rem, 2.2vw, 2.4rem) 4rem; display: grid; gap: 1.2rem; }
+.sheet-3d > * { min-width: 0; }
+.sheet-3d h1 { font-size: clamp(2rem, 5.2vw, 5rem); font-variation-settings: 'wdth' 125, 'wght' 820; letter-spacing: -0.04em; line-height: 0.95; }
+.sheet-3d h2 { font-size: clamp(1.5rem, 2.6vw, 2.5rem); }
+.split { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 1.5rem clamp(1.5rem, 4vw, 4rem); }
+.split article { display: grid; gap: 0.8rem; align-content: start; }
+.split article > p { max-width: 62ch; }
+.months-row { display: flex; gap: 4px; }
+.night main .months-row button { flex: calc(1 + 2 * var(--g)) 1 0; min-width: 0; background: none; color: var(--fg); padding: 0.5rem 0 0; text-align: left; border-top: calc(4px + 14px * var(--g)) solid var(--fg); font: 800 clamp(0.95rem, 1.7vw, 1.8rem)/1 'Anybody Variable', sans-serif; font-variation-settings: 'wdth' calc(56 + 94 * var(--g)); overflow: hidden; }
+.night main .months-row button[aria-pressed='true'] { border-color: var(--signal); }
+.night main .picks button { background: none; color: var(--fg); text-align: left; padding: 0.45rem 0; font-weight: 500; width: 100%; border-bottom: 1px solid currentColor; }
+.night main .picks button:hover { text-decoration: underline; text-underline-offset: 0.2em; }
+.night main .picks button[aria-pressed='true'] { font-weight: 700; border-bottom: 4px solid var(--signal); }
+.night main .sheet-3d .act button { background: var(--fg); color: var(--bg); }
+.night main .sheet-3d .act button:hover { background: var(--signal); color: var(--ink); }
+.night main button:disabled { opacity: 0.35; cursor: default; }
+@media (max-width: 860px) {
+  .window { height: 46svh; }
+  .split { grid-template-columns: 1fr; }
+  .months-row { flex-wrap: wrap; }
+  .night main .months-row button { flex: 1 1 22%; font-size: 1.2rem; }
+}
