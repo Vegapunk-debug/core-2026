@@ -110,6 +110,25 @@
         "startups": "The model alone is not an advantage. Data, trust and customers are.",
         "daily": "More private assistants that run on your own devices."
       }
+    },
+    {
+      "id": "ai-job-cuts",
+      "claim": "US employers will name AI as a reason for more job cuts in 2027 than in 2026.",
+      "low": 60,
+      "high": 80,
+      "reasoning": "The count for November 2026 was 20,992, the highest month since May, and reports put the year well above 2025.",
+      "assumes": "Employers keep giving AI as a reason. That is what they say, which is not proof that AI did the work.",
+      "wrongIf": "The yearly total from Challenger, Gray & Christmas is lower for 2027 than for 2026.",
+      "sourceDate": "2026-12-03",
+      "sources": [
+        "https://www.cfodive.com/news/ai-related-job-cuts-resurge-november-layoffs/876337/"
+      ],
+      "effects": {
+        "students": "Aim for work where you can show judgement and finished projects.",
+        "jobs": "Routine office tasks face the most pressure. Roles that combine tools with responsibility hold up better.",
+        "startups": "Selling savings on staff brings customers and also real opposition.",
+        "daily": "Expect more automatic first replies, and ask for a person when it matters."
+      }
     }
   ],
   "unknown": []
