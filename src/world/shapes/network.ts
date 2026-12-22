@@ -53,7 +53,7 @@ export function network(grid: Grid, strength: Float32Array, net: Net, reading: R
     for (let s = 0; s < Math.round(chance * 12); s++) d.add('bars', x + 2.4 + s * 1.1, y, z, 1.12, 1, win ? SIGNAL : CLAY, 1)
   })
   for (const { layer, from, to } of strongestLinks(net, reading)) {
-    const a = layer === 0 ? cell(from) : spot(layer - 1, from), b = layer === 2 ? outSpot(to) : spot(layer, to)
+    const a = layer === 0 ? cell(from) : spot(layer - 1, from), b: Point = layer === 2 ? [outSpot(to)[0] - 1.3, outSpot(to)[1], outSpot(to)[2]] : spot(layer, to)
     const steps = Math.ceil(Math.hypot(b[0] - a[0], b[1] - a[1], b[2] - a[2]) / 0.2)
     for (let s = 1; s < steps; s++) {
       const t = s / steps, bend = Math.sin(Math.PI * t) * 3.5

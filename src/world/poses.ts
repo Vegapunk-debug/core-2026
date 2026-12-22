@@ -18,7 +18,7 @@ export const POSES: Record<string, Pose> = {
   opening: { eye: [0, 62, 44], look: [0, 0, 0], fov: 34, span: 33, lift: 0.14, day: 0, swell: 1 },
   rules: { eye: [11, 48, 87], look: [0, 0, 0], fov: 32, span: 104, lift: 0.16, day: 0.03, swell: 0.2 },
   learning: { eye: [-52, 126, 176], look: [0, 9, 0], fov: 32, span: 104, lift: 0.18, day: 0.06, swell: 0 },
-  network: { eye: [15, 29, 91], look: [3, 19, -5], fov: 34, span: 96, lift: 0.13, tall: 0.14, day: 0.08, swell: 0.4 },
+  network: { eye: [16, 30, 98], look: [3, 19, -5], fov: 34, span: 96, lift: 0.15, tall: 0.14, day: 0.08, swell: 0.4 },
   attention: { eye: [-55, 55, 104], look: [0, 6, 4], fov: 32, span: 74, lift: 0.19, day: 0.14, swell: 0.2 },
   generation: { eye: [0, 21, 140], look: [0, 21, -4], fov: 36, span: 48, lift: 0.12, tall: 0.04, day: 0.22, swell: 0.5 },
   agents: { eye: [23, 81, 113], look: [0, 0, 4], fov: 32, span: 62, lift: 0.15, day: 0.86, swell: 0 },
