@@ -124,6 +124,7 @@ export class World {
   show(name: string, seconds = 1.5): void {
     if (this.solo?.name === name) { this.solo.home = false; return }
     if (this.pair[0]) this.freeze()
+    else this.load(this.story[0] ?? name, 'A')
     this.pair = ['*', name]
     this.load(name, 'B')
     this.spot = null
