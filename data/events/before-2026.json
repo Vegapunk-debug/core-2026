@@ -623,6 +623,27 @@
     "verifiedAt": "2026-12-22"
   },
   {
+    "id": "instructgpt",
+    "date": "2022-03-04",
+    "datePrecision": "day",
+    "title": "People teach a model to follow instructions",
+    "summary": "OpenAI had people rank model answers, then trained the model to prefer the ones they liked.",
+    "category": "research",
+    "entities": [
+      "OpenAI"
+    ],
+    "impact": "The same method helped make ChatGPT useful to ordinary people.",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2203.02155",
+        "kind": "primary"
+      }
+    ],
+    "vendorClaim": false,
+    "confidence": "high",
+    "verifiedAt": "2026-12-22"
+  },
+  {
     "id": "chatgpt-launch",
     "date": "2022-11-30",
     "datePrecision": "day",
