@@ -1047,6 +1047,27 @@
     "verifiedAt": "2026-12-22"
   },
   {
+    "id": "openai-dots",
+    "date": "2026-09-29",
+    "datePrecision": "day",
+    "title": "OpenAI introduces personal agents called dots",
+    "summary": "Each person starts with one named helper that works on tasks over time.",
+    "category": "product",
+    "entities": [
+      "OpenAI"
+    ],
+    "impact": "The product people pay for moved from answers towards finished work.",
+    "sources": [
+      {
+        "url": "https://openai.com/index/introducing-dots",
+        "kind": "primary"
+      }
+    ],
+    "vendorClaim": true,
+    "confidence": "high",
+    "verifiedAt": "2026-12-22"
+  },
+  {
     "id": "gpt-6-for-everyone",
     "date": "2026-10-07",
     "datePrecision": "day",
