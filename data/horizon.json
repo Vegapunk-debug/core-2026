@@ -50,6 +50,27 @@
       ]
     }
   ],
-  "forecasts": [],
+  "forecasts": [
+    {
+      "id": "longer-tasks",
+      "claim": "By the end of 2027, the best AI systems will finish software tasks at least four times longer than those at the end of 2026, half the time.",
+      "low": 60,
+      "high": 85,
+      "reasoning": "METR measures how long a task AI can finish with even odds. It found the length has been doubling about every 131 days since 2023. At that speed 2027 would bring almost three doublings. Two would be enough.",
+      "assumes": "The trend continues at two thirds of its speed or better, and the test still has tasks long enough to measure.",
+      "wrongIf": "METR's published measurements show fewer than two doublings during 2027.",
+      "sourceDate": "2026-01-29",
+      "sources": [
+        "https://metr.org/blog/2026-1-29-time-horizon-1-1/",
+        "https://metr.org/time-horizons/"
+      ],
+      "effects": {
+        "students": "Learn to define a task clearly and check the result. Typing code matters less.",
+        "jobs": "More work is handed over in larger pieces, so reviewing becomes a bigger share of the job.",
+        "startups": "Products can take on whole jobs, but only where a mistake is cheap to undo.",
+        "daily": "An assistant may finish an errand that takes you an afternoon. It will still fail often enough to need checking."
+      }
+    }
+  ],
   "unknown": []
 }
