@@ -24,6 +24,7 @@
   { "word": "Parameter", "means": "One of the numbers a model adjusts while learning.", "like": "One dial on that wall." },
   { "word": "Prompt", "means": "What you give a model to work from.", "like": "The question and the background you hand to a helper." },
   { "word": "Prompt injection", "means": "Hidden text that tricks a model into following someone else's instructions.", "like": "A note slipped into your assistant's papers." },
+  { "word": "Pruning", "means": "Removing numbers that matter little, so a model becomes smaller.", "like": "Cutting thin branches while the tree keeps its shape." },
   { "word": "Reasoning model", "means": "A model trained to work through steps before it answers.", "like": "Using scrap paper in a maths test." },
   { "word": "Reinforcement learning", "means": "Learning by trying things and receiving rewards.", "like": "Teaching a dog with treats." },
   { "word": "Retrieval", "means": "Looking something up before answering.", "like": "Checking the book instead of trusting your memory." },

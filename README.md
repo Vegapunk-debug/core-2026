@@ -10,7 +10,7 @@ Draw a number and watch a real AI read it. Then see how AI started, how it works
 | --- | --- |
 | Story | Scroll through nine scenes made from the same tiles, each with its real history |
 | 2026 | Walk through 61 events, month by month |
-| Atlas | Tell 25 types of AI apart, and look up 31 words |
+| Atlas | Tell 25 types of AI apart, and look up 32 words |
 | Lab | Change eight experiments that run in your browser |
 | Horizon | Move seven limits and see which path to 2027 becomes more likely |
 | Study | Find your gaps, follow a skill map, review cards and read papers |
