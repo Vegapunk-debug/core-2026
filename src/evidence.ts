@@ -40,10 +40,10 @@ function draw() {
   byId('count').textContent = shown.length ? `Showing ${shown.length} of ${EVENTS.length} events` : 'No events match. Try fewer words or reset the filters.'
   byId('rows').replaceChildren(...shown.map((e) => el('tr', {},
     el('td', { class: 'measure' }, formatDate(e)),
-    el('td', {}, el('strong', {}, e.title), el('p', {}, e.summary), ...(e.vendorClaim ? [el('p', { class: 'note' }, 'Includes company claims')] : [])),
-    el('td', {}, e.confidence),
-    el('td', {}, ...e.sources.map((s) => el('div', {}, sourceLink(s.url), ` (${s.kind})`))),
-    el('td', { class: 'measure' }, e.verifiedAt))))
+    el('td', {}, el('strong', { class: 'event-title' }, e.title), el('p', {}, e.summary), ...(e.vendorClaim ? [el('p', { class: 'note' }, 'Includes company claims')] : [])),
+    el('td', { 'data-label': 'Confidence' }, e.confidence),
+    el('td', { 'data-label': 'Sources' }, ...e.sources.map((s) => el('div', {}, sourceLink(s.url), ` (${s.kind})`))),
+    el('td', { class: 'measure', 'data-label': 'Checked' }, e.verifiedAt))))
 }
 
 for (const control of [q, period, category, confidence]) control.addEventListener('input', draw)

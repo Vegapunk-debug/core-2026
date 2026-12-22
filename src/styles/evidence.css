@@ -6,3 +6,16 @@
 .strip button:hover { background: none; color: inherit; font-variation-settings: 'wdth' 100; }
 .strip button:hover i, .strip button[aria-pressed='true'] i { background: var(--signal); }
 .strip button[aria-pressed='true'] { background: none; color: inherit; font-variation-settings: 'wdth' 110; }
+.event-title { display: block; font: 740 clamp(1.3rem, 2.1vw, 2rem)/1.05 'Anybody Variable', sans-serif; font-variation-settings: 'wdth' 84; letter-spacing: -0.02em; max-width: 30ch; margin-bottom: 0.4rem; }
+tbody tr { transition: background 0.2s; }
+tbody tr:hover { background: var(--ink); color: var(--paper); }
+tbody td:first-child { padding-left: 0.6rem; white-space: nowrap; }
+@media (max-width: 860px) {
+  table, tbody, tr, td { display: block; min-width: 0; }
+  thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  tbody tr { border-top: 6px solid var(--ink); padding: 0.7rem 0 1.3rem; }
+  tbody td, tbody td:first-child { border: 0; padding: 0.15rem 0; }
+  td[data-label]::before { content: attr(data-label) ': '; font-weight: 650; }
+  td[data-label='Sources'] div { display: inline; margin-right: 0.6rem; }
+}
+@media (prefers-reduced-motion: reduce) { tbody tr { transition: none; } }
