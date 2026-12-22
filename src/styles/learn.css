@@ -18,3 +18,8 @@
 .flash button { background: var(--ink); color: var(--paper); font-weight: 650; padding: 0.7rem 1.2rem; }
 .flash button:hover { background: var(--paper); color: var(--ink); }
 .flash :focus-visible { outline-color: var(--ink); }
+.papers { list-style: none; margin: 0; padding: 0; }
+.sheet .papers li { max-width: none; display: grid; grid-template-columns: 9rem minmax(0, 6fr) minmax(0, 5fr); gap: 0.6rem 2rem; padding: 1.1rem 0; border-top: 1.5px solid var(--ink); }
+.papers li > div { display: grid; gap: 0.5rem; align-content: start; }
+.papers .is-done .answer { text-decoration: line-through; text-decoration-thickness: 2px; }
+@media (max-width: 860px) { .sheet .papers li { grid-template-columns: 1fr; } }

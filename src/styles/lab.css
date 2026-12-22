@@ -41,3 +41,4 @@ input[type='range']::-moz-range-thumb { width: 1.4rem; height: 1.4rem; border-ra
 @media (max-width: 860px) { .steps-log li { grid-template-columns: 1fr; } }
 .thirds { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); gap: 2rem clamp(1.5rem, 3vw, 3rem); }
 .thirds > div { display: grid; gap: 0.8rem; align-content: start; border-top: 6px solid var(--ink); padding-top: 0.8rem; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
