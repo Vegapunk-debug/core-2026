@@ -238,6 +238,27 @@
     "verifiedAt": "2026-12-22"
   },
   {
+    "id": "attention-translation",
+    "date": "2014-09-01",
+    "datePrecision": "day",
+    "title": "A translator learns where to look",
+    "summary": "A translation network learned to focus on the most relevant words of the original sentence each time it wrote a new word.",
+    "category": "research",
+    "entities": [
+      "University of Montreal"
+    ],
+    "impact": "This idea, called attention, became the centre of the transformer three years later.",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/1409.0473",
+        "kind": "primary"
+      }
+    ],
+    "vendorClaim": false,
+    "confidence": "high",
+    "verifiedAt": "2026-12-22"
+  },
+  {
     "id": "alphago-nature",
     "date": "2016-01-27",
     "datePrecision": "day",
