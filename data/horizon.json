@@ -129,6 +129,25 @@
         "startups": "Selling savings on staff brings customers and also real opposition.",
         "daily": "Expect more automatic first replies, and ask for a person when it matters."
       }
+    },
+    {
+      "id": "eu-delay",
+      "claim": "The EU will keep 2 December 2027 as the start for most high-risk rules.",
+      "low": 60,
+      "high": 80,
+      "reasoning": "The date was already moved once in 2026, and the new one is written into law. Another change would need a new political agreement within a few months.",
+      "assumes": "No new crisis or trade dispute pushes lawmakers to reopen the text.",
+      "wrongIf": "EU law is changed again and the date moves.",
+      "sourceDate": "2026-07-27",
+      "sources": [
+        "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+      ],
+      "effects": {
+        "students": "Knowing how to document and test a model becomes a skill employers ask for.",
+        "jobs": "More roles in checking, documentation and risk.",
+        "startups": "If you sell to schools or employers in Europe, plan for this in 2027.",
+        "daily": "People get clearer rights when AI affects a job or a school place."
+      }
     }
   ],
   "unknown": []
