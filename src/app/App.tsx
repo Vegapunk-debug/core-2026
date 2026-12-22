@@ -75,6 +75,13 @@ export function App() {
     if (shape) world?.show(shape); else world?.release()
   }, [view, world, header])
 
+  useEffect(() => {
+    if (!world || view === 'story' || preview) return
+    const look = () => { world.covered = scrollY > innerHeight * 0.6 }
+    look()
+    addEventListener('scroll', look, { passive: true })
+    return () => { removeEventListener('scroll', look); world.covered = false }
+  }, [world, view, preview])
   useEffect(() => { world?.setFramed(view !== 'story' && !preview) }, [world, view, preview])
   useEffect(() => { document.documentElement.classList.toggle('peeking', !!preview) }, [preview])
 

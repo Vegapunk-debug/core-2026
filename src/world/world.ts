@@ -43,6 +43,8 @@ export class World {
   private spot: Vector3 | null = null
   private closer = 0
   private framed = false
+  /** True while text covers the whole scene, so there is nothing to draw. */
+  covered = false
   private frame = 0
 
   constructor(numbers: Float32Array, tier: Tier) {

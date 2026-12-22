@@ -28,7 +28,7 @@ export default function Stage({ world, tier, onReady }: { world: World; tier: Ti
     <Canvas frameloop="never" shadows={tier !== 'low'} dpr={governor.ratio} gl={{ antialias: tier === 'low', powerPreference: 'high-performance' }}
       onCreated={(state) => {
         const start = gsap.ticker.time
-        const tick = (time: number) => { if (!document.hidden) state.advance(time - start) }
+        const tick = (time: number) => { if (!document.hidden && !world.covered) state.advance(time - start) }
         gsap.ticker.add(tick)
         setStop(() => () => gsap.ticker.remove(tick))
         requestAnimationFrame(() => requestAnimationFrame(onReady))
