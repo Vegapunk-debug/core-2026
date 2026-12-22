@@ -776,6 +776,31 @@
     "verifiedAt": "2026-12-22"
   },
   {
+    "id": "qwen-3-8-27b",
+    "date": "2026-08",
+    "datePrecision": "month",
+    "title": "Alibaba's Qwen team shares a 27-billion-number model",
+    "summary": "The model reads text and images and can be downloaded, changed and used under the open Apache 2.0 licence.",
+    "category": "model",
+    "entities": [
+      "Alibaba"
+    ],
+    "impact": "It is a practical choice for students and small companies who want to run and adapt a model themselves.",
+    "sources": [
+      {
+        "url": "https://huggingface.co/Qwen/Qwen3.8-27B",
+        "kind": "primary"
+      },
+      {
+        "url": "https://slash-digital.io/en/insights/open-weight-models-2026/",
+        "kind": "secondary"
+      }
+    ],
+    "vendorClaim": true,
+    "confidence": "medium",
+    "verifiedAt": "2026-12-22"
+  },
+  {
     "id": "eu-ai-act-applies",
     "date": "2026-08-02",
     "datePrecision": "day",
