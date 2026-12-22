@@ -93,3 +93,27 @@
 .facts { display: grid; grid-template-columns: 9.5rem 1fr; gap: 0.6rem 1rem; margin: 0; }
 .facts dd { max-width: 60ch; }
 @media (max-width: 860px) { .facts { grid-template-columns: 1fr; gap: 0.1rem; } .facts dd { margin-bottom: 0.6rem; } .axes { order: 2; } }
+.paths { display: flex; gap: 4px; }
+.night main .paths button { flex: 1 1 0; min-width: 0; display: flex; justify-content: space-between; align-items: baseline; gap: 0.5rem; background: var(--fg); color: var(--bg); font: 800 clamp(1rem, 2.6vw, 2.6rem)/1 'Anybody Variable', sans-serif; font-variation-settings: 'wdth' calc(56 + 90 * var(--g)); padding: 0.9rem 0.8rem; overflow: hidden; transition: flex-grow 0.4s, font-variation-settings 0.4s; }
+.night main .paths button[aria-pressed='true'] { background: var(--signal); color: var(--ink); }
+.limits { display: grid; gap: 1rem; }
+.limits label { display: grid; gap: 0.2rem; }
+.limits input { appearance: none; padding: 0; border: 0; height: 1.9rem; background: none; width: 100%; cursor: grab; }
+.limits input::-webkit-slider-runnable-track { height: 6px; background: var(--fg); }
+.limits input::-moz-range-track { height: 6px; background: var(--fg); }
+.limits input::-webkit-slider-thumb { appearance: none; width: 1.5rem; height: 1.5rem; margin-top: -0.56rem; background: var(--signal); border: 2px solid var(--fg); }
+.limits input::-moz-range-thumb { width: 1.4rem; height: 1.4rem; border-radius: 0; background: var(--signal); border: 2px solid var(--fg); }
+.ends { display: flex; justify-content: space-between; font-size: 0.85rem; }
+.sheet-3d section { display: grid; gap: 1rem; padding-top: 2rem; }
+.axes section { padding-top: 0 !important; }
+.dates { display: grid; gap: 0; }
+.dates li { display: grid; grid-template-columns: 11rem 1fr; gap: 0.3rem 1.5rem; padding: 0.9rem 0; border-top: 1.5px solid var(--fg); }
+.dates p { max-width: 65ch; }
+.forecasts { display: grid; gap: 2.2rem clamp(1.5rem, 4vw, 4rem); grid-template-columns: repeat(auto-fit, minmax(min(100%, 27rem), 1fr)); }
+.forecasts li { display: grid; gap: 0.6rem; align-content: start; }
+.forecasts h3 { font-size: 1.25rem; line-height: 1.25; }
+.range { display: grid; gap: 0.3rem; font-weight: 650; }
+.bar { display: block; height: 14px; border: 1.5px solid var(--fg); }
+.bar span { display: block; height: 100%; background: var(--signal); }
+@media (max-width: 860px) { .dates li { grid-template-columns: 1fr; } }
+@media (prefers-reduced-motion: reduce) { .night main .paths button { transition: none; } }
