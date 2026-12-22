@@ -602,6 +602,27 @@
     "verifiedAt": "2026-12-22"
   },
   {
+    "id": "chain-of-thought",
+    "date": "2022-01-28",
+    "datePrecision": "day",
+    "title": "Showing the steps improves answers",
+    "summary": "Google researchers found that large models solved more reasoning problems when their examples included worked steps.",
+    "category": "research",
+    "entities": [
+      "Google"
+    ],
+    "impact": "It led towards models that spend time working through a problem before they reply.",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2201.11903",
+        "kind": "primary"
+      }
+    ],
+    "vendorClaim": false,
+    "confidence": "high",
+    "verifiedAt": "2026-12-22"
+  },
+  {
     "id": "chatgpt-launch",
     "date": "2022-11-30",
     "datePrecision": "day",
