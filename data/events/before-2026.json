@@ -131,6 +131,27 @@
     "verifiedAt": "2026-12-22"
   },
   {
+    "id": "watson-jeopardy",
+    "date": "2011-02",
+    "datePrecision": "month",
+    "title": "Watson wins the quiz show Jeopardy!",
+    "summary": "IBM's computer system beat two of the show's best human champions at answering questions asked in ordinary language.",
+    "category": "product",
+    "entities": [
+      "IBM"
+    ],
+    "impact": "It showed a wide audience that a machine could handle puns, clues and trivia, although it was built for one narrow game.",
+    "sources": [
+      {
+        "url": "https://www.ibm.com/history/watson-jeopardy",
+        "kind": "primary"
+      }
+    ],
+    "vendorClaim": true,
+    "confidence": "high",
+    "verifiedAt": "2026-12-22"
+  },
+  {
     "id": "alexnet-paper",
     "date": "2012",
     "datePrecision": "year",
