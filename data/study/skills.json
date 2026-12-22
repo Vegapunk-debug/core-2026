@@ -685,5 +685,74 @@
         "why": "Assume it was copied."
       }
     ]
+  },
+  {
+    "id": "research",
+    "name": "Research",
+    "at": [
+      5,
+      -2
+    ],
+    "needs": [
+      "dl",
+      "evaluation"
+    ],
+    "plain": "Ask a narrow question, change one thing, and report what happened even when it is dull.",
+    "resources": [
+      {
+        "name": "How to Read a Paper",
+        "url": "https://web.stanford.edu/class/ee384m/Handouts/HowtoReadPaper.pdf"
+      },
+      {
+        "name": "How to Read a Technical Paper",
+        "url": "https://www.cs.jhu.edu/~jason/advice/how-to-read-a-paper.html"
+      }
+    ],
+    "exercises": [
+      "Summarise one paper in three sentences: question, method, result.",
+      "Reproduce one figure and write down every difference."
+    ],
+    "project": "A small reproduction with your code, your numbers and where they differ.",
+    "check": "You can name the weakest part of a paper you like.",
+    "cards": [
+      {
+        "ask": "What is an ablation?",
+        "answer": "Removing one part to see what it contributed."
+      },
+      {
+        "ask": "Why fix random seeds?",
+        "answer": "So that a run can be repeated, although you should still try several."
+      },
+      {
+        "ask": "What does a control show?",
+        "answer": "What would have happened without your change."
+      },
+      {
+        "ask": "What do you read first in a paper?",
+        "answer": "The title, abstract, headings and conclusion."
+      }
+    ],
+    "quiz": [
+      {
+        "ask": "You changed three things and the score rose. What do you know?",
+        "options": [
+          "All three helped",
+          "At least one helped, or it was luck",
+          "The first one helped"
+        ],
+        "answer": 1,
+        "why": "Change one thing at a time to learn which."
+      },
+      {
+        "ask": "The best of 20 seeds is reported alone. Why is that a problem?",
+        "options": [
+          "Seeds are secret",
+          "It shows luck, not the usual result",
+          "It is too slow"
+        ],
+        "answer": 1,
+        "why": "The average and the spread tell the real story."
+      }
+    ]
   }
 ]
