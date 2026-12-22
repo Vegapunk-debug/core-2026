@@ -1195,6 +1195,31 @@
     "verifiedAt": "2026-12-22"
   },
   {
+    "id": "genie-4",
+    "date": "2026-10-27",
+    "datePrecision": "day",
+    "title": "Google shows Genie 4, which generates worlds you can enter",
+    "summary": "The model makes a scene with sound that responds as you move through it and describe changes.",
+    "category": "model",
+    "entities": [
+      "Google DeepMind"
+    ],
+    "impact": "Simulated worlds could train robots and change games, once they stay consistent for long enough.",
+    "sources": [
+      {
+        "url": "https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/",
+        "kind": "primary"
+      },
+      {
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/introducing-genie-4/",
+        "kind": "primary"
+      }
+    ],
+    "vendorClaim": true,
+    "confidence": "high",
+    "verifiedAt": "2026-12-22"
+  },
+  {
     "id": "gpt-6-2",
     "date": "2026-11-17",
     "datePrecision": "day",
