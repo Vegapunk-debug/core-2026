@@ -1,14 +1,12 @@
 # CORE 2026
 
-An interactive 3D core sample of artificial intelligence: how it started, where it is now, how it works, what types exist, and what could happen in 2027 and beyond.
-
-Time runs vertically. The deep strata are the origins of AI, the detailed upper strata are the twelve months of 2026, and 2027 is undrilled ground above the surface.
+How AI started, where it is now, how it works, what types exist, and what could happen in 2027 and beyond, explained in plain words with sources.
 
 ## Planned views
 
 | View | Purpose |
 | --- | --- |
-| CORE | Guided scroll story from the origins of AI to today |
+| STORY | Guided scroll story from the first ideas to today |
 | 2026 | What happened each month and why it matters |
 | ATLAS | Types of AI, organised on separate axes |
 | LAB | Eight experiments that compute in the browser |
@@ -28,7 +26,7 @@ Time runs vertically. The deep strata are the origins of AI, the detailed upper 
 
 In development at https://vegapunk-debug.github.io/core-2026/.
 
-Working now: CORE, EVIDENCE, and first versions of STUDY and JOURNEY. Not built yet: 2026, ATLAS, LAB, HORIZON and FOUNDER. See [the backlog](docs/BACKLOG.md).
+Working now: EVIDENCE, and first versions of STUDY and JOURNEY. Not built yet: STORY, 2026, ATLAS, LAB, HORIZON and FOUNDER. See [the backlog](docs/BACKLOG.md).
 
 ## Run it
 

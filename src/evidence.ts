@@ -1,6 +1,4 @@
-import '@fontsource-variable/familjen-grotesk'
-import '@fontsource-variable/martian-mono'
-import './styles/main.css'
+import './fonts'
 import { byId, el, sourceLink } from './dom'
 import { EVENTS, formatDate } from './events'
 

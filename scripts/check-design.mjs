@@ -1,8 +1,7 @@
 import { readdir, readFile } from 'node:fs/promises'
 
 const BANNED = [
-  [/box-shadow|text-shadow|drop-shadow/, 'shadow'],
-  [/shadowMap|castShadow|receiveShadow/, 'WebGL shadow'],
+  [/box-shadow|text-shadow|drop-shadow/, 'UI shadow'],
   [/(linear|radial|conic)-gradient/, 'gradient'],
   [/backdrop-filter/, 'glass effect'],
   [/\p{Extended_Pictographic}/u, 'emoji'],

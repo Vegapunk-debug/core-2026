@@ -1,6 +1,4 @@
-import '@fontsource-variable/familjen-grotesk'
-import '@fontsource-variable/martian-mono'
-import './styles/main.css'
+import './fonts'
 import curriculum from '../data/study/curriculum.json'
 import questions from '../data/study/questions.json'
 import roadmap from '../data/study/roadmap.json'

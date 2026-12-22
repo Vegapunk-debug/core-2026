@@ -1,6 +1,4 @@
-import '@fontsource-variable/familjen-grotesk'
-import '@fontsource-variable/martian-mono'
-import './styles/main.css'
+import './fonts'
 import portfolio from '../data/portfolio.json'
 import { setUpDataControls } from './data-controls'
 import { byId, el } from './dom'
