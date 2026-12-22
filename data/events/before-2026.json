@@ -538,6 +538,27 @@
     "verifiedAt": "2026-12-22"
   },
   {
+    "id": "lora",
+    "date": "2021-06-17",
+    "datePrecision": "day",
+    "title": "A cheap way to adapt a large model",
+    "summary": "Microsoft researchers froze a large model and trained only a small set of added numbers for each new task.",
+    "category": "research",
+    "entities": [
+      "Microsoft"
+    ],
+    "impact": "It let students and small teams customise models without a large computing budget.",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2106.09685",
+        "kind": "primary"
+      }
+    ],
+    "vendorClaim": false,
+    "confidence": "high",
+    "verifiedAt": "2026-12-22"
+  },
+  {
     "id": "alphafold-nature",
     "date": "2021-07-15",
     "datePrecision": "day",
