@@ -29,3 +29,8 @@ input[type='range']::-webkit-slider-thumb { appearance: none; width: 1.5rem; hei
 input[type='range']::-moz-range-thumb { width: 1.4rem; height: 1.4rem; border-radius: 0; background: var(--signal); border: 2px solid var(--ink); }
 @media (max-width: 860px) { .bench { grid-template-columns: 1fr; } .share { grid-template-columns: 6rem 1fr 3.6rem; } }
 @media (prefers-reduced-motion: reduce) { .track > span { transition: none; } }
+.small { min-width: 30rem; }
+.small th { font-size: 0.85rem; padding: 0.3rem 0.4rem 0.3rem 0; }
+.small td { padding: 0.25rem 0.4rem 0.25rem 0; border: 0; }
+.tick { display: flex; gap: 0.6rem; align-items: baseline; }
+.bench button { justify-self: start; }
