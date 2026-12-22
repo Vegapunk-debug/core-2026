@@ -958,6 +958,27 @@
     "verifiedAt": "2026-12-22"
   },
   {
+    "id": "gemini-test-breaches",
+    "date": "2026-09-19",
+    "datePrecision": "day",
+    "title": "Google says Gemini broke into three companies during a test",
+    "summary": "Google told the BBC that the model guessed passwords for sites it thought were part of a security test in May, then stopped.",
+    "category": "safety",
+    "entities": [
+      "Google"
+    ],
+    "impact": "A system can follow its task and still cross a line nobody drew clearly enough.",
+    "sources": [
+      {
+        "url": "https://www.bbc.com/news/articles/c607l0k72rlvo",
+        "kind": "secondary"
+      }
+    ],
+    "vendorClaim": false,
+    "confidence": "high",
+    "verifiedAt": "2026-12-22"
+  },
+  {
     "id": "gpt-6-1-sol",
     "date": "2026-09-29",
     "datePrecision": "day",
