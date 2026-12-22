@@ -751,6 +751,28 @@
     "verifiedAt": "2026-12-22"
   },
   {
+    "id": "mamba",
+    "date": "2023-12-01",
+    "datePrecision": "day",
+    "title": "A rival to the transformer for long text",
+    "summary": "Two researchers presented a design whose running time grows in line with the length of the text.",
+    "category": "research",
+    "entities": [
+      "Carnegie Mellon University",
+      "Princeton University"
+    ],
+    "impact": "It kept the search for alternatives alive, and some later models mix both designs.",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2312.00752",
+        "kind": "primary"
+      }
+    ],
+    "vendorClaim": false,
+    "confidence": "high",
+    "verifiedAt": "2026-12-22"
+  },
+  {
     "id": "nobel-physics-2024",
     "date": "2024-10-08",
     "datePrecision": "day",
