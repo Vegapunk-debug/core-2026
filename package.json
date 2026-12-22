@@ -14,7 +14,7 @@
     "build": "tsc && vite build",
     "preview": "vite preview",
     "lint": "oxlint src scripts tests",
-    "links": "node tools/check-links.mjs"
+    "links": "node scripts/check-links.mjs"
   },
   "dependencies": {
     "@fontsource-variable/anybody": "^5.3.1",
