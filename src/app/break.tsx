@@ -21,9 +21,9 @@ export function Break() {
       </label>
       <p className="verdicts"><span>Reads <strong className="figure">{now.digit}</strong> {sure} sure</span><span>Gets <strong className="figure">{right}</strong> of 100 examples right</span></p>
       <div className="act" role="group" aria-label="What to switch off first">
-        <button type="button" aria-pressed={order === 'random'} onClick={() => damage({ order: 'random', seed: order === 'random' ? seed + 1 : seed, share: share || 60 })}>Random numbers</button>
-        <button type="button" aria-pressed={order === 'smallest'} onClick={() => damage({ order: 'smallest', share: share || 60 })}>Smallest numbers</button>
-        {share ? <button type="button" onClick={() => damage({ share: 0 })}>Repair it</button> : null}
+        <button type="button" aria-pressed={order === 'random'} onClick={() => damage({ order: 'random', seed: order === 'random' ? seed + 1 : seed, share: share || 60 })}>At random</button>
+        <button type="button" aria-pressed={order === 'smallest'} onClick={() => damage({ order: 'smallest', share: share || 60 })}>Smallest first</button>
+        <button type="button" disabled={!share} onClick={() => damage({ share: 0 })}>Repair it</button>
       </div>
     </div>
   )
@@ -33,6 +33,6 @@ export function BreakText() {
   const { net, reading, damage: { share, order, right } } = usePlay()
   if (!net || !share) return <>{reading ? 'This is your drawing' : 'You have not drawn yet, so this is an example 7'}, moving through 52,650 numbers. Switch some off and watch the floor fall away.</>
   if (order === 'smallest') return <>{right > 90 ? 'It barely notices. Most of these numbers were doing very little, and removing them is a real way to make AI smaller. It is called pruning.' : 'Now the large numbers are going too, and those hold what it learned.'}</>
-  const now = currentReading().digit, before = healthyReading().digit
-  return <>{now === before ? `It still says ${now}. No single number holds the answer, so it fades instead of stopping.` : `It said ${before}. Now it says ${now}, and it does not know that it is wrong.`} {right < 60 ? 'Try the smallest numbers instead.' : ''}</>
+  const { digit: now, chances } = currentReading(), before = healthyReading().digit
+  return <>{now === before ? `It still says ${now}. No single number holds the answer, so it fades instead of stopping.` : `It said ${before}. Now it says ${now}${chances[now] > 0.6 ? `, and it is ${percent(chances[now])} sure. Being sure is not the same as being right.` : `, but it is only ${percent(chances[now])} sure.`}`} {right < 60 ? 'Now try the smallest first.' : ''}</>
 }

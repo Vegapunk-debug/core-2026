@@ -154,3 +154,4 @@
 .break .figure { font: 800 1.7rem/1 'Anybody Variable', sans-serif; }
 .break input { width: 100%; height: 2.2rem; accent-color: var(--signal); cursor: ew-resize; touch-action: pan-y; }
 @media (max-width: 860px) { .break { gap: 0.45rem; } .break .figure { font-size: 1.35rem; } .break button { padding: 0.65rem 0.7rem; } }
+.break button:disabled { opacity: 0.4; pointer-events: none; }
