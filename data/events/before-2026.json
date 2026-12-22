@@ -580,6 +580,28 @@
     "verifiedAt": "2026-12-22"
   },
   {
+    "id": "latent-diffusion",
+    "date": "2021-12-20",
+    "datePrecision": "day",
+    "title": "Image generation moves to a smaller space",
+    "summary": "Researchers ran the noise-removing process on a compressed version of the image, which needed much less computing power.",
+    "category": "research",
+    "entities": [
+      "LMU Munich",
+      "Runway"
+    ],
+    "impact": "Stable Diffusion was built on this work and could run on a home graphics card.",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2112.10752",
+        "kind": "primary"
+      }
+    ],
+    "vendorClaim": false,
+    "confidence": "high",
+    "verifiedAt": "2026-12-22"
+  },
+  {
     "id": "chatgpt-launch",
     "date": "2022-11-30",
     "datePrecision": "day",
