@@ -161,5 +161,20 @@
       "character-ai-bankruptcy"
     ],
     "trend": "agent-incident"
+  },
+  {
+    "id": "paper-to-lab",
+    "name": "Research papers turned into small experiments",
+    "user": "AI students and self-taught learners",
+    "problem": "Papers are hard to follow without something to try.",
+    "today": "Videos, blog posts and unfinished notebooks.",
+    "smallest": "Three famous papers, each with one working experiment in the browser.",
+    "firstStep": "Watch five students read a paper and mark where they stop.",
+    "fails": "Each one takes real care to make, so growth could be slow.",
+    "evidence": [
+      "attention-is-all-you-need",
+      "ten-advances-maths"
+    ],
+    "trend": "science-check"
   }
 ]
