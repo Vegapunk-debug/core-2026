@@ -23,6 +23,7 @@ const buttons = columns.map((key) => {
   return b
 })
 byId('strip').append(...buttons)
+byId('strip').scrollLeft = 1e4
 
 function draw() {
   buttons.forEach((b, i) => b.setAttribute('aria-pressed', String(columns[i] === column)))

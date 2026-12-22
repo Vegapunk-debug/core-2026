@@ -19,3 +19,4 @@ tbody td:first-child { padding-left: 0.6rem; white-space: nowrap; }
   td[data-label='Sources'] div { display: inline; margin-right: 0.6rem; }
 }
 @media (prefers-reduced-motion: reduce) { tbody tr { transition: none; } }
+.filters button { align-self: end; }
