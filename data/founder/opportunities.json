@@ -1,0 +1,17 @@
+[
+  {
+    "id": "agent-log",
+    "name": "A black box recorder for AI agents",
+    "user": "Small software teams that let an agent use their tools",
+    "problem": "When an agent does something odd, nobody can say what it did or why.",
+    "today": "Reading raw logs, or not checking at all.",
+    "smallest": "A small library that records each tool call and shows a readable timeline for one agent framework.",
+    "firstStep": "Ask five developers to show you the last thing an agent did wrong.",
+    "fails": "The large platforms may add good logs for free.",
+    "evidence": [
+      "gemini-test-breaches",
+      "medicare-portal-breach"
+    ],
+    "trend": "agent-incident"
+  }
+]
