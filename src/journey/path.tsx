@@ -59,7 +59,7 @@ export function Path() {
               <h3>{r.name.replaceAll('-', ' ')}</h3>
               <p>{r.about}</p>
               <p>{r.languages.join(', ')}. {days[i] ? `Last change after ${days[i]} ${days[i] === 1 ? 'day' : 'days'}.` : 'Last change on the same day.'}</p>
-              <p><a href={r.url} rel="noreferrer" aria-label={`Open ${r.name} on GitHub`}>Open on GitHub</a>, closest skill: {SKILLS.find((s) => s.id === r.skill)!.name}</p>
+              <p><a href={r.url} rel="noreferrer" aria-label={`Open on GitHub: ${r.name}`}>Open on GitHub</a>, closest skill: {SKILLS.find((s) => s.id === r.skill)!.name}</p>
             </li>
           ))}
         </ol>

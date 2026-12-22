@@ -22,7 +22,7 @@ export function Year({ world }: { world: World | null }) {
     <Panel title="2026, month by month" lead={`${events.length} events, each with its source. Choose a month, or a tower above.`} world={world} prefix="event-" onPick={pick}>
       <div className="months-row" role="group" aria-label="Months">
         {MONTHS.map((m, i) => (
-          <button type="button" key={m.name} aria-pressed={i === month} aria-label={`${m.name}, ${m.events.length} events`} style={{ '--g': m.events.length / most } as React.CSSProperties} onClick={() => pick(m.events[0].id)}>
+          <button type="button" key={m.name} aria-pressed={i === month} aria-label={`${m.name.slice(0, 3)} 2026, ${m.events.length} events`} style={{ '--g': m.events.length / most } as React.CSSProperties} onClick={() => pick(m.events[0].id)}>
             <span>{m.name.slice(0, 3)}</span>
           </button>
         ))}

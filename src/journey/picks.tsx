@@ -9,7 +9,7 @@ export function Picks() {
           <div key={p.repo}>
             <p className="pick">{p.repo.replaceAll('-', ' ')}</p>
             <p>{p.kind}. {p.why}</p>
-            <p><a href={p.url} rel="noreferrer" aria-label={`Open ${p.repo} on GitHub`}>Open on GitHub</a></p>
+            <p><a href={p.url} rel="noreferrer" aria-label={`Open on GitHub: ${p.repo}`}>Open on GitHub</a></p>
             <h3>What the repository shows</h3>
             <ul className="bullets">{p.evidence.map((e) => <li key={e}>{e}</li>)}</ul>
           </div>

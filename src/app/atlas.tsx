@@ -24,7 +24,7 @@ export function Atlas({ world }: { world: World | null }) {
         <div className="axes">
           {axes.map((a) => (
             <section key={a.id}>
-              <h3>{a.name}</h3>
+              <h2 className="axis">{a.name}</h2>
               <p className="note">{a.note}</p>
               <div className="row">{a.entries.map((e) => <button type="button" key={e.id} aria-pressed={e.id === chosen.id} onClick={() => pick(e.id)}>{e.name}</button>)}</div>
             </section>
