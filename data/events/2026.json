@@ -321,6 +321,27 @@
     "verifiedAt": "2026-12-22"
   },
   {
+    "id": "chatgpt-images-2",
+    "date": "2026-04-21",
+    "datePrecision": "day",
+    "title": "OpenAI releases ChatGPT Images 2.0",
+    "summary": "OpenAI launched a new version of the image maker inside ChatGPT.",
+    "category": "product",
+    "entities": [
+      "OpenAI"
+    ],
+    "impact": "Easy image making keeps lowering the cost of design work, and of convincing fakes.",
+    "sources": [
+      {
+        "url": "https://openai.com/index/introducing-chatgpt-images-2-0",
+        "kind": "primary"
+      }
+    ],
+    "vendorClaim": true,
+    "confidence": "high",
+    "verifiedAt": "2026-12-22"
+  },
+  {
     "id": "gpt-5-5",
     "date": "2026-04-23",
     "datePrecision": "day",
