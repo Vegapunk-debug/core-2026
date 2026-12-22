@@ -1,0 +1,11 @@
+{
+  "source": "https://www.newtonschool.co/newton-school-of-technology-nst/home",
+  "verifiedAt": "2026-12-22",
+  "note": "Newton School of Technology publishes its curriculum as four phases, not years. Check your own timetable for what you are taking now.",
+  "phases": [
+    { "name": "Phase 1", "subjects": ["Python basics", "React.js", "Data structures and algorithms", "Responsive web design", "JavaScript", "Maths for CS"] },
+    { "name": "Phase 2", "subjects": ["Node.js and backend engineering", "Dynamic programming", "Databases (PostgreSQL, MongoDB)", "Machine learning", "Data visualisation", "Spark and Hadoop", "Mathematics for AI"] },
+    { "name": "Phase 3", "subjects": ["Event-driven programming", "Deep learning", "Networks and the OSI model", "Generative Pre-trained Transformer (GPT) models", "RISC architecture"] },
+    { "name": "Phase 4", "subjects": ["Operating systems", "Natural language processing", "Computer vision", "Cyber security", "Capstone project"] }
+  ]
+}
