@@ -755,6 +755,27 @@
     "verifiedAt": "2026-12-22"
   },
   {
+    "id": "gemini-robotics-er-2",
+    "date": "2026-07-30",
+    "datePrecision": "day",
+    "title": "Google updates its model for robots",
+    "summary": "Gemini Robotics ER 2 is designed to help robots understand space, time and physical objects.",
+    "category": "model",
+    "entities": [
+      "Google DeepMind"
+    ],
+    "impact": "A robot has to know where things are and what will happen next, which words alone do not teach.",
+    "sources": [
+      {
+        "url": "https://deepmind.google/models/model-cards/gemini-robotics-er-2/",
+        "kind": "primary"
+      }
+    ],
+    "vendorClaim": true,
+    "confidence": "high",
+    "verifiedAt": "2026-12-22"
+  },
+  {
     "id": "eu-ai-act-applies",
     "date": "2026-08-02",
     "datePrecision": "day",
