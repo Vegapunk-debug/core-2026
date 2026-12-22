@@ -8,7 +8,7 @@ type Point = [x: number, y: number, z: number]
 /** Twelve towers on a floor you can turn. Orange slabs show progress, and lines lead from what each skill needs. */
 export function SkillMap({ me, chosen, choose }: { me: Personal; chosen: string; choose: (id: string) => void }) {
   const canvas = useRef<HTMLCanvasElement>(null), names = useRef<(HTMLButtonElement | null)[]>([]), wake = useRef(() => {})
-  const [turn, setTurn] = useState(-0.62), drag = useRef<{ x: number; from: number } | null>(null)
+  const [turn, setTurn] = useState(() => (innerWidth < 861 ? -1.25 : -0.62)), drag = useRef<{ x: number; from: number } | null>(null)
   const latest = useRef({ me, chosen, turn })
   latest.current = { me, chosen, turn }
 
@@ -19,7 +19,7 @@ export function SkillMap({ me, chosen, choose }: { me: Personal; chosen: string;
       frame = 0
       const now = latest.current, w = el.width, h = el.height, ratio = w / el.clientWidth
       yaw = still.matches ? now.turn : yaw + (now.turn - yaw) * 0.14
-      const cos = Math.cos(yaw), sin = Math.sin(yaw), unit = Math.min(w / 54, h / 38)
+      const cos = Math.cos(yaw), sin = Math.sin(yaw), narrow = el.clientWidth < 861, unit = narrow ? Math.min(w / 33, h / 40) : Math.min(w / 54, h / 38)
       const spin = (x: number, z: number): [number, number] => [x * cos - z * sin, x * sin + z * cos]
       const at = ([x, y, z]: Point): [number, number] => { const [a, b] = spin(x, z); return [w / 2 + a * unit, h * 0.6 + b * unit * 0.5 - y * unit * 0.87] }
       const shape = (points: Point[], fill: string) => { c.beginPath(); for (const p of points) c.lineTo(...at(p)); c.fillStyle = fill; c.fill() }

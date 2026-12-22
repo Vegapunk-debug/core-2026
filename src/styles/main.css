@@ -16,7 +16,7 @@ h1 { font-family: 'Anybody Variable', sans-serif; font-stretch: 125%; font-weigh
 h1 { font-size: clamp(2.5rem, 6vw, 4.75rem); }
 h2 { font-size: clamp(1.9rem, 3.6vw, 3rem); }
 h3 { font-size: 1.0625rem; font-weight: 650; }
-.measure { font-family: inherit; font-size: 0.75rem; font-variant-numeric: tabular-nums; }
+.measure { font-family: inherit; font-size: 0.95rem; font-variant-numeric: tabular-nums; }
 .note { font-size: 0.9rem; }
 
 @view-transition { navigation: auto; }
@@ -54,8 +54,11 @@ textarea { font: inherit; color: inherit; background: var(--paper); border: 1.5p
 .steps { list-style: decimal; padding-left: 1.4rem; display: grid; gap: 0.4rem; }
 .months { list-style: none; margin: 0; padding: 0; }
 .months details { border-bottom: 1px solid var(--ink); }
-.months summary { border: 0; width: 100%; padding: 0.7rem 0; }
-.months summary .measure { display: inline-block; min-width: 9.5rem; }
+.months summary { border: 0; width: 100%; padding: 0.55rem 0; display: grid; grid-template-columns: 11rem 1fr; align-items: baseline; list-style: none; font: 760 clamp(1.4rem, 3.2vw, 3rem)/1.05 'Anybody Variable', sans-serif; font-variation-settings: 'wdth' 80; letter-spacing: -0.02em; transition: font-variation-settings 0.3s; }
+.months summary::-webkit-details-marker { display: none; }
+.months summary:hover, .months [open] > summary { font-variation-settings: 'wdth' 116; }
+.months [open] > summary { border-top: 12px solid var(--signal); }
+.months summary .measure { font: 400 1rem/1.4 'Instrument Sans Variable', sans-serif; letter-spacing: 0; }
 .months dl, .week dl { display: grid; grid-template-columns: 9.5rem 1fr; gap: 0.5rem 1rem; margin: 0 0 1.2rem; max-width: 56rem; }
 dt { font-weight: 650; }
 dd { margin: 0; }
@@ -63,7 +66,9 @@ dd label { display: flex; gap: 0.6rem; align-items: baseline; }
 .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem 3rem; }
 .bullets { list-style: square; padding-left: 1.1rem; display: grid; gap: 0.3rem; }
 
+@media (prefers-reduced-motion: reduce) { .months summary { transition: none; } }
 @media (max-width: 860px) {
+  .months summary { grid-template-columns: 1fr; }
   .pair { grid-template-columns: 1fr; }
   .months dl, .week dl { grid-template-columns: 1fr; gap: 0.15rem; }
   .months dd, .week dd { margin-bottom: 0.7rem; }
@@ -71,3 +76,4 @@ dd label { display: flex; gap: 0.6rem; align-items: baseline; }
 input, select, textarea { max-width: 100%; }
 .file { min-width: 0; }
 .file { grid-template-columns: minmax(0, 1fr); max-width: 100%; }
+.pair > div, .week { display: grid; gap: 0.6rem; align-content: start; }

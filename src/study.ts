@@ -149,7 +149,7 @@ function drawRoadmap() {
     const when = new Intl.DateTimeFormat('en-GB', { month: 'long', year: 'numeric', timeZone: 'UTC' }).format(Date.UTC(year, month - 1 + i, 1))
     const skip = known && m.skills.every((s) => known[s as AreaId] === 'known')
     return el('li', {}, el('details', i === 0 ? { open: '' } : {},
-      el('summary', {}, el('span', { class: 'measure' }, when), ` ${m.focus}`),
+      el('summary', {}, el('span', { class: 'measure' }, when), el('span', {}, m.focus)),
       ...(skip ? [el('p', { class: 'note' }, 'You already know the basics for this month, so go straight to the project.')] : []),
       el('dl', {},
         el('dt', {}, 'Outcome'), tick(`${i}-outcome`, m.outcome),
