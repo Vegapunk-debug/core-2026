@@ -9,6 +9,7 @@ import { rules } from '../src/world/shapes/rules.ts'
 import { learning, tilesNear } from '../src/world/shapes/learning.ts'
 import { network, strongestLinks } from '../src/world/shapes/network.ts'
 import { attention } from '../src/world/shapes/attention.ts'
+import { generation } from '../src/world/shapes/generation.ts'
 
 const net = openModel(JSON.parse(await readFile(new URL('../data/model/digits.json', import.meta.url), 'utf8')))
 const grid = makeGrid('low')
@@ -49,3 +50,4 @@ test('network: links follow the real signal for a drawing', async () => {
   assert.ok(links.filter((l) => l.layer === 2).every((l) => l.to === reading.digit))
 })
 test('attention: every word has a full row of blocks', () => { const s = attention(grid, strength); sound(s); assert.ok(Object.values(s.groups).every((g) => g.length === 81)) })
+test('generation: the wall uses the same tiles as the drawing', () => { const s = generation(grid, strength); sound(s); assert.deepEqual(s.groups.wall, [...grid.pad]) })
