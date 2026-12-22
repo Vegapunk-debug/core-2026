@@ -1291,6 +1291,27 @@
     "verifiedAt": "2026-12-22"
   },
   {
+    "id": "un-brief-children",
+    "date": "2026-12-13",
+    "datePrecision": "day",
+    "title": "UN scientists publish a brief on AI and children",
+    "summary": "The panel's paper gathers what is known about how AI affects children.",
+    "category": "society",
+    "entities": [
+      "United Nations"
+    ],
+    "impact": "Children are using these tools now, so waiting years for evidence is not an option.",
+    "sources": [
+      {
+        "url": "https://www.un.org/independent-international-scientific-panel-ai/en",
+        "kind": "primary"
+      }
+    ],
+    "vendorClaim": false,
+    "confidence": "high",
+    "verifiedAt": "2026-12-22"
+  },
+  {
     "id": "deepseek-v4-1-flash-1214",
     "date": "2026-12-14",
     "datePrecision": "day",
