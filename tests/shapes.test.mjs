@@ -13,6 +13,7 @@ import { network, strongestLinks } from '../src/world/shapes/network.ts'
 import { attention } from '../src/world/shapes/attention.ts'
 import { generation } from '../src/world/shapes/generation.ts'
 import { dayOfYear, year } from '../src/world/shapes/year.ts'
+import { futures, pathPoint } from '../src/world/shapes/futures.ts'
 import { agents } from '../src/world/shapes/agents.ts'
 
 const net = openModel(JSON.parse(await readFile(new URL('../data/model/digits.json', import.meta.url), 'utf8')))
@@ -63,4 +64,9 @@ test('2026: every event has its own tower, in date order from left to right', as
   assert.equal(new Set(events.map(at)).size, events.length)
   assert.equal(dayOfYear('2026-01-01'), 0)
   assert.equal(dayOfYear('2026-12-31'), 364)
+})
+test('futures: three paths start together and end apart', () => {
+  sound(futures(grid, strength))
+  assert.deepEqual(pathPoint(0, 0).map(Math.abs), pathPoint(2, 0).map(Math.abs))
+  assert.ok(pathPoint(2, 1)[0] - pathPoint(0, 1)[0] > 80)
 })
