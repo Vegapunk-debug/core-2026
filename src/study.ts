@@ -5,6 +5,7 @@ import roadmap from '../data/study/roadmap.json'
 import { setUpDataControls } from './data-controls'
 import { AREAS, levelFor, studyOrder, weekPlan, type AreaId, type Level, type WeekType } from './diagnostic'
 import { byId, el, sourceLink } from './dom'
+import { dayOf } from './study/repeat'
 import { mountLearn } from './study/learn'
 import { load, update, type Personal } from './store'
 
@@ -121,8 +122,10 @@ function drawWeek() {
   const hours = Math.min(60, Math.max(1, Number(field('hours')) || 12))
   const plan = weekPlan(hours, state.week)
   const unit = (n: number) => `${n} ${n === 1 ? 'hour' : 'hours'}`
+  const today = dayOf(new Date()), due = Object.values(load().cards).filter((c) => c.due <= today).length
   byId('week').replaceChildren(el('div', { class: 'week' },
     el('p', {}, `${unit(plan.total)} of your usual ${hours}.${state.week === 'exam' ? ' Coursework comes first.' : ''}`),
+    el('p', {}, due ? `${due} ${due === 1 ? 'card is' : 'cards are'} waiting to be reviewed. ` : 'No cards are waiting. ', el('a', { href: '#cards-h' }, due ? 'Review now' : 'Learn new ones')),
     el('dl', {}, ...plan.blocks.flatMap((b) => [el('dt', {}, b.name), el('dd', {}, el('span', { class: 'measure' }, unit(b.hours)), ` ${b.detail}`)]))))
 }
 
