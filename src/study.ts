@@ -1,4 +1,5 @@
 import './fonts'
+import { mountHeader } from './header'
 import curriculum from '../data/study/curriculum.json'
 import questions from '../data/study/questions.json'
 import roadmap from '../data/study/roadmap.json'
@@ -167,3 +168,5 @@ setUpDataControls(() => state)
 drawResults()
 drawWeek()
 drawRoadmap()
+
+mountHeader('study')

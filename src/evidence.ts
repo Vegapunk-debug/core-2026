@@ -1,4 +1,5 @@
 import './fonts'
+import { mountHeader } from './header'
 import { byId, el, sourceLink } from './dom'
 import { EVENTS, formatDate } from './events'
 
@@ -28,3 +29,5 @@ function draw() {
 for (const control of [q, period, confidence]) control.addEventListener('input', draw)
 document.querySelector('form')!.addEventListener('submit', (e) => e.preventDefault())
 draw()
+
+mountHeader('evidence')

@@ -1,4 +1,5 @@
 import './fonts'
+import { mountHeader } from './header'
 import portfolio from '../data/portfolio.json'
 import { setUpDataControls } from './data-controls'
 import { byId, el } from './dom'
@@ -20,3 +21,5 @@ notes.addEventListener('input', () => {
   if (!save(state)) byId('data-status').textContent = 'This browser is blocking saved data. Export a copy before you leave.'
 })
 setUpDataControls(() => state)
+
+mountHeader('journey')
