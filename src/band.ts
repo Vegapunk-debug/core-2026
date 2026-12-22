@@ -1,0 +1,84 @@
+import { EVENTS } from './events'
+import { blocksFor, type Block } from './world/blocks.ts'
+
+const FLOOR = [33, 29, 24], FAR = 34, STEP = 3.2
+const shade = (c: number[], k: number) => `rgb(${c.map((v) => Math.round(v * k)).join(' ')})`
+const ease = (t: number) => 1 - (1 - Math.min(1, Math.max(0, t))) ** 3
+
+/** Draws a view's blocks behind the page title. They rise once, and lift gently near the pointer. */
+export function mountBand(host: HTMLElement, view: string): { show(id: string | null): void } {
+  const canvas = document.createElement('canvas'), c = canvas.getContext('2d')
+  canvas.setAttribute('aria-hidden', 'true')
+  host.prepend(canvas)
+  const still = matchMedia('(prefers-reduced-motion: reduce)')
+  const floor: Block[] = []
+  for (let x = -FAR * 2; x <= FAR * 2; x++) for (let z = -FAR; z <= FAR; z++) floor.push({ x: x * STEP, z: z * STEP, low: 0, high: 0, wide: STEP - 0.35, deep: STEP - 0.35, colour: FLOOR as Block['colour'] })
+
+  let blocks = blocksFor(view, EVENTS.length) ?? [], shown = view, began = performance.now(), frame = 0, seen = true
+  let mouse = { x: -999, z: -999 }, target = mouse, unit = 10, midX = 0, midY = 0
+
+  const face = (points: [number, number, number][], fill: string) => {
+    c!.beginPath()
+    for (const [x, y, z] of points) c!.lineTo(midX + (x - z) * unit * 0.87, midY + (x + z) * unit * 0.42 - y * unit)
+    c!.fillStyle = fill
+    c!.fill()
+  }
+  const block = (b: Block, rise: number) => {
+    const near = Math.exp(-((b.x - mouse.x) ** 2 + (b.z - mouse.z) ** 2) / 60), lift = near * 2.6
+    const top = b.high * rise + lift, low = b.low * rise, w = b.wide / 2, d = b.deep / 2, { x, z } = b
+    // Dark tiles would vanish against the night floor, so they are lifted to a warm grey.
+    const tone = Math.max(...b.colour) < 40 && b.high > 0 ? [92, 83, 70] : b.colour
+    if (top - low > 0.05) {
+      face([[x - w, top, z + d], [x + w, top, z + d], [x + w, low, z + d], [x - w, low, z + d]], shade(tone, 0.62))
+      face([[x + w, top, z + d], [x + w, top, z - d], [x + w, low, z - d], [x + w, low, z + d]], shade(tone, 0.4))
+    }
+    face([[x - w, top, z - d], [x + w, top, z - d], [x + w, top, z + d], [x - w, top, z + d]], shade(tone, 1 + near * (b.high ? 0.12 : 1.6)))
+  }
+  const draw = (now: number) => {
+    frame = 0
+    if (!c || !seen) return
+    mouse = { x: mouse.x + (target.x - mouse.x) * 0.16, z: mouse.z + (target.z - mouse.z) * 0.16 }
+    c.fillStyle = '#0E0D0B'
+    c.fillRect(0, 0, canvas.width, canvas.height)
+    const time = still.matches ? 99 : (now - began) / 1000
+    for (const f of floor) {
+      const px = midX + (f.x - f.z) * unit * 0.87, py = midY + (f.x + f.z) * unit * 0.42
+      if (px > -40 && px < canvas.width + 40 && py > -40 && py < canvas.height + 40) block(f, 1)
+    }
+    for (const b of blocks) block(b, ease((time - Math.hypot(b.x, b.z) * 0.018) / 0.9))
+    if (time < 2.2 || Math.hypot(target.x - mouse.x, target.z - mouse.z) > 0.05) wake()
+  }
+  const wake = () => { frame ||= requestAnimationFrame(draw) }
+
+  const fit = () => {
+    const ratio = Math.min(devicePixelRatio, 2), box = host.getBoundingClientRect(), wide = box.width > 860
+    canvas.width = Math.round(box.width * ratio)
+    canvas.height = Math.round(box.height * ratio)
+    unit = ratio * (wide ? Math.min(box.width / 128, box.height / 46) : box.width / 88)
+    midX = canvas.width * (wide ? 0.7 : 0.5)
+    midY = canvas.height * (wide ? 0.62 : 0.74)
+    wake()
+  }
+  new ResizeObserver(fit).observe(host)
+  new IntersectionObserver(([e]) => { seen = e.isIntersecting; if (seen) wake() }).observe(host)
+  host.addEventListener('pointermove', (e) => {
+    if (e.pointerType !== 'mouse' || still.matches) return
+    const box = canvas.getBoundingClientRect(), k = canvas.width / box.width
+    const across = ((e.clientX - box.left) * k - midX) / (unit * 0.87), down = ((e.clientY - box.top) * k - midY) / (unit * 0.42)
+    target = { x: (down + across) / 2, z: (down - across) / 2 }
+    if (mouse.x < -900) mouse = target
+    wake()
+  })
+  host.addEventListener('pointerleave', () => { target = { x: mouse.x + 60, z: mouse.z - 60 }; wake() })
+
+  return {
+    show(id) {
+      const next = id ?? view, found = next === shown ? null : blocksFor(next, EVENTS.length)
+      if (!found) return
+      blocks = found
+      shown = next
+      began = performance.now()
+      wake()
+    },
+  }
+}

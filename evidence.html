@@ -4,14 +4,17 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Evidence: CORE 2026</title>
+    <meta name="description" content="A searchable table of every AI event on this site, with sources and confidence." />
     <link rel="icon" href="data:," />
     <script type="module" src="/src/evidence.ts"></script>
   </head>
   <body class="sheet">
     <header id="header"></header>
-    <main>
-      <h1>Every event, and where it comes from</h1>
+    <div class="band" id="band">
+      <h1>Every event and its source</h1>
       <p class="lead">Each source below was opened and read. A company describing its own product is marked as a company claim.</p>
+    </div>
+    <main>
       <form class="filters" role="search">
         <label>Search <input id="q" type="search" autocomplete="off" /></label>
         <label>Period <select id="period"><option value="">All years</option><option value="before">Before 2026</option><option value="2026">2026</option></select></label>

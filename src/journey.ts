@@ -1,9 +1,10 @@
-import './fonts'
-import { mountHeader } from './header'
+import { openPage } from './page'
 import portfolio from '../data/portfolio.json'
 import { setUpDataControls } from './data-controls'
 import { byId, el } from './dom'
 import { load, save } from './store'
+
+openPage('journey')
 
 const list = (items: string[]) => el('ul', { class: 'bullets' }, ...items.map((t) => el('li', {}, t)))
 
@@ -21,5 +22,3 @@ notes.addEventListener('input', () => {
   if (!save(state)) byId('data-status').textContent = 'This browser is blocking saved data. Export a copy before you leave.'
 })
 setUpDataControls(() => state)
-
-mountHeader('journey')

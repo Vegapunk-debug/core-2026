@@ -1,8 +1,7 @@
 .contents { display: flex; flex-wrap: wrap; gap: 0.3rem 1.4rem; font-family: 'Anybody Variable', sans-serif; font-size: clamp(1.2rem, 2vw, 1.7rem); font-weight: 750; }
 .contents a { text-decoration-thickness: 3px; }
 .contents a:hover { text-decoration-color: var(--signal); }
-.sheet .lab { scroll-margin-top: 5rem; border-top-width: 14px; padding-top: 1.2rem; margin-top: 3.5rem; gap: 1.3rem; }
-.sheet .lab h2 { font-family: 'Anybody Variable', sans-serif; font-size: clamp(1.9rem, 4.4vw, 4.2rem); font-variation-settings: 'wdth' 118, 'wght' 800; letter-spacing: -0.04em; line-height: 0.96; max-width: 20ch; }
+.lab { scroll-margin-top: 5rem; }
 .bench { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 1.6rem clamp(1.5rem, 4vw, 4rem); align-items: start; }
 .bench > div { display: grid; gap: 1.1rem; align-content: start; min-width: 0; }
 .bench .stack { max-width: none; }

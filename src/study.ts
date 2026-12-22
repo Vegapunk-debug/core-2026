@@ -1,5 +1,4 @@
-import './fonts'
-import { mountHeader } from './header'
+import { openPage } from './page'
 import curriculum from '../data/study/curriculum.json'
 import questions from '../data/study/questions.json'
 import roadmap from '../data/study/roadmap.json'
@@ -7,6 +6,8 @@ import { setUpDataControls } from './data-controls'
 import { AREAS, levelFor, studyOrder, weekPlan, type AreaId, type Level, type WeekType } from './diagnostic'
 import { byId, el, sourceLink } from './dom'
 import { load, save } from './store'
+
+openPage('study')
 
 const TIME_LIMIT = 20 * 60
 const state = load()
@@ -168,5 +169,3 @@ setUpDataControls(() => state)
 drawResults()
 drawWeek()
 drawRoadmap()
-
-mountHeader('study')

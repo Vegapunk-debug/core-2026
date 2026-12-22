@@ -1,7 +1,8 @@
-import './fonts'
-import { mountHeader } from './header'
+import { openPage } from './page'
 import { byId, el, sourceLink } from './dom'
 import { EVENTS, formatDate } from './events'
+
+openPage('evidence')
 
 const q = byId<HTMLInputElement>('q')
 const period = byId<HTMLSelectElement>('period')
@@ -29,5 +30,3 @@ function draw() {
 for (const control of [q, period, confidence]) control.addEventListener('input', draw)
 document.querySelector('form')!.addEventListener('submit', (e) => e.preventDefault())
 draw()
-
-mountHeader('evidence')
