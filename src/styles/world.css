@@ -57,7 +57,7 @@
   .title.measuring { font-variation-settings: 'wdth' 100, 'wght' 820; }
   .title { font-variation-settings: 'wdth' calc(50 + 50 * var(--wide, 0)), 'wght' 820; }
   .chapters { padding-bottom: 0.6rem; }
-  .chapters button { font-size: 0; padding-inline: 0; min-width: 0; }
+  .night main .chapters button { font-size: 0; padding-inline: 0; min-width: 0; }
   .night main .paths button { padding-inline: 0.45rem; gap: 0.2rem; font-size: 0.92rem; }
   .digits button { padding: 0.65rem 0; min-width: 0; width: 1.95rem; font-size: 1.1rem; }
   .act { gap: 0.5rem 0.8rem; }
