@@ -603,6 +603,27 @@
     "verifiedAt": "2026-12-22"
   },
   {
+    "id": "un-panel-report",
+    "date": "2026-07-01",
+    "datePrecision": "day",
+    "title": "The UN's AI science panel publishes its first report",
+    "summary": "The Independent International Scientific Panel on AI released a preliminary report before the Geneva meeting.",
+    "category": "policy",
+    "entities": [
+      "United Nations"
+    ],
+    "impact": "Governments now have one shared scientific reference, in the way climate talks have.",
+    "sources": [
+      {
+        "url": "https://www.un.org/independent-international-scientific-panel-ai/en",
+        "kind": "primary"
+      }
+    ],
+    "vendorClaim": false,
+    "confidence": "high",
+    "verifiedAt": "2026-12-22"
+  },
+  {
     "id": "gpt-5-6",
     "date": "2026-07-09",
     "datePrecision": "day",
