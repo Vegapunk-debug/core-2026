@@ -979,6 +979,27 @@
     "verifiedAt": "2026-12-22"
   },
   {
+    "id": "un-brief-agents",
+    "date": "2026-09-21",
+    "datePrecision": "day",
+    "title": "UN scientists publish a brief on losing control of agents",
+    "summary": "The panel's paper covers AI agents, goals that do not match ours, and the risk that people lose control.",
+    "category": "safety",
+    "entities": [
+      "United Nations"
+    ],
+    "impact": "A topic once treated as science fiction became an official scientific question.",
+    "sources": [
+      {
+        "url": "https://www.un.org/independent-international-scientific-panel-ai/en",
+        "kind": "primary"
+      }
+    ],
+    "vendorClaim": false,
+    "confidence": "high",
+    "verifiedAt": "2026-12-22"
+  },
+  {
     "id": "gpt-6-1-sol",
     "date": "2026-09-29",
     "datePrecision": "day",
