@@ -1,0 +1,46 @@
+[
+  {
+    "id": "capability",
+    "name": "How much it can do",
+    "note": "Only narrow AI certainly exists. The other two are debated or imagined.",
+    "entries": [
+      {
+        "id": "narrow",
+        "name": "Narrow AI",
+        "status": "Exists",
+        "what": "AI that is good at particular kinds of work.",
+        "example": "A spam filter, a map that predicts traffic, or a chatbot.",
+        "how": "It learns patterns from examples of the work it will do.",
+        "strengths": "Useful now, and can beat people at well-defined tasks.",
+        "limits": "It can fail badly on something slightly outside what it learned.",
+        "related": []
+      },
+      {
+        "id": "general",
+        "name": "General AI",
+        "status": "Disputed",
+        "what": "AI that could learn and do almost any mental work a person can.",
+        "example": "A single system that could be your accountant this month and learn to be a nurse the next.",
+        "how": "Nobody agrees on a recipe or on a test. Some companies say they have reached it, and many researchers disagree.",
+        "strengths": "It would be flexible, moving between tasks without being rebuilt.",
+        "limits": "The word has no agreed meaning, so a claim to have reached it needs a definition next to it.",
+        "related": [
+          "narrow"
+        ]
+      },
+      {
+        "id": "super",
+        "name": "Superintelligence",
+        "status": "Hypothetical",
+        "what": "AI that would be better than the best people at almost everything.",
+        "example": "There is no example.",
+        "how": "It is an idea. Some researchers expect AI that improves AI to lead there, and others see hard limits.",
+        "strengths": "People imagine faster science and medicine.",
+        "limits": "No one knows whether it is possible, when it might come, or how to keep it safe.",
+        "related": [
+          "general"
+        ]
+      }
+    ]
+  }
+]
