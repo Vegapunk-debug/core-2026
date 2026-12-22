@@ -1,5 +1,7 @@
 # Brief
 
+> The design rules here are replaced by [BRIEF-V3.md](BRIEF-V3.md). Public notes on repository gaps are no longer wanted.
+
 CORE 2026 has two audiences: people who know nothing about AI, and its owner, an AI/ML student who wants to build a startup. The README lists the views.
 
 ## Standing rules

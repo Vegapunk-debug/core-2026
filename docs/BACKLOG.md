@@ -12,13 +12,18 @@ An item is ticked only when it works in the built site or passes its check.
 - [ ] At least 60 events from 2026, covering every month
 - [x] EVIDENCE table with search and filters
 
-## Block 3: CORE
-- [x] 3D core column with events at their dates
-- [ ] Guided scroll story with free exploration
-- [ ] Reduced-motion, keyboard and no-WebGL versions
+## Block 3: STORY
+- [x] Reference study
+- [ ] Digit recogniser that runs in the browser
+- [ ] Opening: draw a number on the tiles
+- [ ] Move from the opening into deep learning
+- [ ] Full-screen menu
+- [ ] Recordings and scores, then owner approval
+- [ ] Rules, learning, attention, generation and agents (after approval)
+- [ ] Reduced-motion, keyboard and non-3D versions
 
 ## Block 4: 2026
-- [ ] Twelve monthly slices
+- [ ] Landscape with one region a month (after approval)
 
 ## Block 5: ATLAS
 - [ ] Four separate axes with linked entries at three depths
