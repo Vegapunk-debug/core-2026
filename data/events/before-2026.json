@@ -259,6 +259,28 @@
     "verifiedAt": "2026-12-22"
   },
   {
+    "id": "adam-optimiser",
+    "date": "2014-12-22",
+    "datePrecision": "day",
+    "title": "Adam makes training networks easier",
+    "summary": "Two researchers published a method that adjusts the learning step for each number in a network separately.",
+    "category": "research",
+    "entities": [
+      "Diederik Kingma",
+      "Jimmy Ba"
+    ],
+    "impact": "It became a common default for training. The digit network on this site was trained with it too.",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/1412.6980",
+        "kind": "primary"
+      }
+    ],
+    "vendorClaim": false,
+    "confidence": "high",
+    "verifiedAt": "2026-12-22"
+  },
+  {
     "id": "alphago-nature",
     "date": "2016-01-27",
     "datePrecision": "day",
