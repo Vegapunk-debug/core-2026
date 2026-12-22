@@ -9,7 +9,7 @@ import { play, poke, usePlay } from './store.ts'
 
 export interface SceneInfo { id: string; name: string; lines: string[]; text: () => ReactNode; Act: () => ReactNode }
 
-const percent = (v: number) => `${Math.round(v * 100)}%`
+const percent = (v: number) => (v > 0.99 ? 'over 99%' : v < 0.01 ? 'under 1%' : `${Math.round(v * 100)}%`)
 
 /** Runs a step again and again until it returns false, or stops when the scene is replaced. */
 function useRepeat() {
@@ -84,7 +84,7 @@ function Generate() {
     play.making = digit
     play.image = noise(Math.random)
     poke()
-    repeat(() => { play.image = denoise(play.image!, examples, step); return ++step < STEPS }, 55)
+    repeat(() => { play.image = denoise(play.image, examples, step); return ++step < STEPS }, 55)
   }
   return (
     <div className="act digits" role="group" aria-label="Choose a number to make">

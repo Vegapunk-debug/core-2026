@@ -1,6 +1,4 @@
-.night .reel:not(.open) { color: var(--paper); mix-blend-mode: difference; }
-.reel { position: fixed; inset: 0 0 auto; z-index: 20; padding: 0 clamp(0.75rem, 1.6vw, 1.75rem); color: var(--fg); transition: color 0.5s; pointer-events: none; }
-.reel a, .reel button { pointer-events: auto; }
+.reel { position: fixed; inset: 0 0 auto; z-index: 20; padding: 0 clamp(0.75rem, 1.6vw, 1.75rem); color: var(--fg); background: var(--bg); transition: color 0.5s, background 0.5s; }
 .reel nav { display: flex; gap: clamp(0.3rem, 0.7vw, 0.8rem); }
 .reel nav a {
   --g: 0; flex: calc(var(--n) * (1 + 1.1 * var(--g)) + 0.6) 1 0; min-width: 0; padding: 0.55rem 0 0.9rem; text-decoration: none; position: relative;
@@ -19,9 +17,8 @@
   .reel-toggle { background: none; border: 0; padding: 0.5rem 0; font-variation-settings: 'wdth' 70, 'wght' 800; }
   .reel-toggle:hover { background: none; color: inherit; }
   .reel nav { display: none; }
-  .reel.open { color: var(--paper); inset: 0; align-content: start; }
-  .reel.open::before { content: ''; position: fixed; inset: 0; background: var(--ink); pointer-events: auto; }
-  .reel.open nav { display: grid; grid-column: 1 / -1; gap: 0; position: relative; height: calc(100dvh - 4.6rem); overflow-y: auto; align-content: space-between; }
+  .reel.open { color: var(--paper); background: var(--ink); inset: 0; align-content: start; }
+    .reel.open nav { display: grid; grid-column: 1 / -1; gap: 0; position: relative; height: calc(100dvh - 4.6rem); overflow-y: auto; align-content: space-between; }
   .reel.open nav a { font-size: clamp(2.1rem, 7.2dvh, 4.4rem); padding: 0.1rem 0; font-variation-settings: 'wdth' calc(74 + 60 * var(--g)), 'wght' 800; }
   .reel.open nav a::before, .reel.open nav a::after { display: none !important; }
   .reel.open nav a[aria-current] { color: var(--signal); }

@@ -1,5 +1,5 @@
 import { errorAt } from '../../brain/descent.ts'
-import { CLAY, Draft, INK, PAPER, mixed } from '../draft.ts'
+import { CLAY, Draft, INK, mixed } from '../draft.ts'
 import { homeX, homeZ, type Grid } from '../grid.ts'
 
 export const HALF_X = 42, HALF_Z = 30, RISE = 15
@@ -12,7 +12,7 @@ export function learning(grid: Grid, strength: Float32Array): Draft {
     if (edge > 1.25) continue
     const fade = Math.min(1, Math.max(0, (1.25 - edge) / 0.25)), error = errorAt(Math.max(-1, Math.min(1, x)), Math.max(-1, Math.min(1, z)))
     const tone = Math.min(1, error / 1.6)
-    d.put(i, x * HALF_X, error * RISE * fade, z * HALF_Z, 0.95, 3 + error * RISE * fade, mixed(INK, mixed(CLAY, PAPER, tone * 0.5), tone ** 2.2 * fade + 0.06))
+    d.put(i, x * HALF_X, error * RISE * fade, z * HALF_Z, 0.95, 3 + error * RISE * fade, mixed(INK, CLAY, (tone ** 2.4 * 0.62 + 0.05) * fade + 0.02))
   }
   return d
 }

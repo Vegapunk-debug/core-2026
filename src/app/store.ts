@@ -1,4 +1,5 @@
 import { useSyncExternalStore } from 'react'
+import { noise } from '../brain/diffusion.ts'
 import { makeMaze, solve, type Maze, type Move } from '../brain/maze.ts'
 import type { Net, Reading } from '../brain/net.ts'
 import { seeded } from '../brain/random.ts'
@@ -14,7 +15,8 @@ export const play = {
   answers: [] as boolean[],
   trail: [[-0.86, 0.78]] as [number, number][],
   word: 7,
-  image: null as Float32Array | null,
+  /** Plain noise until the visitor asks for a number. */
+  image: noise(seeded(28)) as Float32Array,
   making: null as number | null,
   maze: maze as Maze,
   moves: solve(maze) as Move[],

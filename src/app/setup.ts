@@ -56,7 +56,7 @@ export function createWorld(tier: Tier): World {
     for (const i of tilesNear(grid, x, z, last ? 2.6 : 1)) heat[i] = Math.max(heat[i], last ? 1 : 0.6)
   }))
   world.onLive('attention', (live) => light(live, `row-${play.word}`, 0.92))
-  world.onLive('generation', ({ heat, press, shape }) => play.image?.forEach((v, k) => {
+  world.onLive('generation', ({ heat, press, shape }) => play.image.forEach((v, k) => {
     const i = shape.groups.wall[k], on = Math.min(1, Math.max(0, (v + 1) / 2))
     heat[i] = on
     press[i] = -on * 1.8

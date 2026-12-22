@@ -1,5 +1,5 @@
 :root {
-  --paper: #F2EEE6; --ink: #0E0D0B; --signal: #FF4B1F; --fg: var(--ink);
+  --paper: #F2EEE6; --ink: #0E0D0B; --signal: #FF4B1F; --fg: var(--ink); --bg: var(--paper);
   font-family: 'Instrument Sans Variable', sans-serif; font-size: 1.0625rem; line-height: 1.5;
   color: var(--ink); background: var(--paper);
 }
