@@ -1,4 +1,4 @@
-import { useEffect } from 'react'
+import { useEffect, useRef } from 'react'
 import axes from '../../data/atlas.json'
 import type { World } from '../world/world.ts'
 import { Panel } from './panel.tsx'
@@ -9,7 +9,13 @@ const all = axes.flatMap((a) => a.entries.map((e) => ({ ...e, axis: a })))
 export function Atlas({ world }: { world: World | null }) {
   const { type } = usePlay(), chosen = all.find((e) => e.id === type) ?? all[0]
   const related = all.filter((e) => chosen.related.includes(e.id) || e.related.includes(chosen.id))
-  const pick = (id: string) => { play.type = id; poke() }
+  const article = useRef<HTMLElement>(null)
+  const pick = (id: string) => {
+    play.type = id
+    poke()
+    // On a phone the answer is far from the button, so bring it into view.
+    if (innerWidth <= 860) requestAnimationFrame(() => article.current?.scrollIntoView({ block: 'start', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }))
+  }
   useEffect(() => { world?.focusOn(type ? `type-${type}` : null) }, [type, world])
   useEffect(() => () => { play.type = null }, [])
   return (
@@ -24,7 +30,7 @@ export function Atlas({ world }: { world: World | null }) {
             </section>
           ))}
         </div>
-        <article aria-live="polite">
+        <article ref={article} aria-live="polite">
           <p>{chosen.axis.name}{chosen.status ? `. Status: ${chosen.status.toLowerCase()}` : ''}</p>
           <h2>{chosen.name}</h2>
           <p className="lead">{chosen.what}</p>

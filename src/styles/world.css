@@ -119,3 +119,4 @@
 @media (max-width: 860px) { .dates li { grid-template-columns: 1fr; } }
 @media (prefers-reduced-motion: reduce) { .night main .paths button { transition: none; } }
 @media (min-width: 861px) { .split > article { position: sticky; top: 6.5rem; align-self: start; } }
+.split > article { scroll-margin-top: 5rem; }
