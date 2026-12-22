@@ -427,6 +427,28 @@
     "verifiedAt": "2026-12-22"
   },
   {
+    "id": "ai-lab-partners",
+    "date": "2026-05",
+    "datePrecision": "month",
+    "title": "Two AI systems help scientists choose experiments",
+    "summary": "Studies described Robin and Co-Scientist, systems that suggest ideas and drug candidates for researchers to test.",
+    "category": "science",
+    "entities": [
+      "FutureHouse",
+      "Google DeepMind"
+    ],
+    "impact": "The gain is a shorter path from idea to experiment. People still ran and judged the work.",
+    "sources": [
+      {
+        "url": "https://singularityhub.com/2026/05/21/ai-lab-partners-are-rewiring-the-hunt-for-new-drugs/",
+        "kind": "secondary"
+      }
+    ],
+    "vendorClaim": false,
+    "confidence": "high",
+    "verifiedAt": "2026-12-22"
+  },
+  {
     "id": "eu-ai-omnibus-agreement",
     "date": "2026-05-07",
     "datePrecision": "day",
