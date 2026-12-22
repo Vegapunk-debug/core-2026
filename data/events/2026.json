@@ -1245,6 +1245,27 @@
     "verifiedAt": "2026-12-22"
   },
   {
+    "id": "november-job-cuts",
+    "date": "2026-12-02",
+    "datePrecision": "day",
+    "title": "AI is named in 28% of announced US job cuts",
+    "summary": "A monthly count found 20,992 cuts blamed on AI in November, from a total of 75,321.",
+    "category": "society",
+    "entities": [
+      "Challenger, Gray & Christmas"
+    ],
+    "impact": "These are reasons employers gave for plans, so they do not prove AI did the work of those people.",
+    "sources": [
+      {
+        "url": "https://www.cfodive.com/news/ai-related-job-cuts-resurge-november-layoffs/876337/",
+        "kind": "secondary"
+      }
+    ],
+    "vendorClaim": false,
+    "confidence": "high",
+    "verifiedAt": "2026-12-22"
+  },
+  {
     "id": "gpt-6-3-astra",
     "date": "2026-12-11",
     "datePrecision": "day",
