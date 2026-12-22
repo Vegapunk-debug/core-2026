@@ -17,7 +17,7 @@ const outSpot = (k: number): Point => [32, 32.5 - k * 2.55, -10]
 export interface Link { layer: number; from: number; to: number; size: number }
 
 /** The connections that carried the most signal for this drawing: input times weight. */
-export function strongestLinks(net: Net, reading: Reading, keep = 26): Link[] {
+export function strongestLinks(net: Net, reading: Reading, keep = 14): Link[] {
   const inputs = [reading.input, reading.hidden1, reading.hidden2], outputs = [reading.hidden1, reading.hidden2, null]
   return inputs.flatMap((values, layer) => {
     const cols = net.shapes[layer][1], found: Link[] = []
@@ -52,10 +52,10 @@ export function network(grid: Grid, strength: Float32Array, net: Net, reading: R
   })
   for (const { layer, from, to } of strongestLinks(net, reading)) {
     const a = layer === 0 ? cell(from) : spot(layer - 1, from), b = layer === 2 ? outSpot(to) : spot(layer, to)
-    const steps = 15
+    const steps = 34
     for (let s = 1; s < steps; s++) {
       const t = s / steps, bend = Math.sin(Math.PI * t) * 3.5
-      d.add('links', a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * (t * t * (3 - 2 * t)), a[2] + (b[2] - a[2]) * t + bend, 0.3, 0.3, layer === 2 ? SIGNAL : PAPER, 1)
+      d.add('links', a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * (t * t * (3 - 2 * t)), a[2] + (b[2] - a[2]) * t + bend, 0.42, 0.42, layer === 2 ? SIGNAL : PAPER, 1)
     }
   }
   return d

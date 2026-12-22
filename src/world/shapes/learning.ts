@@ -12,7 +12,7 @@ export function learning(grid: Grid, strength: Float32Array): Draft {
     if (edge > 1.25) continue
     const fade = Math.min(1, Math.max(0, (1.25 - edge) / 0.25)), error = errorAt(Math.max(-1, Math.min(1, x)), Math.max(-1, Math.min(1, z)))
     const tone = Math.min(1, error / 1.6)
-    d.put(i, x * HALF_X, error * RISE * fade, z * HALF_Z, 0.95, 3 + error * RISE * fade, mixed(mixed(INK, CLAY, tone), PAPER, tone ** 3 * fade))
+    d.put(i, x * HALF_X, error * RISE * fade, z * HALF_Z, 0.95, 3 + error * RISE * fade, mixed(INK, mixed(CLAY, PAPER, tone * 0.5), tone ** 2.2 * fade + 0.06))
   }
   return d
 }

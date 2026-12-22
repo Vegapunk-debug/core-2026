@@ -6,6 +6,8 @@ export interface Pose {
   span: number
   /** 0 is night and 1 is full daylight. */
   day: number
+  /** How far up the screen the subject sits, to leave room for the title. */
+  lift?: number
   /** How much the floor moves by itself. */
   swell: number
 }
@@ -13,13 +15,13 @@ export interface Pose {
 const angled = (look: number, span: number): Pose => ({ eye: [-30, 36, 50], look: [0, look, 0], fov: 32, span, day: 1, swell: 0.3 })
 
 export const POSES: Record<string, Pose> = {
-  opening: { eye: [0, 39, 33], look: [0, 0, 1], fov: 34, span: 33, day: 0, swell: 1 },
-  rules: { eye: [8, 48, 50], look: [0, 0, 0], fov: 32, span: 84, day: 0.03, swell: 0.2 },
-  learning: { eye: [-34, 36, 52], look: [0, 7, 0], fov: 32, span: 86, day: 0.06, swell: 0 },
-  network: { eye: [10, 25, 66], look: [4, 19, -5], fov: 34, span: 84, day: 0.08, swell: 0.4 },
-  attention: { eye: [-27, 36, 42], look: [0, 4, 0], fov: 32, span: 52, day: 0.14, swell: 0.2 },
-  generation: { eye: [0, 17, 62], look: [0, 23, -4], fov: 36, span: 48, day: 0.22, swell: 0.5 },
-  agents: { eye: [14, 50, 38], look: [0, 0, 0], fov: 32, span: 58, day: 0.86, swell: 0 },
+  opening: { eye: [0, 52, 37], look: [0, 0, 0], fov: 34, span: 33, lift: 0.15, day: 0, swell: 1 },
+  rules: { eye: [8, 48, 50], look: [0, 0, 0], fov: 32, span: 92, lift: 0.17, day: 0.03, swell: 0.2 },
+  learning: { eye: [-24, 50, 54], look: [0, 9, 0], fov: 32, span: 104, lift: 0.15, day: 0.06, swell: 0 },
+  network: { eye: [12, 27, 70], look: [3, 19, -5], fov: 34, span: 96, lift: 0.14, day: 0.08, swell: 0.4 },
+  attention: { eye: [-27, 36, 42], look: [0, 4, 0], fov: 32, span: 60, lift: 0.15, day: 0.14, swell: 0.2 },
+  generation: { eye: [0, 17, 62], look: [0, 23, -4], fov: 36, span: 48, lift: 0.14, day: 0.22, swell: 0.5 },
+  agents: { eye: [14, 50, 38], look: [0, 0, 0], fov: 32, span: 62, lift: 0.16, day: 0.86, swell: 0 },
   year: { eye: [-24, 46, 62], look: [0, 0, 0], fov: 32, span: 118, day: 1, swell: 0 },
   futures: { eye: [0, 25, 58], look: [0, 8, -8], fov: 36, span: 86, day: 1, swell: 0.3 },
   atlas: { eye: [16, 58, 56], look: [0, 0, 0], fov: 32, span: 100, day: 1, swell: 0 },
@@ -41,7 +43,7 @@ export function storyMix(progress: number, scenes: number): { from: number; to: 
 export function poseBetween(a: Pose, b: Pose, t: number): Pose {
   const k = smooth(t), m = (x: number, y: number) => x * (1 - k) + y * k
   const m3 = (x: Pose['eye'], y: Pose['eye']) => x.map((v, i) => m(v, y[i])) as Pose['eye']
-  return { eye: m3(a.eye, b.eye), look: m3(a.look, b.look), fov: m(a.fov, b.fov), span: m(a.span, b.span), day: m(a.day, b.day), swell: m(a.swell, b.swell) }
+  return { eye: m3(a.eye, b.eye), look: m3(a.look, b.look), fov: m(a.fov, b.fov), span: m(a.span, b.span), day: m(a.day, b.day), lift: m(a.lift ?? 0.09, b.lift ?? 0.09), swell: m(a.swell, b.swell) }
 }
 
 /** How many times further away the camera must be for the subject to fit across the screen. */

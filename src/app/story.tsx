@@ -16,7 +16,7 @@ function fitTitles(root: HTMLElement): void {
     title.classList.add('measuring')
     const widest = Math.max(...[...title.children].map((l) => (l as HTMLElement).offsetWidth))
     title.classList.remove('measuring')
-    const room = title.parentElement!.clientWidth, tall = innerHeight * (innerWidth > 860 ? 0.27 : 0.17)
+    const box = title.parentElement!, room = box.clientWidth - 2 * parseFloat(getComputedStyle(box).paddingLeft), tall = innerHeight * (innerWidth > 860 ? 0.27 : 0.17)
     title.style.fontSize = `${Math.min((room / widest) * 98, tall / title.children.length)}px`
   }
 }

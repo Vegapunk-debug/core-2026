@@ -269,7 +269,7 @@ export class World {
     camera.position.copy(eye)
     camera.lookAt(this.look)
     Object.assign(camera, { fov: pose.fov, near: 1, far: 700 })
-    camera.setViewOffset(width, height, 0, height * 0.09, width, height)
+    camera.setViewOffset(width, height, 0, height * (pose.lift ?? 0.09), width, height)
     if (this.scene?.fog instanceof Fog) {
       const far = eye.distanceTo(this.look)
       this.scene.fog.near = far * 1.02
@@ -280,7 +280,7 @@ export class World {
   private shine(day: number): void {
     if (Math.abs(day - this.day) < 0.0005) return
     this.day = day
-    const tone = NIGHT.clone().lerp(DAY, day)
+    const tone = NIGHT.clone().lerp(DAY, day ** 2.4)
     ;(this.ground.material as MeshBasicMaterial).color.copy(tone)
     if (this.scene) {
       ;(this.scene.background as Color).copy(tone)

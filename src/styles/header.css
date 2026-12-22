@@ -1,10 +1,11 @@
+.night .reel:not(.open) { color: var(--paper); mix-blend-mode: difference; }
 .reel { position: fixed; inset: 0 0 auto; z-index: 20; padding: 0 clamp(0.75rem, 1.6vw, 1.75rem); color: var(--fg); transition: color 0.5s; pointer-events: none; }
 .reel a, .reel button { pointer-events: auto; }
 .reel nav { display: flex; gap: clamp(0.3rem, 0.7vw, 0.8rem); }
 .reel nav a {
-  --g: 0; flex: calc(var(--n) * (1 + 1.5 * var(--g)) + 1) 1 0; min-width: 0; padding: 0.55rem 0 0.9rem; text-decoration: none; position: relative;
-  font-family: 'Anybody Variable', sans-serif; font-size: clamp(1.05rem, 1.95vw, 2.1rem); line-height: 1; letter-spacing: -0.02em; white-space: nowrap;
-  font-variation-settings: 'wdth' calc(58 + 92 * var(--g)), 'wght' calc(520 + 330 * var(--g));
+  --g: 0; flex: calc(var(--n) * (1 + 1.1 * var(--g)) + 0.6) 1 0; min-width: 0; padding: 0.55rem 0 0.9rem; text-decoration: none; position: relative;
+  font-family: 'Anybody Variable', sans-serif; font-size: clamp(1.2rem, 2.45vw, 3rem); line-height: 1; letter-spacing: -0.02em; white-space: nowrap;
+  font-variation-settings: 'wdth' calc(74 + 66 * var(--g)), 'wght' calc(640 + 220 * var(--g));
   transition: flex-grow 0.32s cubic-bezier(0.2, 0.8, 0.2, 1), font-variation-settings 0.32s cubic-bezier(0.2, 0.8, 0.2, 1);
 }
 .reel nav a::before { content: ''; display: block; height: calc(5px + 9px * var(--g)); margin-bottom: 0.5rem; background: currentColor; transition: height 0.32s cubic-bezier(0.2, 0.8, 0.2, 1); }

@@ -36,7 +36,7 @@ export default function Stage({ world, tier, onReady }: { world: World; tier: Ti
       <Engine world={world} governor={governor} />
       {tier === 'low' ? null : (
         <EffectComposer multisampling={0}>
-          {tier === 'high' ? <DepthOfField target={world.look} worldFocusRange={34} bokehScale={2.6} resolutionScale={0.5} /> : <></>}
+          {tier === 'high' ? <DepthOfField target={world.look} worldFocusRange={64} bokehScale={2.6} resolutionScale={0.5} /> : <></>}
           <Bloom luminanceThreshold={1} luminanceSmoothing={0.2} intensity={0.35} mipmapBlur />
           <ToneMapping mode={ToneMappingMode.ACES_FILMIC} />
           <Vignette offset={0.28} darkness={0.42} />
