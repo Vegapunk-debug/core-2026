@@ -12,7 +12,8 @@
     "dev": "vite",
     "design:check": "node scripts/check-design.mjs",
     "build": "tsc && vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "lint": "oxlint src scripts tests"
   },
   "dependencies": {
     "@fontsource-variable/familjen-grotesk": "^5.3.1",
@@ -22,6 +23,7 @@
   },
   "devDependencies": {
     "@types/three": "^0.188.0",
+    "oxlint": "^1.99.0",
     "typescript": "^7.1.2",
     "vite": "^8.4.5"
   }
