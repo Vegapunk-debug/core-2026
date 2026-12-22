@@ -58,5 +58,20 @@
       "delhi-declaration"
     ],
     "trend": "open-models"
+  },
+  {
+    "id": "decision-notice",
+    "name": "Plain notices for automated decisions",
+    "user": "Small companies that use software to screen people",
+    "problem": "New rules ask them to tell people how a decision was made.",
+    "today": "A lawyer, a copied template, or nothing.",
+    "smallest": "A form that turns ten answers into a clear notice for one kind of decision, reviewed by a lawyer.",
+    "firstStep": "Read the Colorado act, then ask three small employers what they use to screen applicants.",
+    "fails": "It touches legal advice, so an expert must review it.",
+    "evidence": [
+      "colorado-ai-law",
+      "eu-ai-omnibus-in-force"
+    ],
+    "trend": "eu-delay"
   }
 ]
