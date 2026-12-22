@@ -68,3 +68,5 @@ dd label { display: flex; gap: 0.6rem; align-items: baseline; }
   .months dl, .week dl { grid-template-columns: 1fr; gap: 0.15rem; }
   .months dd, .week dd { margin-bottom: 0.7rem; }
 }
+input, select, textarea { max-width: 100%; }
+.file { min-width: 0; }
