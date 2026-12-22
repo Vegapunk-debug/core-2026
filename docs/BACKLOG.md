@@ -10,10 +10,10 @@ An item is ticked only when it works in the built site or passes its check.
 ## Block 2: Evidence data
 - [ ] At least 35 milestones before 2026
 - [ ] At least 60 events from 2026, covering every month
-- [ ] EVIDENCE table with search and filters
+- [x] EVIDENCE table with search and filters
 
 ## Block 3: CORE
-- [ ] 3D core column with events at their dates
+- [x] 3D core column with events at their dates
 - [ ] Guided scroll story with free exploration
 - [ ] Reduced-motion, keyboard and no-WebGL versions
 
@@ -48,7 +48,7 @@ An item is ticked only when it works in the built site or passes its check.
 ### JOURNEY
 - [ ] Sanitised snapshot of public repositories
 - [ ] Automated check that keeps company names out of published data
-- [ ] Three portfolio repositories with evidence and gaps
+- [ ] Three portfolio repositories with evidence and gaps (researched in data/portfolio.json, not yet shown in the site)
 - [ ] Exact README, test, live demo and results tasks for each of the three
 - [ ] Internship label used only where a repository supports it
 - [ ] Private details in local storage only
