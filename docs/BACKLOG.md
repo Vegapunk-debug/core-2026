@@ -4,8 +4,8 @@ An item is ticked only when it works in the built site or passes its check.
 
 ## Block 1: Foundation
 - [x] Event data rules and checker
-- [ ] App shell, routing and design tokens
-- [ ] Tests and deployment on every push
+- [x] App shell, routing and design tokens
+- [x] Tests and deployment on every push
 
 ## Block 2: Evidence data
 - [ ] At least 35 milestones before 2026
@@ -33,25 +33,25 @@ An item is ticked only when it works in the built site or passes its check.
 ## Block 8: Personal system
 
 ### STUDY
-- [ ] Editable learner profile with third year as the default
-- [ ] 20-minute diagnostic across the eight areas
-- [ ] Diagnostic results skip known skills and open prerequisites only for gaps
-- [ ] 18-month roadmap: Job-ready track
-- [ ] 18-month roadmap: AI engineer track
-- [ ] 18-month roadmap: Founder track
-- [ ] Measurable outcome, shipped project and review checkpoint for every month
-- [ ] Weekly plans for normal, exam and internship weeks
-- [ ] Official curriculum subjects shown apart from recommendations, each with its source
+- [x] Editable learner profile with third year as the default
+- [x] 20-minute diagnostic across the eight areas
+- [x] Diagnostic results skip known skills and open prerequisites only for gaps
+- [x] 18-month roadmap: Job-ready track
+- [x] 18-month roadmap: AI engineer track
+- [x] 18-month roadmap: Founder track
+- [x] Measurable outcome, shipped project and review checkpoint for every month
+- [x] Weekly plans for normal, exam and internship weeks
+- [x] Official curriculum subjects shown apart from recommendations, each with its source
 - [ ] 3D skill map with prerequisites and mastery checks
 - [ ] Spaced repetition, quizzes, paper track and interview preparation
 
 ### JOURNEY
 - [ ] Sanitised snapshot of public repositories
 - [ ] Automated check that keeps company names out of published data
-- [ ] Three portfolio repositories with evidence and gaps (researched in data/portfolio.json, not yet shown in the site)
-- [ ] Exact README, test, live demo and results tasks for each of the three
-- [ ] Internship label used only where a repository supports it
-- [ ] Private details in local storage only
+- [x] Three portfolio repositories with evidence and gaps
+- [x] Exact README, test, live demo and results tasks for each of the three
+- [x] Internship label used only where a repository supports it
+- [x] Private details in local storage only
 - [ ] Scroll-driven 3D path
 
 ### FOUNDER
@@ -61,7 +61,7 @@ An item is ticked only when it works in the built site or passes its check.
 - [ ] Unit economics, runway and dilution calculators
 
 ### Shared
-- [ ] Export, import and delete for all personal data
+- [x] Export, import and delete for all personal data
 
 ## Block 9: Release
 - [ ] Accessibility, performance and source-link checks

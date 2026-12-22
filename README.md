@@ -26,4 +26,15 @@ Time runs vertically. The deep strata are the origins of AI, the detailed upper 
 
 ## Status
 
-In development. Nothing in the table above has shipped yet.
+In development at https://vegapunk-debug.github.io/core-2026/.
+
+Working now: CORE, EVIDENCE, and first versions of STUDY and JOURNEY. Not built yet: 2026, ATLAS, LAB, HORIZON and FOUNDER. See [the backlog](docs/BACKLOG.md).
+
+## Run it
+
+```bash
+npm ci
+npm run dev
+```
+
+`npm test`, `npm run data:check` and `npm run design:check` run on every push.
