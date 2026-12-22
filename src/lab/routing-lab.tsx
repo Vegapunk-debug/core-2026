@@ -11,7 +11,7 @@ function Work() {
         <Field label="Your sentence">{(id) => <textarea id={id} value={text} onChange={(e) => setText(e.target.value)} />}</Field>
         <Slide label="Experts used for each word" value={use} min={1} max={4} onChange={setUse} />
         <h3>Work done by each expert</h3>
-        <ul className="shares">{EXPERTS.map((e, i) => <Bar key={e} name={e} share={load[i] / busy} note={`${load[i]} words`} />)}</ul>
+        <ul className="shares">{EXPERTS.map((e, i) => <Bar key={e} name={e} share={load[i] / busy} note={`${load[i]} ${load[i] === 1 ? 'word' : 'words'}`} />)}</ul>
       </div>
       <div aria-live="polite">
         {now ? (
