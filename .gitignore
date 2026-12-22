@@ -1,0 +1,14 @@
+node_modules/
+dist/
+coverage/
+playwright-report/
+test-results/
+*.local
+.env
+.env.*
+.DS_Store
+*.log
+
+# Personal workspace exports from STUDY and FOUNDER stay on the user's machine
+core-2026-export*.json
+private/
