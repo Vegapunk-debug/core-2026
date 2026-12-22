@@ -1090,6 +1090,27 @@
     "verifiedAt": "2026-12-22"
   },
   {
+    "id": "openai-maths-library",
+    "date": "2026-10-06",
+    "datePrecision": "day",
+    "title": "OpenAI shares a collection of AI maths results",
+    "summary": "OpenAI published findings on open mathematical problems and later promised $5 million to help mathematicians examine such results.",
+    "category": "science",
+    "entities": [
+      "OpenAI"
+    ],
+    "impact": "AI can now produce results faster than people can check them, so checking becomes the scarce skill.",
+    "sources": [
+      {
+        "url": "https://openai.com/index/sharing-ai-progress-in-mathematics",
+        "kind": "primary"
+      }
+    ],
+    "vendorClaim": true,
+    "confidence": "high",
+    "verifiedAt": "2026-12-22"
+  },
+  {
     "id": "gpt-6-for-everyone",
     "date": "2026-10-07",
     "datePrecision": "day",
