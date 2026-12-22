@@ -410,6 +410,27 @@
     "verifiedAt": "2026-12-22"
   },
   {
+    "id": "bert",
+    "date": "2018-10-11",
+    "datePrecision": "day",
+    "title": "BERT reads a sentence in both directions",
+    "summary": "Google trained a model to fill in missing words using the text on both sides, then adapted it to many language tasks.",
+    "category": "model",
+    "entities": [
+      "Google"
+    ],
+    "impact": "Training once on lots of text and adapting later became the normal way to work.",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/1810.04805",
+        "kind": "primary"
+      }
+    ],
+    "vendorClaim": false,
+    "confidence": "high",
+    "verifiedAt": "2026-12-22"
+  },
+  {
     "id": "gpt-3-paper",
     "date": "2020-05-28",
     "datePrecision": "day",
