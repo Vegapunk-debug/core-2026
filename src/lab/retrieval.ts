@@ -15,11 +15,13 @@ export function search(notes: string[], question: string, keep = 2): Found[] {
   }).filter((f) => f.score > 0).sort((a, b) => b.score - a.score).slice(0, keep)
 }
 
-/** Answers only with a sentence from the notes, or says that the notes do not contain it. */
+/** Answers only with sentences from the notes, or says that the notes do not contain it. */
 export function answer(notes: string[], question: string): { text: string; from: number | null } {
   const [best] = search(notes, question, 1)
   if (!best) return { text: 'The notes do not say.', from: null }
   const lines = notes[best.index].match(/[^.!?]+[.!?]?/g) ?? []
   const rate = (l: string) => terms(l).filter((t) => best.matched.includes(t)).length
-  return { text: lines.reduce((a, b) => (rate(b) > rate(a) ? b : a)).trim(), from: best.index }
+  // Sentences that match equally well are all quoted, because choosing one could drop the real answer.
+  const top = Math.max(...lines.map(rate))
+  return { text: lines.filter((l) => rate(l) === top).map((l) => l.trim()).join(' '), from: best.index }
 }
