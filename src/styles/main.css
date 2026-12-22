@@ -70,3 +70,4 @@ dd label { display: flex; gap: 0.6rem; align-items: baseline; }
 }
 input, select, textarea { max-width: 100%; }
 .file { min-width: 0; }
+.file { grid-template-columns: minmax(0, 1fr); max-width: 100%; }
