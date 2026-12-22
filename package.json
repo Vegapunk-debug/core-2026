@@ -13,7 +13,8 @@
     "design:check": "node scripts/check-design.mjs",
     "build": "tsc && vite build",
     "preview": "vite preview",
-    "lint": "oxlint src scripts tests"
+    "lint": "oxlint src scripts tests",
+    "links": "node tools/check-links.mjs"
   },
   "dependencies": {
     "@fontsource-variable/anybody": "^5.3.1",
