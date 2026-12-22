@@ -8,8 +8,8 @@ test('a scene holds still around its own position', () => {
   assert.deepEqual(storyMix(99, 9), { from: 7, to: 8, mix: 1 })
 })
 test('a camera move starts and ends exactly on its scenes', () => {
-  assert.deepEqual(poseBetween(POSES.opening, POSES.rules, 0), POSES.opening)
-  assert.deepEqual(poseBetween(POSES.opening, POSES.rules, 1), POSES.rules)
+  assert.deepEqual(poseBetween(POSES.opening, POSES.rules, 0), { tall: 0, ...POSES.opening })
+  assert.deepEqual(poseBetween(POSES.opening, POSES.rules, 1), { tall: 0, ...POSES.rules })
 })
 test('the camera backs away on a phone and never moves closer', () => {
   for (const pose of Object.values(POSES)) {

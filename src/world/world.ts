@@ -278,7 +278,7 @@ export class World {
     camera.position.copy(eye)
     camera.lookAt(this.look)
     Object.assign(camera, { fov: pose.fov, near: 1, far: 700 })
-    camera.setViewOffset(width, height, 0, height * ((pose.lift ?? 0.09) * (1 - this.frame) + (wide ? 0.155 : 0.225) * this.frame), width, height)
+    camera.setViewOffset(width, height, 0, height * (((pose.lift ?? 0.09) + (wide ? 0 : pose.tall ?? 0)) * (1 - this.frame) + (wide ? 0.155 : 0.225) * this.frame), width, height)
     if (this.scene?.fog instanceof Fog) {
       const far = eye.distanceTo(this.look)
       this.scene.fog.near = far * 1.02
