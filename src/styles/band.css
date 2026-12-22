@@ -1,9 +1,6 @@
 .sheet main { padding-top: 0; }
 .band { position: relative; isolation: isolate; background: var(--ink); color: var(--paper); min-height: min(86vh, 52rem); padding: 7.5rem clamp(1rem, 4vw, 3rem) clamp(1.5rem, 4vw, 3rem); display: flex; flex-direction: column; justify-content: flex-end; gap: 1.1rem; overflow: hidden; }
 .band canvas { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -1; }
-.band h1 span, .band .lead span { background: var(--ink); box-decoration-break: clone; -webkit-box-decoration-break: clone; }
-.band h1 span { padding: 0 0.12em 0.06em 0; }
-.band .lead span { padding: 0.15rem 0.5rem 0.15rem 0; }
 .sheet .band h1 { font-size: clamp(2.6rem, 6.1vw, 7rem); font-variation-settings: 'wdth' 122, 'wght' 820; letter-spacing: -0.05em; line-height: 0.96; max-width: min(12ch, 100%); }
 .band .lead { max-width: 34rem; font-size: clamp(1.05rem, 1.4vw, 1.3rem); }
 .band + main { padding-top: 2.5rem; }
