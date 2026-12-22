@@ -16,3 +16,4 @@
   .walk li { min-height: 50vh; }
 }
 @media (prefers-reduced-motion: reduce) { .walk li h3 { transition: none; } }
+.pick { font: 800 clamp(1.8rem, 3.6vw, 3.2rem)/0.98 'Anybody Variable', sans-serif; font-variation-settings: 'wdth' 90; letter-spacing: -0.03em; overflow-wrap: anywhere; }

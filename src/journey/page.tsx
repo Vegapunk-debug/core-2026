@@ -4,6 +4,7 @@ import { createRoot } from 'react-dom/client'
 import { openPage } from '../page.ts'
 import { YourData, usePersonal } from '../personal.tsx'
 import { Path } from './path.tsx'
+import { Picks } from './picks.tsx'
 
 openPage('journey')
 
@@ -12,6 +13,7 @@ function Page() {
   return (
     <>
       <Path />
+      <Picks />
       <YourData me={me} blocked={blocked} />
     </>
   )
