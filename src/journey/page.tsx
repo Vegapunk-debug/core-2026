@@ -1,7 +1,7 @@
 import '../styles/lab.css'
 import '../styles/journey.css'
 import { createRoot } from 'react-dom/client'
-import { openPage } from '../page.ts'
+import { arrive, openPage } from '../page.ts'
 import { YourData, usePersonal } from '../personal.tsx'
 import { Path } from './path.tsx'
 import { Picks } from './picks.tsx'
@@ -26,3 +26,4 @@ function Page() {
 }
 
 createRoot(document.getElementById('app')!).render(<Page />)
+arrive()

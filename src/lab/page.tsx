@@ -1,6 +1,6 @@
 import '../styles/lab.css'
 import { createRoot } from 'react-dom/client'
-import { openPage } from '../page.ts'
+import { arrive, openPage } from '../page.ts'
 import { LABS } from './labs.ts'
 
 openPage('lab')
@@ -22,3 +22,4 @@ function Page() {
 }
 
 createRoot(document.getElementById('app')!).render(<Page />)
+arrive()

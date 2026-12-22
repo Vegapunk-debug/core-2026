@@ -7,3 +7,4 @@
 .sheet h2 { font-family: 'Anybody Variable', sans-serif; font-size: clamp(1.9rem, 4.4vw, 4.2rem); font-variation-settings: 'wdth' 118, 'wght' 800; letter-spacing: -0.04em; line-height: 0.96; max-width: 20ch; }
 .sheet section { border-top-width: 14px; padding-top: 1.2rem; margin-top: 3rem; }
 @media (max-width: 860px) { .band { min-height: 88svh; padding-top: 5.5rem; justify-content: flex-start; } .sheet section { border-top-width: 10px; } }
+.sheet section, .sheet h2, #learn { scroll-margin-top: 5.5rem; }

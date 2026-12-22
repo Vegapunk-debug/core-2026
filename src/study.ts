@@ -1,4 +1,4 @@
-import { openPage } from './page'
+import { arrive, openPage } from './page'
 import curriculum from '../data/study/curriculum.json'
 import questions from '../data/study/questions.json'
 import roadmap from '../data/study/roadmap.json'
@@ -172,3 +172,4 @@ drawResults()
 drawWeek()
 drawRoadmap()
 mountLearn(byId('learn'))
+arrive()

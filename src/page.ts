@@ -9,3 +9,11 @@ export function openPage(view: string): void {
   const band = mountBand(byId('band'), view)
   mountHeader(view, (id) => band.show(id))
 }
+
+/** Content drawn by script arrives after the browser has looked for the address's section, so look again. */
+export function arrive(): void {
+  requestAnimationFrame(() => requestAnimationFrame(() => {
+    const id = decodeURIComponent(location.hash.slice(1))
+    if (id && id !== 'main') document.getElementById(id)?.scrollIntoView()
+  }))
+}
