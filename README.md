@@ -1,32 +1,29 @@
 # CORE 2026
 
-How AI started, where it is now, how it works, what types exist, and what could happen in 2027 and beyond, explained in plain words with sources.
+Draw a number and watch a real AI read it. Then see how AI started, how it works, what happened in 2026 and what could come next, in plain words and with sources.
 
-## Planned views
+**Open it:** https://vegapunk-debug.github.io/core-2026/
 
-| View | Purpose |
+## What is inside
+
+| Page | What you can do |
 | --- | --- |
-| STORY | Guided scroll story from the first ideas to today |
-| 2026 | What happened each month and why it matters |
-| ATLAS | Types of AI, organised on separate axes |
-| LAB | Eight experiments that compute in the browser |
-| HORIZON | Scheduled events, trends, scenarios and unknowns for 2027 |
-| STUDY | A personal AI/ML learning system |
-| FOUNDER | A startup workspace |
-| JOURNEY | A path built from public GitHub activity |
-| EVIDENCE | Every event, claim, source and confidence level |
+| Story | Scroll through nine scenes made from the same tiles, each with its real history |
+| 2026 | Walk through 61 events, month by month |
+| Atlas | Tell 25 types of AI apart, and look up 31 words |
+| Lab | Change eight experiments that run in your browser |
+| Horizon | Move seven limits and see which path to 2027 becomes more likely |
+| Study | Find your gaps, follow a skill map, review cards and read papers |
+| Founder | Score an idea, pick a problem to test and do the money maths |
+| Journey | Follow 14 public projects along a path |
+| Evidence | Search all 102 events and open their sources |
 
-## Ground rules
+## Promises
 
-- Every event carries a date, a source and a confidence level.
-- Forecasts are labelled as forecasts and say what would prove them wrong.
-- Personal inputs stay in local browser storage and are never committed.
-
-## Status
-
-In development at https://vegapunk-debug.github.io/core-2026/.
-
-Working now: EVIDENCE, and first versions of STUDY and JOURNEY. Not built yet: STORY, 2026, ATLAS, LAB, HORIZON and FOUNDER. See [the backlog](docs/BACKLOG.md).
+- Every event has a date, a source and a confidence level.
+- Forecasts are labelled, and say what would prove them wrong.
+- Experiments really calculate, and say what they simplify.
+- What you enter stays in your browser. You can export or delete it.
 
 ## Run it
 
@@ -35,4 +32,6 @@ npm ci
 npm run dev
 ```
 
-`npm test`, `npm run data:check` and `npm run design:check` run on every push.
+Before a commit, run `npm run build`, `npm run lint`, `npm test`, `npm run data:check` and `npm run design:check`. `npm run links` opens every source.
+
+More: [how it is built](docs/ARCHITECTURE.md), [data rules](docs/DATA.md), [backlog](docs/BACKLOG.md).
