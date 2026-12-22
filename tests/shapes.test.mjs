@@ -12,6 +12,7 @@ import { learning, tilesNear } from '../src/world/shapes/learning.ts'
 import { network, strongestLinks } from '../src/world/shapes/network.ts'
 import { attention } from '../src/world/shapes/attention.ts'
 import { generation } from '../src/world/shapes/generation.ts'
+import { dayOfYear, year } from '../src/world/shapes/year.ts'
 import { agents } from '../src/world/shapes/agents.ts'
 
 const net = openModel(JSON.parse(await readFile(new URL('../data/model/digits.json', import.meta.url), 'utf8')))
@@ -55,3 +56,11 @@ test('network: links follow the real signal for a drawing', async () => {
 test('attention: every word has a full row of blocks', () => { const s = attention(grid, strength); sound(s); assert.ok(Object.values(s.groups).every((g) => g.length === 81)) })
 test('generation: the wall uses the same tiles as the drawing', () => { const s = generation(grid, strength); sound(s); assert.deepEqual(s.groups.wall, [...grid.pad]) })
 test('agents: every open square of the maze can light up', () => { const maze = makeMaze(17, seeded(2)), s = agents(grid, strength, maze); sound(s); assert.equal(Object.keys(s.groups).length - 1, maze.open.filter(Boolean).length) })
+test('2026: every event has its own tower, in date order from left to right', async () => {
+  const events = JSON.parse(await readFile(new URL('../data/events/2026.json', import.meta.url), 'utf8')), s = year(grid, strength, events)
+  sound(s)
+  const at = (e) => s.place.slice(s.groups[`event-${e.id}`][0] * 4, s.groups[`event-${e.id}`][0] * 4 + 3).join()
+  assert.equal(new Set(events.map(at)).size, events.length)
+  assert.equal(dayOfYear('2026-01-01'), 0)
+  assert.equal(dayOfYear('2026-12-31'), 364)
+})
