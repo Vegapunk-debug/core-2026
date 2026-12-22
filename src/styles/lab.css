@@ -36,3 +36,7 @@ input[type='range']::-moz-range-thumb { width: 1.4rem; height: 1.4rem; border-ra
 .bench button { justify-self: start; }
 .plot { width: min(100%, 30rem); aspect-ratio: 1; border: 1.5px solid var(--ink); cursor: crosshair; touch-action: manipulation; }
 .found { display: grid; gap: 0.8rem; padding-left: 1.3rem; }
+.steps-log { list-style: none; padding: 0; margin: 0; }
+.steps-log li { display: grid; grid-template-columns: 10rem 1fr; gap: 0.2rem 1rem; padding: 0.7rem 0 0.7rem 1rem; border-left: 10px solid var(--ink); }
+.steps-log .done, .steps-log .stop { border-color: var(--signal); font-size: 1.2rem; }
+@media (max-width: 860px) { .steps-log li { grid-template-columns: 1fr; } }
