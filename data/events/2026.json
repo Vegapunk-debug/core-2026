@@ -258,6 +258,27 @@
     "verifiedAt": "2026-12-22"
   },
   {
+    "id": "gemma-4",
+    "date": "2026-04-02",
+    "datePrecision": "day",
+    "title": "Google releases Gemma 4 as open models",
+    "summary": "Google released a new family of models that people can download and run on their own machines.",
+    "category": "model",
+    "entities": [
+      "Google DeepMind"
+    ],
+    "impact": "A capable model on your own computer costs nothing per question and keeps your data at home.",
+    "sources": [
+      {
+        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/",
+        "kind": "primary"
+      }
+    ],
+    "vendorClaim": true,
+    "confidence": "high",
+    "verifiedAt": "2026-12-22"
+  },
+  {
     "id": "claude-opus-4-7",
     "date": "2026-04-16",
     "datePrecision": "day",
