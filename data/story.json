@@ -1,0 +1,55 @@
+{
+  "rules": [
+    "turing-test-paper",
+    "dartmouth-workshop",
+    "lighthill-report",
+    "deep-blue-kasparov",
+    "watson-jeopardy"
+  ],
+  "learning": [
+    "perceptron-demonstration",
+    "backpropagation-nature",
+    "dqn-atari",
+    "adam-optimiser",
+    "alphago-nature",
+    "alphago-zero"
+  ],
+  "network": [
+    "alexnet-paper",
+    "deep-learning-review",
+    "resnet",
+    "alphafold-nature",
+    "nobel-physics-2024",
+    "nobel-chemistry-2024"
+  ],
+  "attention": [
+    "word2vec",
+    "attention-translation",
+    "mixture-of-experts",
+    "attention-is-all-you-need",
+    "bert",
+    "scaling-laws",
+    "gpt-3-paper",
+    "lora",
+    "mamba"
+  ],
+  "generation": [
+    "gan-paper",
+    "diffusion-models",
+    "clip",
+    "latent-diffusion"
+  ],
+  "agents": [
+    "rag-paper",
+    "chain-of-thought",
+    "instructgpt",
+    "react-agents",
+    "chatgpt-launch",
+    "llama",
+    "gpt-4-report",
+    "bletchley-declaration",
+    "model-context-protocol",
+    "deepseek-r1",
+    "gpt-5"
+  ]
+}
