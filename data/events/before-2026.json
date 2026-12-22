@@ -217,6 +217,27 @@
     "verifiedAt": "2026-12-22"
   },
   {
+    "id": "gan-paper",
+    "date": "2014-06-10",
+    "datePrecision": "day",
+    "title": "Two networks compete to make realistic data",
+    "summary": "One network makes fake examples while a second tries to spot them. Each gets better by facing the other.",
+    "category": "research",
+    "entities": [
+      "University of Montreal"
+    ],
+    "impact": "It started the modern run of AI-made images, and the worry about fakes that came with it.",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/1406.2661",
+        "kind": "primary"
+      }
+    ],
+    "vendorClaim": false,
+    "confidence": "high",
+    "verifiedAt": "2026-12-22"
+  },
+  {
     "id": "alphago-nature",
     "date": "2016-01-27",
     "datePrecision": "day",
