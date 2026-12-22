@@ -6,6 +6,7 @@ import { Draft, digitOf, strengths } from '../src/world/draft.ts'
 import { makeGrid } from '../src/world/grid.ts'
 import { opening } from '../src/world/shapes/opening.ts'
 import { rules } from '../src/world/shapes/rules.ts'
+import { learning, tilesNear } from '../src/world/shapes/learning.ts'
 
 const net = openModel(JSON.parse(await readFile(new URL('../data/model/digits.json', import.meta.url), 'utf8')))
 const grid = makeGrid('low')
@@ -32,3 +33,8 @@ test('the floor is sound and never hands out the same tile twice', () => {
 })
 test('opening: 784 tiles invite a drawing', () => { const s = opening(grid, strength); sound(s); assert.equal(s.groups.pad.length, 784) })
 test('rules: one question leads to eight endings', () => { const s = rules(grid, strength); sound(s); assert.equal(Object.keys(s.groups).filter((g) => g.startsWith('node-3')).length, 8) })
+test('learning: lower error means lower ground', () => {
+  const s = learning(grid, strength), high = (x, z) => s.place[tilesNear(grid, x, z)[0] * 4 + 1]
+  sound(s)
+  assert.ok(high(0.42, 0.25) < high(-0.45, -0.3) && high(-0.45, -0.3) < high(0.9, -0.8))
+})
