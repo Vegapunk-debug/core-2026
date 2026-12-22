@@ -1,0 +1,8 @@
+.strip { display: flex; gap: 3px; align-items: flex-end; border-bottom: 14px solid var(--ink); overflow-x: auto; }
+.strip button { flex: 1 0 2.2rem; border: 0; padding: 0.4rem 0 0.5rem; background: none; color: inherit; font: 750 0.85rem/1 'Anybody Variable', sans-serif; font-variation-settings: 'wdth' 70; display: grid; gap: 0.5rem; align-self: stretch; align-content: end; }
+.strip .tiles { display: grid; gap: 3px; }
+.strip i { display: block; height: clamp(0.9rem, 1.9vw, 1.7rem); background: var(--ink); }
+.strip .claim { background: #8C8271; }
+.strip button:hover { background: none; color: inherit; font-variation-settings: 'wdth' 100; }
+.strip button:hover i, .strip button[aria-pressed='true'] i { background: var(--signal); }
+.strip button[aria-pressed='true'] { background: none; color: inherit; font-variation-settings: 'wdth' 110; }

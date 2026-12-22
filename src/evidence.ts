@@ -1,3 +1,4 @@
+import './styles/evidence.css'
 import { openPage } from './page'
 import { byId, el, sourceLink } from './dom'
 import { EVENTS, formatDate } from './events'
@@ -8,10 +9,25 @@ const q = byId<HTMLInputElement>('q')
 const period = byId<HTMLSelectElement>('period')
 const confidence = byId<HTMLSelectElement>('confidence')
 
+/** One column a year, then one a month for 2026. Every tile is one event. */
+const columns = [...new Set(EVENTS.map((e) => (e.date.startsWith('2026') ? e.date.slice(0, 7) : e.date.slice(0, 4))))]
+const nameOf = (key: string) => (key.length === 4 ? key : new Intl.DateTimeFormat('en-GB', { month: 'short', timeZone: 'UTC' }).format(new Date(`${key}-01`)))
+let column = ''
+const buttons = columns.map((key) => {
+  const events = EVENTS.filter((e) => (key.length === 4 ? e.date.slice(0, 4) === key : e.date.startsWith(key)))
+  const b = el('button', { type: 'button', 'aria-pressed': 'false', 'aria-label': `${key.length === 4 ? key : `${nameOf(key)} 2026`}, ${events.length} ${events.length === 1 ? 'event' : 'events'}` },
+    el('span', { class: 'tiles' }, ...events.map((e) => el('i', e.vendorClaim ? { class: 'claim' } : {}))), el('span', {}, nameOf(key)))
+  b.addEventListener('click', () => { column = column === key ? '' : key; draw() })
+  return b
+})
+byId('strip').append(...buttons)
+
 function draw() {
+  buttons.forEach((b, i) => b.setAttribute('aria-pressed', String(columns[i] === column)))
   const words = q.value.toLowerCase().split(/\s+/).filter(Boolean)
   const shown = EVENTS.filter((e) => {
     const in2026 = e.date.startsWith('2026')
+    if (column && !e.date.startsWith(column)) return false
     if (period.value === '2026' && !in2026) return false
     if (period.value === 'before' && in2026) return false
     if (confidence.value && e.confidence !== confidence.value) return false
