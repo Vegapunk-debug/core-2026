@@ -1,0 +1,92 @@
+[
+  {
+    "id": "coding-0",
+    "kind": "coding",
+    "ask": "Find the first repeated item in a list.",
+    "good": "Asks about size and order. Uses a set. States the time and memory cost. Tests an empty list."
+  },
+  {
+    "id": "coding-1",
+    "kind": "coding",
+    "ask": "Merge overlapping time ranges.",
+    "good": "Sorts by start. Handles ranges that only touch. Explains why sorting is the main cost."
+  },
+  {
+    "id": "coding-2",
+    "kind": "coding",
+    "ask": "Design a cache that removes the item used least recently.",
+    "good": "Pairs a hash map with a linked list. Explains why both are needed."
+  },
+  {
+    "id": "ml-3",
+    "kind": "ml",
+    "ask": "Your model has 99% accuracy. Why might it still be useless?",
+    "good": "Mentions rare cases, the cost of each mistake, a baseline and a better measure."
+  },
+  {
+    "id": "ml-4",
+    "kind": "ml",
+    "ask": "How would you find out why a model got worse this month?",
+    "good": "Checks the data first, then recent changes. Compares groups. Can roll back while looking."
+  },
+  {
+    "id": "ml-5",
+    "kind": "ml",
+    "ask": "Explain overfitting to a manager.",
+    "good": "Uses an everyday example. Says how you would notice it and what you would do."
+  },
+  {
+    "id": "llm-6",
+    "kind": "llm",
+    "ask": "How would you build a question answerer over company documents?",
+    "good": "Covers splitting, retrieval, quoting sources, permissions, evaluation and what happens when nothing is found."
+  },
+  {
+    "id": "llm-7",
+    "kind": "llm",
+    "ask": "A chatbot invents facts. What do you do?",
+    "good": "Measures how often first. Adds sources and a way to refuse. Tests again on the same questions."
+  },
+  {
+    "id": "llm-8",
+    "kind": "llm",
+    "ask": "When would you fine-tune instead of using retrieval?",
+    "good": "Fine-tune for style or format. Retrieve for facts that change. Try a better prompt first."
+  },
+  {
+    "id": "design-9",
+    "kind": "design",
+    "ask": "Design a service that serves one model to a million people a day.",
+    "good": "Works out requests each second. Covers batching, caching, limits, failures and cost."
+  },
+  {
+    "id": "design-10",
+    "kind": "design",
+    "ask": "How would you limit what an agent can do?",
+    "good": "Few permissions, approval for risky steps, logs, spending limits and a stop button."
+  },
+  {
+    "id": "design-11",
+    "kind": "design",
+    "ask": "How do you test a system whose answers vary?",
+    "good": "Fixed test set, rules where possible, human grades, several runs and a range."
+  },
+  {
+    "id": "people-12",
+    "kind": "people",
+    "ask": "Tell me about something that failed.",
+    "good": "A real event, your own part in it, what you changed and what happened after."
+  },
+  {
+    "id": "people-13",
+    "kind": "people",
+    "ask": "Describe a disagreement in a team.",
+    "good": "States the other view fairly. Shows how it was settled, ideally with evidence."
+  },
+  {
+    "id": "people-14",
+    "kind": "people",
+    "ask": "What did you do yourself in this group project?",
+    "good": "Says 'I' for your own work, names what others did, and can open the code."
+  }
+]
