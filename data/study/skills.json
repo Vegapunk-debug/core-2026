@@ -130,5 +130,73 @@
         "why": "The file closes even if an error occurs."
       }
     ]
+  },
+  {
+    "id": "data",
+    "name": "Data",
+    "at": [
+      1,
+      0
+    ],
+    "needs": [
+      "python"
+    ],
+    "plain": "A model can only learn what its data shows. Most of the work is finding what is wrong with it.",
+    "resources": [
+      {
+        "name": "10 minutes to pandas",
+        "url": "https://pandas.pydata.org/docs/user_guide/10min.html"
+      },
+      {
+        "name": "Select Star SQL",
+        "url": "https://selectstarsql.com/"
+      }
+    ],
+    "exercises": [
+      "Find five faults in a public dataset and write down how you noticed each.",
+      "Answer the same question in SQL and in pandas."
+    ],
+    "project": "A short report on one public dataset, with the code that produced every figure.",
+    "check": "You can say what one row means and who is missing from the data.",
+    "cards": [
+      {
+        "ask": "What is data leakage?",
+        "answer": "The model sees information in training that it would not have in real use."
+      },
+      {
+        "ask": "Why split before scaling?",
+        "answer": "So that the test data does not influence the scale."
+      },
+      {
+        "ask": "What does a LEFT JOIN keep?",
+        "answer": "Every row from the left table, matched or not."
+      },
+      {
+        "ask": "Why look at missing values first?",
+        "answer": "They are often missing for a reason, which can mislead a model."
+      }
+    ],
+    "quiz": [
+      {
+        "ask": "You fill gaps with the mean of the whole dataset, then split. What went wrong?",
+        "options": [
+          "Nothing",
+          "The test data leaked into training",
+          "The mean is always wrong"
+        ],
+        "answer": 1,
+        "why": "The mean included test rows."
+      },
+      {
+        "ask": "A join doubles your row count. What is most likely?",
+        "options": [
+          "Repeated keys",
+          "A slow database",
+          "Wrong column types"
+        ],
+        "answer": 0,
+        "why": "Repeated keys match more than once."
+      }
+    ]
   }
 ]
