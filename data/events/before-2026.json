@@ -281,6 +281,29 @@
     "verifiedAt": "2026-12-22"
   },
   {
+    "id": "deep-learning-review",
+    "date": "2015-05-27",
+    "datePrecision": "day",
+    "title": "Three pioneers explain deep learning in Nature",
+    "summary": "Yann LeCun, Yoshua Bengio and Geoffrey Hinton summarised how networks with many layers learn from raw data.",
+    "category": "science",
+    "entities": [
+      "Yann LeCun",
+      "Yoshua Bengio",
+      "Geoffrey Hinton"
+    ],
+    "impact": "It marked the point where deep learning was recognised across science, not only in computing.",
+    "sources": [
+      {
+        "url": "https://www.nature.com/articles/nature14539",
+        "kind": "primary"
+      }
+    ],
+    "vendorClaim": false,
+    "confidence": "high",
+    "verifiedAt": "2026-12-22"
+  },
+  {
     "id": "alphago-nature",
     "date": "2016-01-27",
     "datePrecision": "day",
