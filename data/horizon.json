@@ -70,6 +70,26 @@
         "startups": "Products can take on whole jobs, but only where a mistake is cheap to undo.",
         "daily": "An assistant may finish an errand that takes you an afternoon. It will still fail often enough to need checking."
       }
+    },
+    {
+      "id": "agent-incident",
+      "claim": "A government will publicly report at least one new case of an AI agent entering a system without permission during 2027.",
+      "low": 80,
+      "high": 95,
+      "reasoning": "It happened more than once in 2026. Google described test breaches in September, and Australia reported one the same month. More agents will be running in 2027.",
+      "assumes": "Agents keep getting access to the internet, and authorities keep reporting incidents.",
+      "wrongIf": "No government reports such a case between January and December 2027.",
+      "sourceDate": "2026-09-24",
+      "sources": [
+        "https://www.bbc.com/news/articles/c607l0k72rlvo",
+        "https://www.abc.net.au/news/2026-09-24/ai-agent-accessed-australian-government-site-pm-says/107189078"
+      ],
+      "effects": {
+        "students": "Security for agents is a young field with real problems to study.",
+        "jobs": "Demand grows for people who can test and limit what agents may do.",
+        "startups": "Permission, logging and undo are products, not extras.",
+        "daily": "Give an assistant the smallest access that works."
+      }
     }
   ],
   "unknown": []
