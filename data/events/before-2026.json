@@ -389,6 +389,27 @@
     "verifiedAt": "2026-12-22"
   },
   {
+    "id": "alphago-zero",
+    "date": "2017-10-19",
+    "datePrecision": "day",
+    "title": "AlphaGo Zero learns Go without human games",
+    "summary": "Starting from only the rules and playing against itself, the program became stronger than the versions that had studied human play.",
+    "category": "research",
+    "entities": [
+      "DeepMind"
+    ],
+    "impact": "It showed that in a world with clear rules, a system can go beyond its human examples.",
+    "sources": [
+      {
+        "url": "https://www.nature.com/articles/nature24270",
+        "kind": "primary"
+      }
+    ],
+    "vendorClaim": false,
+    "confidence": "high",
+    "verifiedAt": "2026-12-22"
+  },
+  {
     "id": "gpt-3-paper",
     "date": "2020-05-28",
     "datePrecision": "day",
