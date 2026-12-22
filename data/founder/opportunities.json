@@ -28,5 +28,20 @@
       "meta-muse"
     ],
     "trend": "agent-incident"
+  },
+  {
+    "id": "local-notes",
+    "name": "Private study notes that never leave the laptop",
+    "user": "Students with sensitive or unpublished material",
+    "problem": "They want AI help but cannot upload their notes.",
+    "today": "Avoiding AI, or uploading anyway and hoping.",
+    "smallest": "A desktop page that answers questions from one folder with a small open model.",
+    "firstStep": "Ask ten classmates which files they would never upload, and why.",
+    "fails": "Slow laptops could make it feel worse than a website.",
+    "evidence": [
+      "gemma-4",
+      "qwen-3-8-27b"
+    ],
+    "trend": "open-models"
   }
 ]
