@@ -64,5 +64,71 @@
         "why": "A dot product of zero means neither points along the other."
       }
     ]
+  },
+  {
+    "id": "python",
+    "name": "Python",
+    "at": [
+      0,
+      1
+    ],
+    "needs": [],
+    "plain": "Python is the language most AI tools are written for. Clear, tested code matters more than clever code.",
+    "resources": [
+      {
+        "name": "The Python tutorial",
+        "url": "https://docs.python.org/3/tutorial/"
+      },
+      {
+        "name": "CS50's Introduction to Programming with Python",
+        "url": "https://cs50.harvard.edu/python/"
+      }
+    ],
+    "exercises": [
+      "Count the words in a large text file without loading it all.",
+      "Write three tests for a function before writing the function."
+    ],
+    "project": "A command-line tool that cleans a messy CSV file, with tests.",
+    "check": "You can read an error message and find the line that caused it in a minute.",
+    "cards": [
+      {
+        "ask": "What does a generator save?",
+        "answer": "Memory, because it makes one item at a time."
+      },
+      {
+        "ask": "Why is a list a poor default argument?",
+        "answer": "The same list is shared between calls."
+      },
+      {
+        "ask": "When is a set faster than a list?",
+        "answer": "When you check if something is in it."
+      },
+      {
+        "ask": "What does a virtual environment separate?",
+        "answer": "The packages of one project from those of another."
+      }
+    ],
+    "quiz": [
+      {
+        "ask": "Which one checks membership fastest on a million items?",
+        "options": [
+          "A list",
+          "A set",
+          "A string"
+        ],
+        "answer": 1,
+        "why": "A set looks items up by hash, so size hardly matters."
+      },
+      {
+        "ask": "What does 'with open(...)' guarantee?",
+        "options": [
+          "The file exists",
+          "The file is closed afterwards",
+          "The file is copied"
+        ],
+        "answer": 1,
+        "why": "The file closes even if an error occurs."
+      }
+    ]
   }
 ]
