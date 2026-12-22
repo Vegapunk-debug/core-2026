@@ -39,3 +39,5 @@ input[type='range']::-moz-range-thumb { width: 1.4rem; height: 1.4rem; border-ra
 .steps-log li { display: grid; grid-template-columns: 10rem 1fr; gap: 0.2rem 1rem; padding: 0.7rem 0 0.7rem 1rem; border-left: 10px solid var(--ink); }
 .steps-log .done, .steps-log .stop { border-color: var(--signal); font-size: 1.2rem; }
 @media (max-width: 860px) { .steps-log li { grid-template-columns: 1fr; } }
+.thirds { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); gap: 2rem clamp(1.5rem, 3vw, 3rem); }
+.thirds > div { display: grid; gap: 0.8rem; align-content: start; border-top: 6px solid var(--ink); padding-top: 0.8rem; }

@@ -6,6 +6,7 @@ import { usePersonal } from '../personal.tsx'
 import { SkillDetail } from './detail.tsx'
 import { SkillMap } from './map.tsx'
 import { SKILLS } from './skills.ts'
+import { Quiz } from './quiz.tsx'
 
 function Learn() {
   const { me, change, blocked } = usePersonal(), [chosen, setChosen] = useState('maths'), skill = SKILLS.find((s) => s.id === chosen)!
@@ -18,6 +19,7 @@ function Learn() {
         <SkillDetail key={chosen} skill={skill} me={me} change={change} choose={setChosen} />
         {blocked ? <p role="alert">This browser is blocking saved data. Export a copy before you leave.</p> : null}
       </section>
+      <Quiz key={`quiz-${chosen}`} skill={skill} />
       {/* more */}
     </>
   )
