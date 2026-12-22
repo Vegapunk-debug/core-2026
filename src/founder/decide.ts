@@ -19,7 +19,7 @@ const PULL: Record<string, Partial<Record<FactId, number>>> = {
 const TEXT = {
   internship: ['Internship', 'Feedback from people who ship every week.', 'Low pay, and you work on their priorities.', 'Leave when you stop learning, or when a paid role is offered.'],
   job: ['Job', 'Income, a network, and practice at finishing things.', 'Less time for your own ideas.', 'Reconsider when strangers pay for your own project three months in a row.'],
-  startup: ['Startup', 'Full ownership, and the fastest lessons about customers.', 'Unsteady income, and most attempts end.', 'Stop or switch if ten honest conversations and 30 days bring no one who will pay.'],
+  startup: ['Startup', 'Full ownership, and the fastest lessons about customers.', 'Unsteady income, and it may end with nothing to sell.', 'Stop or switch if ten honest conversations and 30 days bring no one who will pay.'],
   study: ['Higher study', 'Time and guidance for deep questions.', 'Fees and years without full income.', 'Apply only once you can name the group or question you would join for.'],
 } as const
 
