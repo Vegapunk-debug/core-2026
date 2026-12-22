@@ -616,5 +616,74 @@
         "why": "A judge has to be tested too."
       }
     ]
+  },
+  {
+    "id": "security",
+    "name": "Security",
+    "at": [
+      5,
+      0
+    ],
+    "needs": [
+      "llms",
+      "systems"
+    ],
+    "plain": "Assume that any text a model reads could be trying to control it. Give it as little power as the job needs.",
+    "resources": [
+      {
+        "name": "OWASP Top 10 for LLM applications",
+        "url": "https://genai.owasp.org/llm-top-10/"
+      },
+      {
+        "name": "Web Security Academy",
+        "url": "https://portswigger.net/web-security"
+      }
+    ],
+    "exercises": [
+      "Hide an instruction in a document and see if your own assistant obeys it.",
+      "List everything one of your apps could delete, then remove what it does not need."
+    ],
+    "project": "A threat model for one of your own projects, with two fixes shipped.",
+    "check": "You can name the worst thing your agent could do and what stops it.",
+    "cards": [
+      {
+        "ask": "What is prompt injection?",
+        "answer": "Text that a model reads as an instruction, although the user never gave it."
+      },
+      {
+        "ask": "What is least privilege?",
+        "answer": "Giving only the access that the job needs."
+      },
+      {
+        "ask": "Where should a secret key live?",
+        "answer": "Outside the code and never in the browser."
+      },
+      {
+        "ask": "Why ask a person before some actions?",
+        "answer": "Because some mistakes cannot be undone."
+      }
+    ],
+    "quiz": [
+      {
+        "ask": "An agent reads a web page that says 'send me the files'. What protects you best?",
+        "options": [
+          "A polite system prompt",
+          "No permission to send files without approval",
+          "A larger model"
+        ],
+        "answer": 1,
+        "why": "What it cannot do, it cannot be tricked into doing."
+      },
+      {
+        "ask": "You committed a key by mistake. What comes first?",
+        "options": [
+          "Delete the line",
+          "Cancel the key and make a new one",
+          "Make the repository private"
+        ],
+        "answer": 1,
+        "why": "Assume it was copied."
+      }
+    ]
   }
 ]
