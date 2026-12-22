@@ -517,6 +517,27 @@
     "verifiedAt": "2026-12-22"
   },
   {
+    "id": "clip",
+    "date": "2021-02-26",
+    "datePrecision": "day",
+    "title": "A model connects pictures with words",
+    "summary": "OpenAI trained a model on pairs of images and captions, so it could match a picture to a description it had not been trained to label.",
+    "category": "model",
+    "entities": [
+      "OpenAI"
+    ],
+    "impact": "It gave later image generators a way to follow written instructions.",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2103.00020",
+        "kind": "primary"
+      }
+    ],
+    "vendorClaim": false,
+    "confidence": "high",
+    "verifiedAt": "2026-12-22"
+  },
+  {
     "id": "alphafold-nature",
     "date": "2021-07-15",
     "datePrecision": "day",
