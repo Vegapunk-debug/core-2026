@@ -117,5 +117,19 @@
       "gpt-live"
     ],
     "trend": "longer-tasks"
+  },
+  {
+    "id": "job-tasks",
+    "name": "A map of which parts of a job are changing",
+    "user": "People worried about their role",
+    "problem": "Headlines say jobs are disappearing, and give no detail about their own work.",
+    "today": "Reading news and asking friends.",
+    "smallest": "A page where someone lists ten weekly tasks and gets a plan to practise two new ones.",
+    "firstStep": "Interview ten people in one occupation about last week, hour by hour.",
+    "fails": "Advice that is too general will not be worth paying for.",
+    "evidence": [
+      "november-job-cuts"
+    ],
+    "trend": "ai-job-cuts"
   }
 ]
