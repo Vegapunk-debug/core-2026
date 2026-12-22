@@ -15,6 +15,7 @@ import { generation } from '../src/world/shapes/generation.ts'
 import { dayOfYear, year } from '../src/world/shapes/year.ts'
 import { futures, pathPoint } from '../src/world/shapes/futures.ts'
 import { atlas } from '../src/world/shapes/atlas.ts'
+import { evidence, founder, journey, lab, study } from '../src/world/shapes/previews.ts'
 import { agents } from '../src/world/shapes/agents.ts'
 
 const net = openModel(JSON.parse(await readFile(new URL('../data/model/digits.json', import.meta.url), 'utf8')))
@@ -75,4 +76,10 @@ test('atlas: each type of AI has its own block', async () => {
   const axes = JSON.parse(await readFile(new URL('../data/atlas.json', import.meta.url), 'utf8')), s = atlas(grid, strength, axes)
   sound(s)
   assert.equal(Object.keys(s.groups).length, axes.flatMap((a) => a.entries).length)
+})
+test('previews show real counts: 8 labs, 18 months, 15 ideas and every event', () => {
+  const counts = [lab, study, founder].map((make) => { const s = make(grid, strength); sound(s); return Object.keys(s.groups).length })
+  assert.deepEqual(counts, [8, 18, 15])
+  sound(journey(grid, strength))
+  assert.equal(evidence(grid, strength, 102).groups.plates.length, 102)
 })
