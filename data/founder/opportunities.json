@@ -88,5 +88,20 @@
       "sora-closed"
     ],
     "trend": "open-models"
+  },
+  {
+    "id": "proof-reader",
+    "name": "A checking list for AI results in maths",
+    "user": "Students and teachers who receive AI-written proofs",
+    "problem": "A proof can look right and still have a gap.",
+    "today": "Reading line by line, which takes hours.",
+    "smallest": "A tool that splits a proof into claims and marks the ones a person has not checked.",
+    "firstStep": "Take three AI-written proofs to a teacher and note every question they ask.",
+    "fails": "Experts may not trust software to say what needs checking.",
+    "evidence": [
+      "openai-maths-library",
+      "navier-stokes-dispute"
+    ],
+    "trend": "science-check"
   }
 ]
