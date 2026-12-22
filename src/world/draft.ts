@@ -10,6 +10,8 @@ export interface Shape {
   turn: Float32Array
   /** Named sets of tiles that can light up. */
   groups: Record<string, number[]>
+  /** Tiles lifted out of the floor to build the shape. */
+  used: Iterable<number>
 }
 
 export const hex = (code: string): Colour => [1, 3, 5].map((i) => (parseInt(code.slice(i, i + 2), 16) / 255) ** 2.2) as unknown as Colour
@@ -25,7 +27,7 @@ export class Draft implements Shape {
   paint: Float32Array
   turn: Float32Array
   groups: Record<string, number[]> = {}
-  private taken: Set<number> = new Set()
+  used: Set<number> = new Set()
   private last: number
   grid: Grid
   strength: Float32Array
@@ -56,8 +58,8 @@ export class Draft implements Shape {
     let at = this.last
     while (at >= 0) {
       const i = this.grid.free[at]
-      if (!this.taken.has(i) && (digit === undefined || digitOf(this.strength[i]) === digit)) {
-        this.taken.add(i)
+      if (!this.used.has(i) && (digit === undefined || digitOf(this.strength[i]) === digit)) {
+        this.used.add(i)
         if (digit === undefined) this.last = at - 1
         return i
       }

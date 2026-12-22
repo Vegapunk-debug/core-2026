@@ -34,6 +34,7 @@ export function strongestLinks(net: Net, reading: Reading, keep = 14): Link[] {
 export function network(grid: Grid, strength: Float32Array, net: Net, reading: Reading): Draft {
   const d = new Draft(grid, strength, 'night')
   grid.pad.forEach((i, k) => {
+    d.used.add(i)
     const [x, y, z] = cell(k), ink = reading.input[k]
     d.put(i, x, y, z + ink * 1.2, 0.88, 1, ink > 0.05 ? mixed(CLAY, SIGNAL, Math.min(1, ink * 1.5)) : mixed(INK, CLAY, 0.35), 1)
   })

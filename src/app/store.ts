@@ -1,5 +1,6 @@
 import { useSyncExternalStore } from 'react'
 import { noise } from '../brain/diffusion.ts'
+import type { Order } from '../brain/damage.ts'
 import { makeMaze, solve, type Maze, type Move } from '../brain/maze.ts'
 import type { Net, Reading } from '../brain/net.ts'
 import { seeded } from '../brain/random.ts'
@@ -9,6 +10,8 @@ const maze = makeMaze(17, seeded(2026))
 /** What the visitor has done so far. The 3D world and the page both read from here. */
 export const play = {
   net: null as Net | null,
+  /** Which numbers in the network the visitor has switched off, and what it can still do. */
+  damage: { share: 0, order: 'random' as Order, seed: 1, place: null as Uint32Array | null, mind: null as Net | null, right: 100 },
   packed: null as Uint8Array | null,
   ink: new Float32Array(784) as Float32Array,
   reading: null as Reading | null,

@@ -27,7 +27,7 @@ const light = ({ heat, press, shape }: Live, group: string, h: number, p = 0) =>
 export function createWorld(tier: Tier): World {
   const world = new World(allNumbers(play.net!), tier)
   let reading = currentReading()
-  const defineNetwork = () => world.define('network', (g, s) => network(g, s, play.net!, reading))
+  const defineNetwork = () => world.define('network', (g, s) => network(g, s, play.damage.mind ?? play.net!, reading))
   world.define('opening', opening)
   world.define('rules', rules)
   world.define('learning', learning)
@@ -55,6 +55,13 @@ export function createWorld(tier: Tier): World {
     const last = n === play.trail.length - 1
     for (const i of tilesNear(grid, x, z, last ? 2.6 : 1)) heat[i] = Math.max(heat[i], last ? 1 : 0.6)
   }))
+  // Each floor tile stands for one number, so switching the number off drops its tile out of the floor.
+  world.onLive('network', ({ press, shape, grid }) => {
+    const { place, share } = play.damage
+    if (!place || !share) return
+    const off = (place.length * share) / 100, used = new Set(shape.used)
+    for (let i = 0; i < grid.count; i++) if (place[Math.floor((i * place.length) / grid.count)] < off && !used.has(i)) press[i] = 4
+  })
   world.onLive('attention', (live) => light(live, `row-${play.word}`, 0.92))
   world.onLive('generation', ({ heat, press, shape }) => play.image.forEach((v, k) => {
     const i = shape.groups.wall[k], on = Math.min(1, Math.max(0, (v + 1) / 2))
@@ -79,7 +86,12 @@ export function createWorld(tier: Tier): World {
 
   listen(() => {
     const now = currentReading()
-    if (now !== reading && play.reading) { reading = now; defineNetwork(); world.ripple(now.hidden1) }
+    if (now !== reading) {
+      const drawn = now.input !== reading.input
+      reading = now
+      defineNetwork()
+      if (drawn && play.reading) world.ripple(now.hidden1)
+    }
     world.refresh()
   })
   return world
