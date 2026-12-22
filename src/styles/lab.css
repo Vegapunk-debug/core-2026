@@ -34,3 +34,4 @@ input[type='range']::-moz-range-thumb { width: 1.4rem; height: 1.4rem; border-ra
 .small td { padding: 0.25rem 0.4rem 0.25rem 0; border: 0; }
 .tick { display: flex; gap: 0.6rem; align-items: baseline; }
 .bench button { justify-self: start; }
+.plot { width: min(100%, 30rem); aspect-ratio: 1; border: 1.5px solid var(--ink); cursor: crosshair; touch-action: manipulation; }
