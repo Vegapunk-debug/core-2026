@@ -708,6 +708,27 @@
     "verifiedAt": "2026-12-22"
   },
   {
+    "id": "gpt-4-report",
+    "date": "2023-03-15",
+    "datePrecision": "day",
+    "title": "OpenAI publishes the GPT-4 report",
+    "summary": "The model accepted images as well as text. The report gave test results but withheld the model's size and training details.",
+    "category": "model",
+    "entities": [
+      "OpenAI"
+    ],
+    "impact": "It raised expectations for what chatbots could do and started an argument about openness.",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2303.08774",
+        "kind": "primary"
+      }
+    ],
+    "vendorClaim": true,
+    "confidence": "high",
+    "verifiedAt": "2026-12-22"
+  },
+  {
     "id": "nobel-physics-2024",
     "date": "2024-10-08",
     "datePrecision": "day",
