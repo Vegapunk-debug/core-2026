@@ -452,6 +452,29 @@
     "verifiedAt": "2026-12-22"
   },
   {
+    "id": "rag-paper",
+    "date": "2020-05-22",
+    "datePrecision": "day",
+    "title": "Models learn to look things up",
+    "summary": "Researchers joined a text generator to a searchable store of documents, so answers could draw on material outside the model.",
+    "category": "research",
+    "entities": [
+      "Facebook AI Research",
+      "University College London",
+      "New York University"
+    ],
+    "impact": "Many company chatbots that answer from internal documents work this way.",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2005.11401",
+        "kind": "primary"
+      }
+    ],
+    "vendorClaim": false,
+    "confidence": "high",
+    "verifiedAt": "2026-12-22"
+  },
+  {
     "id": "gpt-3-paper",
     "date": "2020-05-28",
     "datePrecision": "day",
