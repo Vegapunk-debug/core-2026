@@ -1,0 +1,284 @@
+[
+  {
+    "id": "turing-test-paper",
+    "date": "1950",
+    "datePrecision": "year",
+    "title": "Alan Turing proposes a test for thinking machines",
+    "summary": "Turing set aside the question “can machines think?” as too vague and suggested a practical test in its place, now called the Turing Test.",
+    "category": "idea",
+    "entities": [
+      "Alan Turing"
+    ],
+    "impact": "It gave people a concrete way to argue about machine intelligence, and the argument has never stopped.",
+    "sources": [
+      {
+        "url": "https://plato.stanford.edu/entries/turing-test/",
+        "kind": "secondary"
+      }
+    ],
+    "vendorClaim": false,
+    "confidence": "high",
+    "verifiedAt": "2026-12-22"
+  },
+  {
+    "id": "dartmouth-workshop",
+    "date": "1956",
+    "datePrecision": "year",
+    "title": "A summer workshop at Dartmouth launches AI as a field",
+    "summary": "A small group of researchers met at Dartmouth College to study whether machines could be made to simulate intelligence.",
+    "category": "idea",
+    "entities": [
+      "Dartmouth College"
+    ],
+    "impact": "This meeting is usually treated as the official start of artificial intelligence.",
+    "sources": [
+      {
+        "url": "https://plato.stanford.edu/entries/artificial-intelligence/",
+        "kind": "secondary"
+      }
+    ],
+    "vendorClaim": false,
+    "confidence": "high",
+    "verifiedAt": "2026-12-22"
+  },
+  {
+    "id": "perceptron-demonstration",
+    "date": "1958-07",
+    "datePrecision": "month",
+    "title": "The perceptron learns to tell two kinds of card apart",
+    "summary": "The U.S. Office of Naval Research showed a computer that, after 50 tries, taught itself to tell cards marked on the left from cards marked on the right.",
+    "category": "research",
+    "entities": [
+      "Frank Rosenblatt",
+      "U.S. Office of Naval Research"
+    ],
+    "impact": "The machine learned from examples instead of being given rules. Today’s neural networks grew from the same idea.",
+    "sources": [
+      {
+        "url": "https://news.cornell.edu/stories/2019/09/professors-perceptron-paved-way-ai-60-years-too-soon",
+        "kind": "secondary"
+      }
+    ],
+    "vendorClaim": false,
+    "confidence": "high",
+    "verifiedAt": "2026-12-22"
+  },
+  {
+    "id": "lighthill-report",
+    "date": "1972-07",
+    "datePrecision": "month",
+    "title": "The Lighthill report says AI has not kept its promises",
+    "summary": "James Lighthill surveyed the field for Britain’s Science Research Council and found that hopes from 1950 and 1960 were far from being met.",
+    "category": "society",
+    "entities": [
+      "James Lighthill",
+      "Science Research Council"
+    ],
+    "impact": "It is an early, official example of AI falling short of what people had promised, a pattern worth remembering.",
+    "sources": [
+      {
+        "url": "https://www.chilton-computing.org.uk/inf/literature/reports/lighthill_report/p001.htm",
+        "kind": "primary"
+      }
+    ],
+    "vendorClaim": false,
+    "confidence": "high",
+    "verifiedAt": "2026-12-22"
+  },
+  {
+    "id": "backpropagation-nature",
+    "date": "1986-10-09",
+    "datePrecision": "day",
+    "title": "Back-propagation shows networks how to fix their mistakes",
+    "summary": "Rumelhart, Hinton and Williams described a way for a network to compare its answer with the right one and adjust its connections to shrink the error.",
+    "category": "research",
+    "entities": [
+      "David Rumelhart",
+      "Geoffrey Hinton",
+      "Ronald Williams"
+    ],
+    "impact": "Neural networks are still trained with this basic idea.",
+    "sources": [
+      {
+        "url": "https://www.nature.com/articles/323533a0",
+        "kind": "primary"
+      }
+    ],
+    "vendorClaim": false,
+    "confidence": "high",
+    "verifiedAt": "2026-12-22"
+  },
+  {
+    "id": "deep-blue-kasparov",
+    "date": "1997-05",
+    "datePrecision": "month",
+    "title": "Deep Blue beats the world chess champion",
+    "summary": "IBM’s computer won a six-game match against Garry Kasparov, the first computer to beat a reigning champion under standard tournament rules.",
+    "category": "research",
+    "entities": [
+      "IBM",
+      "Garry Kasparov"
+    ],
+    "impact": "It proved a machine could beat the best human at a hard mental game, mostly by calculating very fast.",
+    "sources": [
+      {
+        "url": "https://www.ibm.com/history/deep-blue",
+        "kind": "primary"
+      }
+    ],
+    "vendorClaim": false,
+    "confidence": "high",
+    "verifiedAt": "2026-12-22"
+  },
+  {
+    "id": "alexnet-paper",
+    "date": "2012",
+    "datePrecision": "year",
+    "title": "AlexNet makes a leap in recognising pictures",
+    "summary": "A deep neural network trained on 1.3 million images made far fewer mistakes than earlier methods at naming what was in a photo.",
+    "category": "research",
+    "entities": [
+      "Alex Krizhevsky",
+      "Ilya Sutskever",
+      "Geoffrey Hinton"
+    ],
+    "impact": "It convinced many researchers that large networks trained on lots of data were the way forward.",
+    "sources": [
+      {
+        "url": "https://papers.nips.cc/paper_files/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html",
+        "kind": "primary"
+      }
+    ],
+    "vendorClaim": false,
+    "confidence": "high",
+    "verifiedAt": "2026-12-22"
+  },
+  {
+    "id": "alphago-nature",
+    "date": "2016-01-27",
+    "datePrecision": "day",
+    "title": "A program learns to master the game of Go",
+    "summary": "Researchers published AlphaGo, which combined deep neural networks with a search through possible moves.",
+    "category": "research",
+    "entities": [
+      "Google DeepMind"
+    ],
+    "impact": "Go has too many positions to check one by one, so the program had to learn which moves looked promising.",
+    "sources": [
+      {
+        "url": "https://www.nature.com/articles/nature16961",
+        "kind": "primary"
+      }
+    ],
+    "vendorClaim": false,
+    "confidence": "high",
+    "verifiedAt": "2026-12-22"
+  },
+  {
+    "id": "attention-is-all-you-need",
+    "date": "2017-06-12",
+    "datePrecision": "day",
+    "title": "The transformer is introduced",
+    "summary": "Researchers proposed a simpler network design that relies on attention: weighing how much each word matters to every other word.",
+    "category": "research",
+    "entities": [
+      "Ashish Vaswani",
+      "Noam Shazeer"
+    ],
+    "impact": "The T in GPT stands for transformer. Most well-known chatbots use this design.",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/1706.03762",
+        "kind": "primary"
+      }
+    ],
+    "vendorClaim": false,
+    "confidence": "high",
+    "verifiedAt": "2026-12-22"
+  },
+  {
+    "id": "gpt-3-paper",
+    "date": "2020-05-28",
+    "datePrecision": "day",
+    "title": "GPT-3 picks up tasks from a few examples",
+    "summary": "OpenAI’s paper showed that a very large language model could attempt a new task after seeing only a few examples in its prompt.",
+    "category": "model",
+    "entities": [
+      "OpenAI"
+    ],
+    "impact": "One general model could now be pointed at many jobs just by writing instructions.",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2005.14165",
+        "kind": "primary"
+      }
+    ],
+    "vendorClaim": false,
+    "confidence": "high",
+    "verifiedAt": "2026-12-22"
+  },
+  {
+    "id": "alphafold-nature",
+    "date": "2021-07-15",
+    "datePrecision": "day",
+    "title": "AlphaFold predicts the shapes of proteins",
+    "summary": "Researchers published an AI system that predicts a protein’s 3D shape with high accuracy.",
+    "category": "science",
+    "entities": [
+      "DeepMind"
+    ],
+    "impact": "A protein’s shape helps explain what it does, which matters for understanding disease and designing medicines.",
+    "sources": [
+      {
+        "url": "https://www.nature.com/articles/s41586-021-03819-2",
+        "kind": "primary"
+      }
+    ],
+    "vendorClaim": false,
+    "confidence": "high",
+    "verifiedAt": "2026-12-22"
+  },
+  {
+    "id": "chatgpt-launch",
+    "date": "2022-11-30",
+    "datePrecision": "day",
+    "title": "ChatGPT opens to the public",
+    "summary": "OpenAI released a model people could talk to in ordinary language, with follow-up questions.",
+    "category": "product",
+    "entities": [
+      "OpenAI"
+    ],
+    "impact": "For many people this was the first time they used an AI model directly.",
+    "sources": [
+      {
+        "url": "https://openai.com/index/chatgpt/",
+        "kind": "primary"
+      }
+    ],
+    "vendorClaim": false,
+    "confidence": "high",
+    "verifiedAt": "2026-12-22"
+  },
+  {
+    "id": "nobel-physics-2024",
+    "date": "2024-10-08",
+    "datePrecision": "day",
+    "title": "Neural network pioneers win the Nobel Prize in Physics",
+    "summary": "John Hopfield and Geoffrey Hinton were honoured for discoveries that made machine learning with artificial neural networks possible.",
+    "category": "science",
+    "entities": [
+      "John Hopfield",
+      "Geoffrey Hinton"
+    ],
+    "impact": "An idea many had once written off was now recognised with one of the world’s highest scientific honours.",
+    "sources": [
+      {
+        "url": "https://www.nobelprize.org/prizes/physics/2024/press-release/",
+        "kind": "primary"
+      }
+    ],
+    "vendorClaim": false,
+    "confidence": "high",
+    "verifiedAt": "2026-12-22"
+  }
+]
