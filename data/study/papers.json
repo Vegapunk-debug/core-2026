@@ -1,0 +1,128 @@
+[
+  {
+    "id": "word2vec",
+    "title": "Efficient Estimation of Word Representations in Vector Space",
+    "date": "2013-01-16",
+    "skill": "llms",
+    "question": "How can a word become a useful list of numbers?",
+    "look": "How cheap the method is compared with the networks before it.",
+    "url": "https://arxiv.org/abs/1301.3781"
+  },
+  {
+    "id": "resnet",
+    "title": "Deep Residual Learning for Image Recognition",
+    "date": "2015-12-10",
+    "skill": "dl",
+    "question": "Why do deeper networks sometimes get worse, even on training data?",
+    "look": "The figure where the deeper plain network has the higher training error.",
+    "url": "https://arxiv.org/abs/1512.03385"
+  },
+  {
+    "id": "moe",
+    "title": "Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer",
+    "date": "2017-01-23",
+    "skill": "llms",
+    "question": "Can a model be large but use only a small part at a time?",
+    "look": "How the authors stop a few experts from doing all the work.",
+    "url": "https://arxiv.org/abs/1701.06538"
+  },
+  {
+    "id": "attention",
+    "title": "Attention Is All You Need",
+    "date": "2017-06-12",
+    "skill": "llms",
+    "question": "Can a model read without going word by word?",
+    "look": "The table that compares the cost of each layer type.",
+    "url": "https://arxiv.org/abs/1706.03762"
+  },
+  {
+    "id": "gpt3",
+    "title": "Language Models are Few-Shot Learners",
+    "date": "2020-05-28",
+    "skill": "llms",
+    "question": "What happens when a language model is made much larger?",
+    "look": "The section on test questions that leaked into the training data.",
+    "url": "https://arxiv.org/abs/2005.14165"
+  },
+  {
+    "id": "rag",
+    "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+    "date": "2020-05-22",
+    "skill": "llms",
+    "question": "Can a model look something up before it answers?",
+    "look": "How answers change when the stored documents are replaced.",
+    "url": "https://arxiv.org/abs/2005.11401"
+  },
+  {
+    "id": "ddpm",
+    "title": "Denoising Diffusion Probabilistic Models",
+    "date": "2020-06-19",
+    "skill": "dl",
+    "question": "Can a network make pictures by removing noise?",
+    "look": "How the training goal becomes a simple guess of the noise.",
+    "url": "https://arxiv.org/abs/2006.11239"
+  },
+  {
+    "id": "lora",
+    "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+    "date": "2021-06-17",
+    "skill": "llms",
+    "question": "Do you need to change every number to teach a model something new?",
+    "look": "How few numbers are trained compared with the full model.",
+    "url": "https://arxiv.org/abs/2106.09685"
+  },
+  {
+    "id": "cot",
+    "title": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models",
+    "date": "2022-01-28",
+    "skill": "evaluation",
+    "question": "Do worked steps in a prompt improve answers?",
+    "look": "How the effect depends on model size.",
+    "url": "https://arxiv.org/abs/2201.11903"
+  },
+  {
+    "id": "instruct",
+    "title": "Training language models to follow instructions with human feedback",
+    "date": "2022-03-04",
+    "skill": "llms",
+    "question": "How do you make a model follow instructions?",
+    "look": "Who wrote and ranked the examples, and what that means.",
+    "url": "https://arxiv.org/abs/2203.02155"
+  },
+  {
+    "id": "chinchilla",
+    "title": "Training Compute-Optimal Large Language Models",
+    "date": "2022-03-29",
+    "skill": "research",
+    "question": "For a fixed budget, should you use a bigger model or more data?",
+    "look": "The three separate methods that lead to one conclusion.",
+    "url": "https://arxiv.org/abs/2203.15556"
+  },
+  {
+    "id": "react",
+    "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
+    "date": "2022-10-06",
+    "skill": "llms",
+    "question": "What changes when a model can think and use tools in turns?",
+    "look": "The examples where it fails.",
+    "url": "https://arxiv.org/abs/2210.03629"
+  },
+  {
+    "id": "injection",
+    "title": "Not what you've signed up for: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection",
+    "date": "2023-02-23",
+    "skill": "security",
+    "question": "Can a web page take control of an assistant that reads it?",
+    "look": "The list of what an attacker could gain.",
+    "url": "https://arxiv.org/abs/2302.12173"
+  },
+  {
+    "id": "judge",
+    "title": "Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena",
+    "date": "2023-06-09",
+    "skill": "evaluation",
+    "question": "Can one model grade another fairly?",
+    "look": "The biases the authors measured, and how they reduce them.",
+    "url": "https://arxiv.org/abs/2306.05685"
+  }
+]
