@@ -479,5 +479,74 @@
         "why": "An idle processor is usually waiting for something."
       }
     ]
+  },
+  {
+    "id": "mlops",
+    "name": "MLOps",
+    "at": [
+      3,
+      1
+    ],
+    "needs": [
+      "ml",
+      "systems"
+    ],
+    "plain": "Get a model to people, notice when it gets worse, and be able to go back.",
+    "resources": [
+      {
+        "name": "MLOps Zoomcamp",
+        "url": "https://github.com/DataTalksClub/mlops-zoomcamp"
+      },
+      {
+        "name": "Made With ML",
+        "url": "https://madewithml.com/"
+      }
+    ],
+    "exercises": [
+      "Put a model behind a web address and record every call.",
+      "Break the data on purpose and see if your alert notices."
+    ],
+    "project": "One model with automatic tests, a release step and a way to undo it.",
+    "check": "You can return to last week's model in five minutes.",
+    "cards": [
+      {
+        "ask": "What is drift?",
+        "answer": "Real data moving away from the data used in training."
+      },
+      {
+        "ask": "Why version data as well as code?",
+        "answer": "The same code with other data gives another model."
+      },
+      {
+        "ask": "What is a canary release?",
+        "answer": "Giving a new version to a few users first."
+      },
+      {
+        "ask": "What should you log for a prediction?",
+        "answer": "The input, the output, the model version and the time."
+      }
+    ],
+    "quiz": [
+      {
+        "ask": "Accuracy falls slowly over months with no code change. What is most likely?",
+        "options": [
+          "A bug in Python",
+          "Drift",
+          "A full disk"
+        ],
+        "answer": 1,
+        "why": "The world changed and the model did not."
+      },
+      {
+        "ask": "What makes a rollback safe?",
+        "options": [
+          "Fast typing",
+          "Keeping the previous version ready",
+          "A bigger model"
+        ],
+        "answer": 1,
+        "why": "You can only go back to something you kept."
+      }
+    ]
   }
 ]
