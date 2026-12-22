@@ -5,6 +5,7 @@ import type { Header } from '../header.ts'
 import type { World } from '../world/world.ts'
 import { FlatPad, TilePad, useNumberKeys } from './drawing-pad.tsx'
 import { SCENES } from './scenes.tsx'
+import { Still } from './still.tsx'
 
 const LENGTH = 1.7
 const calm = matchMedia('(prefers-reduced-motion: reduce)')
@@ -79,7 +80,7 @@ export function Story({ world, header, active }: { world: World | null; header: 
       {world && scene === 0 ? <TilePad toCell={(x, y) => world.padCell((x / innerWidth) * 2 - 1, 1 - (y / innerHeight) * 2)} /> : null}
       {SCENES.map(({ id, lines, text, Act }, i) => (
         <section className="scene" key={id} aria-labelledby={`t-${id}`} onFocus={() => { if (!flat && Math.abs(at.current - i) > 0.4) go(i) }}>
-          {flat && i === 0 ? <FlatPad /> : null}
+          {flat ? i === 0 ? <FlatPad /> : <Still name={id} /> : null}
           {i === 0
             ? <h1 className="title" id={`t-${id}`}>{lines.map((l) => <span key={l}>{l}</span>)}</h1>
             : <h2 className="title" id={`t-${id}`}>{lines.map((l) => <span key={l}>{l} </span>)}</h2>}
