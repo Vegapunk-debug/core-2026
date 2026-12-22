@@ -644,6 +644,28 @@
     "verifiedAt": "2026-12-22"
   },
   {
+    "id": "react-agents",
+    "date": "2022-10-06",
+    "datePrecision": "day",
+    "title": "Thinking and acting in one loop",
+    "summary": "Researchers let a language model switch between reasoning in words and taking actions such as searching for a page.",
+    "category": "research",
+    "entities": [
+      "Princeton University",
+      "Google"
+    ],
+    "impact": "It is one of the simplest patterns behind the agents of 2026.",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2210.03629",
+        "kind": "primary"
+      }
+    ],
+    "vendorClaim": false,
+    "confidence": "high",
+    "verifiedAt": "2026-12-22"
+  },
+  {
     "id": "chatgpt-launch",
     "date": "2022-11-30",
     "datePrecision": "day",
