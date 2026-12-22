@@ -346,6 +346,27 @@
     "verifiedAt": "2026-12-22"
   },
   {
+    "id": "mixture-of-experts",
+    "date": "2017-01-23",
+    "datePrecision": "day",
+    "title": "A network that uses only the parts it needs",
+    "summary": "Google researchers built a very large network that sends each input to a few specialist sections instead of running all of it.",
+    "category": "research",
+    "entities": [
+      "Google"
+    ],
+    "impact": "Many of the largest open models of 2026 use this design to keep running costs down.",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/1701.06538",
+        "kind": "primary"
+      }
+    ],
+    "vendorClaim": false,
+    "confidence": "high",
+    "verifiedAt": "2026-12-22"
+  },
+  {
     "id": "attention-is-all-you-need",
     "date": "2017-06-12",
     "datePrecision": "day",
