@@ -1,0 +1,11 @@
+[
+  { "id": "problem", "name": "Find a problem", "do": "Write down ten things that annoyed people around you this week. Keep the ones that cost money or time.", "done": "One sentence names the person, the problem and what it costs them." },
+  { "id": "interview", "name": "Talk to people", "do": "Ask ten people about the last time it happened. Do not describe your idea.", "done": "You can predict what the next person will say." },
+  { "id": "validate", "name": "Test the demand", "do": "Offer to solve it by hand for a small price.", "done": "Three strangers paid or gave you something of value." },
+  { "id": "build", "name": "Build the smallest version", "do": "One screen, one job, thirty days. Leave out accounts and settings.", "done": "Someone finishes the job without your help." },
+  { "id": "customers", "name": "Win the first ten customers", "do": "Find them one at a time, and watch each of them use it.", "done": "Half of them come back in the second week." },
+  { "id": "price", "name": "Set a price", "do": "Raise it for each new customer until someone hesitates.", "done": "The price covers what each customer costs you." },
+  { "id": "measure", "name": "Measure what matters", "do": "Follow one number: how many people got the result they came for.", "done": "You can say which change moved it." },
+  { "id": "fund", "name": "Decide about funding", "do": "Work out what money would speed up. Sales, grants and savings also count.", "done": "You know the amount, the use and the share it would cost you." },
+  { "id": "scale", "name": "Grow", "do": "Write down what you repeat, then hand it over or automate it.", "done": "It runs for a week without you." }
+]
