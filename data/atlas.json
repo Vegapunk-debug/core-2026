@@ -114,5 +114,133 @@
         ]
       }
     ]
+  },
+  {
+    "id": "family",
+    "name": "What it is built from",
+    "note": "The design of the machine inside. One design can be used for many jobs.",
+    "entries": [
+      {
+        "id": "classical",
+        "name": "Classical machine learning",
+        "status": "",
+        "what": "Smaller methods such as decision trees and straight-line fits.",
+        "example": "A bank estimating whether a loan will be repaid.",
+        "how": "People choose which facts matter, and the method finds the best way to combine them.",
+        "strengths": "Fast, cheap and often easy to explain. Still a strong choice for tables of data.",
+        "limits": "Weak on raw images, sound and long text.",
+        "related": [
+          "supervised",
+          "unsupervised"
+        ]
+      },
+      {
+        "id": "cnn",
+        "name": "Convolutional network",
+        "status": "",
+        "what": "A network that slides small pattern detectors over a picture.",
+        "example": "Finding a tumour on a scan or a number plate in a photo.",
+        "how": "Early layers find edges, later layers combine them into shapes and objects.",
+        "strengths": "Very good with images, using few numbers.",
+        "limits": "It sees nearby things well and far-apart connections less well.",
+        "related": [
+          "supervised"
+        ]
+      },
+      {
+        "id": "rnn",
+        "name": "Recurrent network",
+        "status": "",
+        "what": "A network that reads one step at a time and carries a short memory.",
+        "example": "Older phone keyboards and speech systems.",
+        "how": "After each word it updates its memory, then uses it for the next word.",
+        "strengths": "Small, and natural for data that arrives in order.",
+        "limits": "It forgets early details and cannot read all steps at once, so training is slow.",
+        "related": [
+          "supervised"
+        ]
+      },
+      {
+        "id": "transformer",
+        "name": "Transformer",
+        "status": "",
+        "what": "A network in which every word can look at every other word.",
+        "example": "ChatGPT, Claude, Gemini and most translation tools.",
+        "how": "Attention scores decide which words matter to each other, layer after layer.",
+        "strengths": "Handles long connections and trains well on many chips at once.",
+        "limits": "Longer text costs much more, and it can state false things smoothly.",
+        "related": [
+          "self-supervised",
+          "rnn"
+        ]
+      },
+      {
+        "id": "diffusion",
+        "name": "Diffusion model",
+        "status": "",
+        "what": "A model that turns noise into a picture, a little at a time.",
+        "example": "Making an image or a short video from a sentence.",
+        "how": "It is trained to remove noise. Starting from pure noise, it removes some at every step.",
+        "strengths": "Detailed and varied results.",
+        "limits": "It takes many steps, and can get text, hands or counting wrong.",
+        "related": [
+          "self-supervised"
+        ]
+      },
+      {
+        "id": "state-space",
+        "name": "State-space model",
+        "status": "",
+        "what": "A design that reads long sequences with a memory of fixed size.",
+        "example": "Very long recordings, or text where a transformer becomes expensive.",
+        "how": "It learns what to keep and what to drop as it reads.",
+        "strengths": "Cost grows in step with length, not faster.",
+        "limits": "A fixed memory can lose exact details. It is often mixed with attention.",
+        "related": [
+          "rnn",
+          "transformer"
+        ]
+      },
+      {
+        "id": "graph",
+        "name": "Graph network",
+        "status": "",
+        "what": "A network for things joined by links.",
+        "example": "Predicting how a molecule behaves, or arrival times on a road network.",
+        "how": "Each point gathers messages from its neighbours, several times.",
+        "strengths": "Uses connections that a table would throw away.",
+        "limits": "After many rounds, all points can start to look the same.",
+        "related": [
+          "supervised"
+        ]
+      },
+      {
+        "id": "experts",
+        "name": "Mixture of experts",
+        "status": "",
+        "what": "A large model that uses only a few of its parts for each word.",
+        "example": "Several of the biggest open models of 2026.",
+        "how": "A small router picks which specialist sections should work.",
+        "strengths": "Holds a lot of knowledge at a lower cost per answer.",
+        "limits": "It still needs memory for every part, and the router must share work fairly.",
+        "related": [
+          "transformer"
+        ]
+      },
+      {
+        "id": "world-model",
+        "name": "World model",
+        "status": "",
+        "what": "A model that predicts what happens next in a scene.",
+        "example": "A generated place you can walk through, or a robot testing a move before making it.",
+        "how": "It learns from video how things move, then continues the scene as you act.",
+        "strengths": "Practice in a simulated world is cheap and safe.",
+        "limits": "Small errors add up, so the world drifts away from reality.",
+        "related": [
+          "self-supervised",
+          "diffusion"
+        ]
+      }
+    ]
   }
 ]
