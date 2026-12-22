@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Study: CORE 2026</title>
+    <link rel="icon" href="data:," />
+    <script type="module" src="/src/study.ts"></script>
+  </head>
+  <body class="sheet">
+    <header class="bar">
+      <a class="mark" href="./">CORE 2026</a>
+      <nav aria-label="Main"><a href="./">Core</a><a href="./study.html" aria-current="page">Study</a><a href="./journey.html">Journey</a><a href="./evidence.html">Evidence</a></nav>
+    </header>
+    <main>
+      <h1>Learn what you are missing, skip what you know</h1>
+      <section aria-labelledby="you-h">
+        <h2 id="you-h">About you</h2>
+        <form id="profile" class="filters">
+          <label>Year of study <select name="year"><option value="1">First</option><option value="2">Second</option><option value="3">Third</option><option value="4">Fourth</option><option value="0">Not studying</option></select></label>
+          <label>Semester <input name="semester" autocomplete="off" /></label>
+          <label>Campus <input name="campus" autocomplete="off" /></label>
+          <label>Marks or CGPA <input name="marks" autocomplete="off" /></label>
+          <label>Free hours a week <input name="hours" type="number" min="1" max="60" /></label>
+          <label>Roadmap starts <input name="start" type="month" /></label>
+        </form>
+      </section>
+      <section aria-labelledby="check-h">
+        <h2 id="check-h">Find your gaps</h2>
+        <div id="diagnostic"></div>
+      </section>
+      <section aria-labelledby="week-h">
+        <h2 id="week-h">This week</h2>
+        <div class="row" role="group" aria-label="Type of week" id="week-type"></div>
+        <div id="week" aria-live="polite"></div>
+      </section>
+      <section aria-labelledby="road-h">
+        <h2 id="road-h">Your next 18 months</h2>
+        <p>Each month has one outcome you can measure, one project to ship and one question to review. These are recommendations from this site, not part of your degree.</p>
+        <p id="progress" role="status"></p>
+        <ol id="roadmap" class="months"></ol>
+      </section>
+      <section aria-labelledby="official-h">
+        <h2 id="official-h">What your college teaches</h2>
+        <div id="curriculum"></div>
+      </section>
+      <section aria-labelledby="data-h">
+        <h2 id="data-h">Your data</h2>
+        <p>Everything you enter stays in this browser. Nothing is sent anywhere. Export a copy before you clear your browser.</p>
+        <div class="row"><button type="button" id="export">Export my data</button><label class="file">Import a copy <input type="file" id="import" accept="application/json" /></label><button type="button" id="erase">Delete my data</button></div>
+        <p id="data-status" role="status"></p>
+      </section>
+    </main>
+  </body>
+</html>

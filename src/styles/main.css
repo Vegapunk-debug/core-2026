@@ -53,9 +53,9 @@ details[open] summary { margin-bottom: 0.8rem; }
 .no-webgl .chapter { min-height: 0; }
 .no-webgl .chapter > * { max-width: 40rem; }
 
-.evidence-page main { padding: 7rem clamp(1rem, 4vw, 3rem) 4rem; display: grid; gap: 1.4rem; }
-.evidence-page main > * { min-width: 0; }
-.evidence-page h1 { font-size: clamp(2.1rem, 4.5vw, 3.6rem); max-width: 18ch; }
+.sheet main { padding: 7rem clamp(1rem, 4vw, 3rem) 4rem; display: grid; gap: 1.4rem; }
+.sheet main > * { min-width: 0; }
+.sheet h1 { font-size: clamp(2.1rem, 4.5vw, 3.6rem); max-width: 18ch; }
 .lead { max-width: 60ch; }
 .filters { display: flex; flex-wrap: wrap; gap: 1rem; }
 .filters label { display: grid; gap: 0.25rem; }
@@ -65,7 +65,39 @@ th, td { padding: 0.8rem 1.2rem 0.8rem 0; vertical-align: top; border-bottom: 1p
 th { border-bottom-width: 1.5px; }
 td p { max-width: 55ch; }
 
+textarea { font: inherit; color: inherit; background: var(--chalk); border: 1.5px solid var(--ink); border-radius: 0; padding: 0.6rem; width: 100%; }
+.sheet section { display: grid; gap: 1rem; padding-top: 1.6rem; margin-top: 1.4rem; border-top: 1.5px solid var(--ink); }
+.sheet section > * { min-width: 0; }
+.sheet section p, .sheet section li { max-width: 68ch; }
+.sheet h2 { font-size: clamp(1.6rem, 2.6vw, 2.2rem); }
+.row { display: flex; flex-wrap: wrap; gap: 0.7rem; align-items: center; }
+.stack, .file { display: grid; gap: 0.25rem; }
+.stack { max-width: 44rem; }
+.question { display: grid; gap: 1rem; max-width: 44rem; }
+.question .ask { font-size: 1.3rem; line-height: 1.3; }
+.options { display: grid; gap: 0.5rem; }
+.options button { text-align: left; }
+.levels { display: grid; gap: 0.35rem; max-width: 44rem; }
+.levels li { display: flex; justify-content: space-between; gap: 1rem; border-bottom: 1px solid var(--ink); padding: 0.35rem 0; }
+.level { padding-left: 0.6rem; border-left: 0.9rem solid var(--malachite); }
+.level.refresh { border-color: var(--ochre); }
+.level.gap { border-color: var(--cinnabar); }
+.steps { list-style: decimal; padding-left: 1.4rem; display: grid; gap: 0.4rem; }
+.months { list-style: none; margin: 0; padding: 0; }
+.months details { border-bottom: 1px solid var(--ink); }
+.months summary { border: 0; width: 100%; padding: 0.7rem 0; }
+.months summary .measure { display: inline-block; min-width: 9.5rem; }
+.months dl, .week dl { display: grid; grid-template-columns: 9.5rem 1fr; gap: 0.5rem 1rem; margin: 0 0 1.2rem; max-width: 56rem; }
+dt { font-weight: 650; }
+dd { margin: 0; }
+dd label { display: flex; gap: 0.6rem; align-items: baseline; }
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem 3rem; }
+.bullets { list-style: square; padding-left: 1.1rem; display: grid; gap: 0.3rem; }
+
 @media (max-width: 860px) {
+  .pair { grid-template-columns: 1fr; }
+  .months dl, .week dl { grid-template-columns: 1fr; gap: 0.15rem; }
+  .months dd, .week dd { margin-bottom: 0.7rem; }
   .chapter { justify-content: flex-end; gap: 0; padding-bottom: 12vh; }
   .chapter > * { max-width: none; background: var(--chalk); padding: 0.45rem 0.5rem; }
   .events { padding: 0; }
@@ -73,4 +105,10 @@ td p { max-width: 55ch; }
   .depth { top: 4.6rem; min-width: 0; background: var(--chalk); border: 1.5px solid var(--ink); padding: 0.25rem 0.5rem; }
   .bar { gap: 0.9rem; }
 }
-@media (max-width: 480px) { .mark { display: none; } }
+@media (max-width: 560px) {
+  .mark { display: none; }
+  .bar { flex-wrap: wrap; gap: 0.5rem 0.9rem; padding-block: 0.5rem; }
+  .bar nav { gap: 0.9rem; }
+  .bar button { padding: 0.25rem 0.5rem; }
+  .depth { top: 6.6rem; }
+}
