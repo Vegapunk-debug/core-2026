@@ -42,6 +42,8 @@ export class World {
   private drift = new Vector2()
   private spot: Vector3 | null = null
   private closer = 0
+  private framed = false
+  private frame = 0
 
   constructor(numbers: Float32Array, tier: Tier) {
     const grid = makeGrid(tier), { count } = grid
@@ -125,6 +127,9 @@ export class World {
     this.spot = null
     this.solo = { name, from: this.pose, mix: this.still ? 1 : 0, speed: 1 / seconds, home: false }
   }
+
+  /** Makes room for a text sheet that covers the lower part of the screen. */
+  setFramed(on: boolean): void { this.framed = on }
 
   /** Goes back to following the scroll position. */
   release(seconds = 1.2): void {
@@ -263,13 +268,14 @@ export class World {
     this.closer += ((this.spot ? 1 : 0) - this.closer) * ease * 0.6
     const middle = new Vector3(...pose.look), look = this.spot ? middle.clone().lerp(this.spot, 0.8) : middle
     this.look.lerp(look, this.still ? 1 : Math.min(1, ease * 2))
-    const away = backAway(pose, width / height) * (1 - 0.42 * this.closer)
+    this.frame += ((this.framed ? 1 : 0) - this.frame) * ease * 0.6
+    const wide = width > height, away = backAway(pose, width / height) * (1 - 0.42 * this.closer) * (1 + (wide ? 0.5 : 0.08) * this.frame)
     const eye = new Vector3(...pose.eye).sub(middle).multiplyScalar(away).add(this.look)
     if (!this.still) { eye.x += this.drift.x * 3; eye.y += this.drift.y * 1.6 }
     camera.position.copy(eye)
     camera.lookAt(this.look)
     Object.assign(camera, { fov: pose.fov, near: 1, far: 700 })
-    camera.setViewOffset(width, height, 0, height * (pose.lift ?? 0.09), width, height)
+    camera.setViewOffset(width, height, 0, height * ((pose.lift ?? 0.09) * (1 - this.frame) + (wide ? 0.155 : 0.225) * this.frame), width, height)
     if (this.scene?.fog instanceof Fog) {
       const far = eye.distanceTo(this.look)
       this.scene.fog.near = far * 1.02

@@ -75,6 +75,7 @@ export function App() {
     if (shape) world?.show(shape); else world?.release()
   }, [view, world, header])
 
+  useEffect(() => { world?.setFramed(view !== 'story' && !preview) }, [world, view, preview])
   useEffect(() => { document.documentElement.classList.toggle('peeking', !!preview) }, [preview])
 
   return (
