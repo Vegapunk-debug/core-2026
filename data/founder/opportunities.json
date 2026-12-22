@@ -176,5 +176,20 @@
       "ten-advances-maths"
     ],
     "trend": "science-check"
+  },
+  {
+    "id": "shop-answers",
+    "name": "An answer desk for small shops",
+    "user": "Local shops that receive the same questions all day",
+    "problem": "Owners answer messages late at night about hours, stock and prices.",
+    "today": "Replying by hand, or ignoring messages.",
+    "smallest": "One shop, with answers taken only from its own list, and a person for the rest.",
+    "firstStep": "Read one shop's last 100 messages with the owner and count the repeats.",
+    "fails": "Messaging platforms may offer it themselves.",
+    "evidence": [
+      "openai-dots",
+      "rag-paper"
+    ],
+    "trend": "longer-tasks"
   }
 ]
