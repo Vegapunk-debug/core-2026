@@ -342,6 +342,28 @@
     "verifiedAt": "2026-12-22"
   },
   {
+    "id": "florida-openai-probe",
+    "date": "2026-04-21",
+    "datePrecision": "day",
+    "title": "Florida opens a criminal investigation into ChatGPT",
+    "summary": "The state's attorney general began looking into the alleged role of ChatGPT in a mass shooting at Florida State University in 2025.",
+    "category": "society",
+    "entities": [
+      "Florida",
+      "OpenAI"
+    ],
+    "impact": "It asks who is responsible when a chatbot is part of the story of a crime. An investigation is not a finding.",
+    "sources": [
+      {
+        "url": "https://www.npr.org/2026/04/21/nx-s1-5793967/florida-openai-investigation-mass-shooting-fsu",
+        "kind": "secondary"
+      }
+    ],
+    "vendorClaim": false,
+    "confidence": "high",
+    "verifiedAt": "2026-12-22"
+  },
+  {
     "id": "gpt-5-5",
     "date": "2026-04-23",
     "datePrecision": "day",
