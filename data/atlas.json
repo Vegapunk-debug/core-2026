@@ -242,5 +242,124 @@
         ]
       }
     ]
+  },
+  {
+    "id": "application",
+    "name": "What it is used for",
+    "note": "The job people give it. Each of these can be built in more than one way.",
+    "entries": [
+      {
+        "id": "language",
+        "name": "Language",
+        "status": "",
+        "what": "Reading, writing, translating and answering.",
+        "example": "Turning a long letter into three clear points.",
+        "how": "Usually a transformer that predicts text one piece at a time.",
+        "strengths": "One tool covers many tasks.",
+        "limits": "It can be wrong and sound certain. Check anything that matters.",
+        "related": [
+          "transformer",
+          "human-feedback"
+        ]
+      },
+      {
+        "id": "vision",
+        "name": "Vision",
+        "status": "",
+        "what": "Understanding pictures and video.",
+        "example": "Unlocking a phone with your face.",
+        "how": "A network turns pixels into shapes, and shapes into names.",
+        "strengths": "Fast, tireless and very accurate on familiar images.",
+        "limits": "Poor light, odd angles or groups missing from training can break it.",
+        "related": [
+          "cnn",
+          "transformer"
+        ]
+      },
+      {
+        "id": "speech",
+        "name": "Speech",
+        "status": "",
+        "what": "Turning sound into text, and text into sound.",
+        "example": "Live captions on a video call.",
+        "how": "Sound is cut into short slices, and the model predicts words or the next slice.",
+        "strengths": "Opens computers to people who cannot easily type or read.",
+        "limits": "Accents, noise and cloned voices are real problems.",
+        "related": [
+          "transformer",
+          "rnn"
+        ]
+      },
+      {
+        "id": "robotics",
+        "name": "Robotics",
+        "status": "",
+        "what": "Seeing, planning and moving in the real world.",
+        "example": "A warehouse robot lifting a box it has never seen.",
+        "how": "Cameras feed a model that chooses movements, often practised in simulation first.",
+        "strengths": "Can take on heavy or dangerous work.",
+        "limits": "The real world is messy, and mistakes can hurt people.",
+        "related": [
+          "reinforcement",
+          "world-model"
+        ]
+      },
+      {
+        "id": "recommendation",
+        "name": "Recommendation",
+        "status": "",
+        "what": "Choosing what to show you next.",
+        "example": "The next video, song or product on your screen.",
+        "how": "It compares you with people who made similar choices.",
+        "strengths": "Finds a few good options among millions.",
+        "limits": "It can hold your attention without being good for you.",
+        "related": [
+          "classical",
+          "graph"
+        ]
+      },
+      {
+        "id": "agents",
+        "name": "Agents",
+        "status": "",
+        "what": "Systems that take several steps towards a goal, using tools.",
+        "example": "Finding a flight, comparing prices and filling in the form for you to approve.",
+        "how": "A model plans, uses a tool, looks at the result, and repeats.",
+        "strengths": "Finishes a task instead of only describing it.",
+        "limits": "Small mistakes build up, and it may act beyond what you meant. Limit what it can touch.",
+        "related": [
+          "language",
+          "reinforcement"
+        ]
+      },
+      {
+        "id": "science",
+        "name": "Science",
+        "status": "",
+        "what": "Helping researchers predict, search and design.",
+        "example": "Predicting the shape of a protein from its chemical letters.",
+        "how": "Models learn from measurements and suggest which experiment to try.",
+        "strengths": "Shortens the search from millions of options to a few.",
+        "limits": "A prediction is not a result. It still has to be tested.",
+        "related": [
+          "graph",
+          "diffusion"
+        ]
+      },
+      {
+        "id": "coding",
+        "name": "Programming",
+        "status": "",
+        "what": "Writing, explaining and fixing software.",
+        "example": "Asking for a small website and then testing it together.",
+        "how": "A language model writes code, runs it, reads the errors and tries again.",
+        "strengths": "Quick feedback, because code either works or it does not.",
+        "limits": "Code that runs can still be unsafe. Someone has to understand it.",
+        "related": [
+          "language",
+          "agents"
+        ]
+      }
+    ]
   }
 ]
