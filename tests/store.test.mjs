@@ -1,6 +1,6 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import { blank, parsePersonal } from '../src/store.ts'
+import { blank, load, parsePersonal, update } from '../src/store.ts'
 
 test('an export can be imported again unchanged', () => {
   const data = { ...blank(), profile: { year: '3' }, answers: [0, null, 3], week: 'exam', done: ['0-outcome'], notes: 'private' }
@@ -20,4 +20,14 @@ test('older exports without ideas or cards still open', () => {
 test('broken ideas and cards are refused', () => {
   assert.equal(parsePersonal(JSON.stringify({ ...blank(), ideas: [{ name: 'x', answers: { pain: 9 } }] })), null)
   assert.equal(parsePersonal(JSON.stringify({ ...blank(), cards: { a: { step: 1, due: 'soon' } } })), null)
+})
+
+test('saving one field keeps what another part of the page saved', () => {
+  const kept = new Map()
+  globalThis.localStorage = { getItem: (k) => kept.get(k) ?? null, setItem: (k, v) => kept.set(k, v), removeItem: (k) => kept.delete(k) }
+  update({ notes: 'mine' })
+  update({ cards: { 'maths-0': { step: 1, due: '2026-12-23' } } })
+  assert.equal(load().notes, 'mine')
+  assert.equal(load().cards['maths-0'].step, 1)
+  delete globalThis.localStorage
 })

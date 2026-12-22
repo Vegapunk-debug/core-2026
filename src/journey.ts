@@ -2,7 +2,7 @@ import { openPage } from './page'
 import portfolio from '../data/portfolio.json'
 import { setUpDataControls } from './data-controls'
 import { byId, el } from './dom'
-import { load, save } from './store'
+import { load, update } from './store'
 
 openPage('journey')
 
@@ -14,11 +14,9 @@ byId('picks').replaceChildren(...portfolio.picks.map((p) => el('section', {},
   el('p', {}, `${p.kind}. ${p.why}`),
   el('h3', {}, 'What the repository shows'), list(p.evidence))))
 
-const state = load()
 const notes = byId<HTMLTextAreaElement>('notes')
-notes.value = state.notes
+notes.value = load().notes
 notes.addEventListener('input', () => {
-  state.notes = notes.value
-  if (!save(state)) byId('data-status').textContent = 'This browser is blocking saved data. Export a copy before you leave.'
+  if (!update({ notes: notes.value }).saved) byId('data-status').textContent = 'This browser is blocking saved data. Export a copy before you leave.'
 })
-setUpDataControls(() => state)
+setUpDataControls(load)

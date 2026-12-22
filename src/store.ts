@@ -47,4 +47,10 @@ export function save(data: Personal): boolean {
   try { localStorage.setItem(KEY, JSON.stringify(data)); return true } catch { return false }
 }
 
+/** Saves only the given fields, so two parts of a page, or two tabs, cannot undo each other's work. */
+export function update(fields: Partial<Personal>): { data: Personal; saved: boolean } {
+  const data = { ...load(), ...fields }
+  return { data, saved: save(data) }
+}
+
 export function erase() { try { localStorage.removeItem(KEY) } catch { /* nothing was saved */ } }

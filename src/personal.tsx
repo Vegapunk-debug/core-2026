@@ -1,14 +1,13 @@
 import { useRef, useState } from 'react'
-import { erase, load, parsePersonal, save, type Personal } from './store.ts'
+import { erase, load, parsePersonal, save, update, type Personal } from './store.ts'
 
 /** Personal data for React pages. Every change is saved in this browser and nowhere else. */
 export function usePersonal(): { me: Personal; change: (next: Partial<Personal>) => void; blocked: boolean } {
   const [me, setMe] = useState(load), [blocked, setBlocked] = useState(false)
   const change = (next: Partial<Personal>) => {
-    // Another tab may have saved since this page opened, so start from what is stored now.
-    const merged = { ...load(), ...next }
-    setMe(merged)
-    setBlocked(!save(merged))
+    const { data, saved } = update(next)
+    setMe(data)
+    setBlocked(!saved)
   }
   return { me, change, blocked }
 }

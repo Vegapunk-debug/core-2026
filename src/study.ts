@@ -5,13 +5,17 @@ import roadmap from '../data/study/roadmap.json'
 import { setUpDataControls } from './data-controls'
 import { AREAS, levelFor, studyOrder, weekPlan, type AreaId, type Level, type WeekType } from './diagnostic'
 import { byId, el, sourceLink } from './dom'
-import { load, save } from './store'
+import { load, update, type Personal } from './store'
 
 openPage('study')
 
 const TIME_LIMIT = 20 * 60
 const state = load()
-const keep = () => { if (!save(state)) byId('data-status').textContent = 'This browser is blocking saved data. Export a copy before you leave.' }
+const keep = (fields: Partial<Personal>) => {
+  const { data, saved } = update(fields)
+  Object.assign(state, data)
+  if (!saved) byId('data-status').textContent = 'This browser is blocking saved data. Export a copy before you leave.'
+}
 
 const now = new Date()
 const defaults: Record<string, string> = { year: '3', hours: '12', start: `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}` }
@@ -22,8 +26,7 @@ for (const input of profile.querySelectorAll<HTMLInputElement | HTMLSelectElemen
 profile.addEventListener('submit', (e) => e.preventDefault())
 profile.addEventListener('input', (e) => {
   const input = e.target as HTMLInputElement
-  state.profile[input.name] = input.value
-  keep()
+  keep({ profile: { ...load().profile, [input.name]: input.value } })
   drawWeek()
   if (input.name === 'start') drawRoadmap()
 })
@@ -58,8 +61,7 @@ function runDiagnostic() {
   const timer = setInterval(tick, 1000)
   const finish = () => {
     clearInterval(timer)
-    state.answers = answers
-    keep()
+    keep({ answers })
     drawResults()
     drawRoadmap()
     box.querySelector<HTMLElement>('h3')?.focus()
@@ -109,8 +111,7 @@ function drawWeek() {
   byId('week-type').replaceChildren(...(Object.keys(weekNames) as WeekType[]).map((type) => {
     const b = el('button', { type: 'button', 'aria-pressed': String(state.week === type), 'data-type': type }, weekNames[type])
     b.addEventListener('click', () => {
-      state.week = type
-      keep()
+      keep({ week: type })
       drawWeek()
       byId('week-type').querySelector<HTMLElement>(`[data-type="${type}"]`)?.focus()
     })
@@ -137,8 +138,8 @@ function drawRoadmap() {
     const input = el('input', { type: 'checkbox' })
     input.checked = state.done.includes(id)
     input.addEventListener('change', () => {
-      state.done = input.checked ? [...state.done, id] : state.done.filter((d) => d !== id)
-      keep()
+      const others = load().done.filter((d) => d !== id)
+      keep({ done: input.checked ? [...others, id] : others })
       drawProgress()
     })
     return el('dd', {}, el('label', {}, input, el('span', {}, text)))
@@ -165,7 +166,7 @@ byId('curriculum').replaceChildren(
   el('div', { class: 'pair' }, ...curriculum.phases.map((p) => el('div', {}, el('h3', {}, p.name), el('ul', { class: 'bullets' }, ...p.subjects.map((s) => el('li', {}, s)))))),
   el('p', { class: 'note' }, 'Source: ', sourceLink(curriculum.source), `, checked ${curriculum.verifiedAt}.`))
 
-setUpDataControls(() => state)
+setUpDataControls(load)
 drawResults()
 drawWeek()
 drawRoadmap()
