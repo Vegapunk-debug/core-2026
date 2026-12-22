@@ -1,5 +1,26 @@
 [
   {
+    "id": "nvidia-rubin",
+    "date": "2026-01",
+    "datePrecision": "month",
+    "title": "Nvidia presents its Rubin computing platform",
+    "summary": "At the CES show in Las Vegas, Nvidia unveiled the generation of AI computing hardware that follows Blackwell.",
+    "category": "hardware",
+    "entities": [
+      "Nvidia"
+    ],
+    "impact": "The hardware sets the limit on how large models can be and how much each answer costs.",
+    "sources": [
+      {
+        "url": "https://nvidianews.nvidia.com/online-press-kit/ces-2026-news",
+        "kind": "primary"
+      }
+    ],
+    "vendorClaim": true,
+    "confidence": "high",
+    "verifiedAt": "2026-12-22"
+  },
+  {
     "id": "chatgpt-health",
     "date": "2026-01-07",
     "datePrecision": "day",
