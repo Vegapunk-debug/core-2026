@@ -9,6 +9,7 @@ import { SKILLS } from './skills.ts'
 import { Quiz } from './quiz.tsx'
 import { Cards } from './cards.tsx'
 import { Papers } from './papers.tsx'
+import { Interview } from './interview.tsx'
 
 function Learn() {
   const { me, change, blocked } = usePersonal(), [chosen, setChosen] = useState('maths'), skill = SKILLS.find((s) => s.id === chosen)!
@@ -24,7 +25,7 @@ function Learn() {
       <Quiz key={`quiz-${chosen}`} skill={skill} />
       <Cards me={me} change={change} />
       <Papers me={me} change={change} />
-      {/* more */}
+      <Interview me={me} change={change} />
     </>
   )
 }

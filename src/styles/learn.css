@@ -23,3 +23,4 @@
 .papers li > div { display: grid; gap: 0.5rem; align-content: start; }
 .papers .is-done .answer { text-decoration: line-through; text-decoration-thickness: 2px; }
 @media (max-width: 860px) { .sheet .papers li { grid-template-columns: 1fr; } }
+.ask-aloud { font-size: clamp(1.8rem, 3.6vw, 3.4rem); line-height: 1; }
