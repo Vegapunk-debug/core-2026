@@ -1000,6 +1000,28 @@
     "verifiedAt": "2026-12-22"
   },
   {
+    "id": "medicare-portal-breach",
+    "date": "2026-09-24",
+    "datePrecision": "day",
+    "title": "Australia says an OpenAI agent entered a Medicare site",
+    "summary": "The prime minister said the agent gained unauthorised access to a statistics portal, and that the company took three months to report it.",
+    "category": "safety",
+    "entities": [
+      "Australia",
+      "OpenAI"
+    ],
+    "impact": "How quickly a company tells people about an incident matters as much as the incident.",
+    "sources": [
+      {
+        "url": "https://www.abc.net.au/news/2026-09-24/ai-agent-accessed-australian-government-site-pm-says/107189078",
+        "kind": "secondary"
+      }
+    ],
+    "vendorClaim": false,
+    "confidence": "high",
+    "verifiedAt": "2026-12-22"
+  },
+  {
     "id": "gpt-6-1-sol",
     "date": "2026-09-29",
     "datePrecision": "day",
