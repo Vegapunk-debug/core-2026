@@ -4,12 +4,12 @@ import { stepDown, errorAt } from '../brain/descent.ts'
 import { STEPS, denoise, examplesOf, noise } from '../brain/diffusion.ts'
 import { QUESTIONS, decide } from '../brain/rules.ts'
 import { EVENTS } from '../events.ts'
-import { clearDrawing, currentReading } from './model.ts'
+import { Break, BreakText } from './break.tsx'
+import { percent } from './percent.ts'
+import { clearDrawing } from './model.ts'
 import { play, poke, usePlay } from './store.ts'
 
-export interface SceneInfo { id: string; name: string; lines: string[]; text: () => ReactNode; Act: () => ReactNode }
-
-const percent = (v: number) => (v > 0.99 ? 'over 99%' : v < 0.01 ? 'under 1%' : `${Math.round(v * 100)}%`)
+export interface SceneInfo { id: string; name: string; lines: string[]; text: () => ReactNode; Act: (p: { go: (id: string) => void }) => ReactNode }
 
 /** Runs a step again and again until it returns false, or stops when the scene is replaced. */
 function useRepeat() {
@@ -21,10 +21,10 @@ function useRepeat() {
   }
 }
 
-function Draw() {
+function Draw({ go }: { go: (id: string) => void }) {
   const { reading } = usePlay()
   if (!reading) return <p className="hint">Prefer keys? Press any number from 0 to 9.</p>
-  return <button type="button" onClick={clearDrawing}>Draw another</button>
+  return <div className="act"><button type="button" onClick={clearDrawing}>Draw another</button><button type="button" onClick={() => go('network')}>Break this AI</button></div>
 }
 
 function Rules() {
@@ -54,13 +54,6 @@ function Learn() {
       <span>Error now: <strong className="figure">{errorAt(...last).toFixed(3)}</strong> after {trail.length - 1} steps</span>
     </div>
   )
-}
-
-function Layers() {
-  usePlay()
-  if (!play.net) return null
-  const { chances } = currentReading(), order = Array.from(chances.keys()).sort((a, b) => chances[b] - chances[a])
-  return <p className="act"><span>First choice <strong className="figure">{order[0]}</strong> at {percent(chances[order[0]])}. Second choice {order[1]} at {percent(chances[order[1]])}.</span></p>
 }
 
 function Attention() {
@@ -108,21 +101,17 @@ function Agent() {
 const count2026 = EVENTS.filter((e) => e.date.startsWith('2026')).length
 
 function DrawText() {
-  const { reading } = usePlay()
-  if (!reading) return <>Use the pale tiles. A small AI on this page will try to read it.</>
+  const { reading, damage } = usePlay()
+  if (!reading) return <>Use the pale tiles. A small AI on this page will try to read it{damage.share ? `, with ${damage.share}% of it switched off` : ''}.</>
   const sure = reading.chances[reading.digit]
   return <span aria-live="polite">{sure > 0.6 ? `It is ${percent(sure)} sure this is a ${reading.digit}.` : `It is not sure. Its best guess is ${reading.digit}, at ${percent(sure)}.`} You just used AI. Here is how we got here.</span>
-}
-function LayersText() {
-  const { reading } = usePlay()
-  return <>{reading ? 'This is your drawing' : 'You have not drawn yet, so this is an example 7'}, moving through 52,650 numbers. The brightest tiles carried it to the answer.</>
 }
 
 export const SCENES: SceneInfo[] = [
   { id: 'opening', name: 'Draw', lines: ['Draw a number.'], text: () => <DrawText />, Act: Draw },
   { id: 'rules', name: 'Rules', lines: ['First, people', 'wrote the rules.'], text: () => <>For decades, computers followed instructions written by hand. One case nobody planned for, and they were stuck.</>, Act: Rules },
   { id: 'learning', name: 'Learning', lines: ['Then machines learned', 'from their mistakes.'], text: () => <>The height of the ground is the size of the error. Each step moves to lower ground.</>, Act: Learn },
-  { id: 'network', name: 'Deep learning', lines: ['Layers found patterns', 'nobody described.'], text: () => <LayersText />, Act: Layers },
+  { id: 'network', name: 'Deep learning', lines: ['Layers found patterns', 'nobody described.'], text: () => <BreakText />, Act: Break },
   { id: 'attention', name: 'Attention', lines: ['Words learned to', 'look at each other.'], text: () => <>Choose a word. The wider another word gets, the more attention it receives. This small example uses numbers written by hand.</>, Act: Attention },
   { id: 'generation', name: 'Generation', lines: ['Then it began', 'to make things.'], text: () => <>It starts with noise and removes a little at a time. Choose a number and watch it appear.</>, Act: Generate },
   { id: 'agents', name: 'Agents', lines: ['Now it takes', 'steps by itself.'], text: () => <>Look, choose, move, check, repeat. That loop is what people call an agent.</>, Act: Agent },

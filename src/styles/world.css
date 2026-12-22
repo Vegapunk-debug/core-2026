@@ -148,3 +148,9 @@
 .more { display: flex; flex-wrap: wrap; gap: 0 1.4rem; align-items: baseline; }
 .more a { padding: 0.5rem 0 0; font-weight: 650; text-decoration-thickness: 2px; text-underline-offset: 0.25em; }
 .more a:hover { text-decoration-color: var(--signal); }
+.break { display: grid; gap: 0.7rem; width: min(100%, 31rem); }
+.break label { display: grid; gap: 0.2rem; font-weight: 650; }
+.break label > span, .verdicts { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 0 1.5rem; }
+.break .figure { font: 800 1.7rem/1 'Anybody Variable', sans-serif; }
+.break input { width: 100%; height: 2.2rem; accent-color: var(--signal); cursor: ew-resize; touch-action: pan-y; }
+@media (max-width: 860px) { .break { gap: 0.45rem; } .break .figure { font-size: 1.35rem; } .break button { padding: 0.65rem 0.7rem; } }

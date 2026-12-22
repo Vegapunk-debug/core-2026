@@ -75,6 +75,7 @@ export function Story({ world, header, active }: { world: World | null; header: 
 
   const go = (i: number) => {
     const y = i * innerHeight * LENGTH
+    if (flat) { root.current!.querySelectorAll('.scene')[i].scrollIntoView(); return }
     if (lenis.current) lenis.current.scrollTo(y, { duration: 1.6 }); else scrollTo(0, y)
   }
 
@@ -87,7 +88,7 @@ export function Story({ world, header, active }: { world: World | null; header: 
           {i === 0
             ? <h1 className="title" id={`t-${id}`}>{lines.map((l) => <span key={l}>{l}</span>)}</h1>
             : <h2 className="title" id={`t-${id}`}>{lines.map((l) => <span key={l}>{l} </span>)}</h2>}
-          <div className="below"><div><p>{text()}</p><p className="more"><History scene={id} name={name} />{LAB[id] ? <a href={`./lab.html#${LAB[id]}`}>Change it in the lab</a> : null}</p></div><Act /></div>
+          <div className="below"><div><p>{text()}</p><p className="more"><History scene={id} name={name} />{LAB[id] ? <a href={`./lab.html#${LAB[id]}`}>Change it in the lab</a> : null}</p></div><Act go={(to) => go(SCENES.findIndex((s) => s.id === to))} /></div>
         </section>
       ))}
       {flat ? null : (
