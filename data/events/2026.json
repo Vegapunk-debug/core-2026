@@ -126,6 +126,28 @@
     "verifiedAt": "2026-12-22"
   },
   {
+    "id": "openai-for-india",
+    "date": "2026-02-18",
+    "datePrecision": "day",
+    "title": "OpenAI announces a programme for India",
+    "summary": "Launched at the Delhi summit with Indian partners. OpenAI said India had more than 100 million weekly ChatGPT users.",
+    "category": "business",
+    "entities": [
+      "OpenAI",
+      "India"
+    ],
+    "impact": "It shows how large India already is as a place where AI is used, not only built.",
+    "sources": [
+      {
+        "url": "https://openai.com/index/openai-for-india",
+        "kind": "primary"
+      }
+    ],
+    "vendorClaim": true,
+    "confidence": "high",
+    "verifiedAt": "2026-12-22"
+  },
+  {
     "id": "gpt-5-4",
     "date": "2026-03-05",
     "datePrecision": "day",
