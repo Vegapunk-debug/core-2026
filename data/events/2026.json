@@ -1,0 +1,506 @@
+[
+  {
+    "id": "chatgpt-health",
+    "date": "2026-01-07",
+    "datePrecision": "day",
+    "title": "OpenAI introduces ChatGPT Health",
+    "summary": "A separate space in ChatGPT where people can connect medical records and wellness apps and ask questions about their own health.",
+    "category": "product",
+    "entities": [
+      "OpenAI"
+    ],
+    "impact": "Health questions were already common in ChatGPT. This raised the stakes on privacy and on getting answers right.",
+    "sources": [
+      {
+        "url": "https://openai.com/index/introducing-chatgpt-health",
+        "kind": "primary"
+      }
+    ],
+    "vendorClaim": true,
+    "confidence": "high",
+    "verifiedAt": "2026-12-22"
+  },
+  {
+    "id": "claude-constitution",
+    "date": "2026-01-22",
+    "datePrecision": "day",
+    "title": "Anthropic publishes a new constitution for Claude",
+    "summary": "A long public document describing how the company wants its AI model to behave and why. Anyone may reuse it.",
+    "category": "safety",
+    "entities": [
+      "Anthropic"
+    ],
+    "impact": "It lets outsiders read, question and compare the values a company says it is training into its AI.",
+    "sources": [
+      {
+        "url": "https://www.anthropic.com/news/claude-new-constitution",
+        "kind": "primary"
+      }
+    ],
+    "vendorClaim": true,
+    "confidence": "high",
+    "verifiedAt": "2026-12-22"
+  },
+  {
+    "id": "claude-opus-4-6",
+    "date": "2026-02-05",
+    "datePrecision": "day",
+    "title": "Anthropic releases Claude Opus 4.6",
+    "summary": "A model aimed at longer coding and office tasks, able to take in up to a million tokens (small chunks of text) at once in a test version.",
+    "category": "model",
+    "entities": [
+      "Anthropic"
+    ],
+    "impact": "Models were being built to stay on one job for longer, not just to answer a question.",
+    "sources": [
+      {
+        "url": "https://www.anthropic.com/news/claude-opus-4-6",
+        "kind": "primary"
+      }
+    ],
+    "vendorClaim": true,
+    "confidence": "high",
+    "verifiedAt": "2026-12-22"
+  },
+  {
+    "id": "gpt-5-3-codex",
+    "date": "2026-02-05",
+    "datePrecision": "day",
+    "title": "OpenAI releases GPT-5.3-Codex",
+    "summary": "A coding model that OpenAI says helped its own team debug the model’s training and manage its release.",
+    "category": "model",
+    "entities": [
+      "OpenAI"
+    ],
+    "impact": "A company said openly that its AI had helped to build itself, which is one reason people watch the speed of progress.",
+    "sources": [
+      {
+        "url": "https://openai.com/index/introducing-gpt-5-3-codex",
+        "kind": "primary"
+      }
+    ],
+    "vendorClaim": true,
+    "confidence": "high",
+    "verifiedAt": "2026-12-22"
+  },
+  {
+    "id": "gpt-5-4",
+    "date": "2026-03-05",
+    "datePrecision": "day",
+    "title": "OpenAI releases GPT-5.4",
+    "summary": "A model for professional work that can show its plan first, so a person can change its direction part-way through.",
+    "category": "model",
+    "entities": [
+      "OpenAI"
+    ],
+    "impact": "Seeing the plan early makes it easier to catch a mistake before the work is finished.",
+    "sources": [
+      {
+        "url": "https://openai.com/index/introducing-gpt-5-4",
+        "kind": "primary"
+      }
+    ],
+    "vendorClaim": true,
+    "confidence": "high",
+    "verifiedAt": "2026-12-22"
+  },
+  {
+    "id": "anthropic-supply-chain-risk",
+    "date": "2026-03-05",
+    "datePrecision": "day",
+    "title": "Anthropic says it will challenge a U.S. supply chain risk label",
+    "summary": "Anthropic said it had received a letter on 4 March from the U.S. Department of War naming it a supply chain risk, and that it would go to court.",
+    "category": "policy",
+    "entities": [
+      "Anthropic",
+      "U.S. Department of War"
+    ],
+    "impact": "It turned a disagreement between an AI company and a government into a legal fight. This entry rests on the company’s account.",
+    "sources": [
+      {
+        "url": "https://www.anthropic.com/news/where-stand-department-war",
+        "kind": "primary"
+      }
+    ],
+    "vendorClaim": true,
+    "confidence": "medium",
+    "verifiedAt": "2026-12-22"
+  },
+  {
+    "id": "claude-opus-4-7",
+    "date": "2026-04-16",
+    "datePrecision": "day",
+    "title": "Anthropic releases Claude Opus 4.7",
+    "summary": "A model with better coding and sharper vision. Anthropic also said it was less capable overall than its unreleased Claude Mythos Preview.",
+    "category": "model",
+    "entities": [
+      "Anthropic"
+    ],
+    "impact": "The best model a company had and the best model the public could use were no longer the same thing.",
+    "sources": [
+      {
+        "url": "https://www.anthropic.com/news/claude-opus-4-7",
+        "kind": "primary"
+      }
+    ],
+    "vendorClaim": true,
+    "confidence": "high",
+    "verifiedAt": "2026-12-22"
+  },
+  {
+    "id": "gpt-5-5",
+    "date": "2026-04-23",
+    "datePrecision": "day",
+    "title": "OpenAI releases GPT-5.5",
+    "summary": "A model described as able to take a messy task with several parts, plan it, use tools and check its own work.",
+    "category": "model",
+    "entities": [
+      "OpenAI"
+    ],
+    "impact": "The way people used AI was shifting from asking questions to handing over jobs.",
+    "sources": [
+      {
+        "url": "https://openai.com/index/introducing-gpt-5-5",
+        "kind": "primary"
+      }
+    ],
+    "vendorClaim": true,
+    "confidence": "high",
+    "verifiedAt": "2026-12-22"
+  },
+  {
+    "id": "deepseek-v4-preview",
+    "date": "2026-04-24",
+    "datePrecision": "day",
+    "title": "DeepSeek releases V4 Preview for anyone to download",
+    "summary": "The Chinese company published two models openly. The larger has 1.6 trillion parameters (adjustable numbers) but uses 49 billion at a time.",
+    "category": "model",
+    "entities": [
+      "DeepSeek"
+    ],
+    "impact": "Open models let people run and study AI without depending on a single company’s service.",
+    "sources": [
+      {
+        "url": "https://api-docs.deepseek.com/news/news260424",
+        "kind": "primary"
+      }
+    ],
+    "vendorClaim": true,
+    "confidence": "high",
+    "verifiedAt": "2026-12-22"
+  },
+  {
+    "id": "eu-ai-omnibus-agreement",
+    "date": "2026-05-07",
+    "datePrecision": "day",
+    "title": "The EU agrees to simplify and delay parts of its AI law",
+    "summary": "Negotiators reached a political deal on changes to the AI Act, including more time before the high-risk rules apply.",
+    "category": "policy",
+    "entities": [
+      "European Union"
+    ],
+    "impact": "Companies got longer to prepare. People affected by high-risk AI will wait longer for the full protections.",
+    "sources": [
+      {
+        "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+        "kind": "primary"
+      }
+    ],
+    "vendorClaim": false,
+    "confidence": "high",
+    "verifiedAt": "2026-12-22"
+  },
+  {
+    "id": "claude-fable-5",
+    "date": "2026-06-09",
+    "datePrecision": "day",
+    "title": "Anthropic launches Claude Fable 5 and Claude Mythos 5",
+    "summary": "Fable 5 was offered for general use with extra safeguards, because Anthropic said its abilities could be misused in areas such as cybersecurity.",
+    "category": "model",
+    "entities": [
+      "Anthropic"
+    ],
+    "impact": "Stronger models came with more limits on what they would help with.",
+    "sources": [
+      {
+        "url": "https://www.anthropic.com/news/claude-fable-5-mythos-5",
+        "kind": "primary"
+      }
+    ],
+    "vendorClaim": true,
+    "confidence": "high",
+    "verifiedAt": "2026-12-22"
+  },
+  {
+    "id": "fable-export-controls",
+    "date": "2026-06-12",
+    "datePrecision": "day",
+    "title": "U.S. export controls take two new AI models offline",
+    "summary": "The U.S. government restricted foreign access to Fable 5 and Mythos 5. Anthropic could not check nationality in real time, so it paused both for everyone.",
+    "category": "policy",
+    "entities": [
+      "Anthropic",
+      "U.S. government"
+    ],
+    "impact": "People who relied on a tool lost it overnight because of a government order.",
+    "sources": [
+      {
+        "url": "https://www.anthropic.com/news/redeploying-fable-5",
+        "kind": "primary"
+      }
+    ],
+    "vendorClaim": false,
+    "confidence": "medium",
+    "verifiedAt": "2026-12-22"
+  },
+  {
+    "id": "fable-controls-lifted",
+    "date": "2026-06-30",
+    "datePrecision": "day",
+    "title": "The export controls are lifted",
+    "summary": "Anthropic said the restrictions on Fable 5 and Mythos 5 had ended and that Fable 5 would return on 1 July.",
+    "category": "policy",
+    "entities": [
+      "Anthropic",
+      "U.S. government"
+    ],
+    "impact": "The pause lasted under three weeks, but it showed that access to AI can depend on politics.",
+    "sources": [
+      {
+        "url": "https://www.anthropic.com/news/redeploying-fable-5",
+        "kind": "primary"
+      }
+    ],
+    "vendorClaim": false,
+    "confidence": "medium",
+    "verifiedAt": "2026-12-22"
+  },
+  {
+    "id": "gpt-5-6",
+    "date": "2026-07-09",
+    "datePrecision": "day",
+    "title": "OpenAI releases the GPT-5.6 family",
+    "summary": "Three models at different prices: Sol for hard work, Terra for everyday work and Luna for the lowest cost. A limited preview came first.",
+    "category": "model",
+    "entities": [
+      "OpenAI"
+    ],
+    "impact": "Choosing AI became more like choosing a vehicle: pick the size and cost that fit the job.",
+    "sources": [
+      {
+        "url": "https://openai.com/index/gpt-5-6",
+        "kind": "primary"
+      }
+    ],
+    "vendorClaim": true,
+    "confidence": "high",
+    "verifiedAt": "2026-12-22"
+  },
+  {
+    "id": "claude-opus-5",
+    "date": "2026-07-24",
+    "datePrecision": "day",
+    "title": "Anthropic releases Claude Opus 5",
+    "summary": "A model Anthropic describes as close to Fable 5 in ability at half the price.",
+    "category": "model",
+    "entities": [
+      "Anthropic"
+    ],
+    "impact": "Abilities that were expensive in June cost much less by late July.",
+    "sources": [
+      {
+        "url": "https://www.anthropic.com/news/claude-opus-5",
+        "kind": "primary"
+      }
+    ],
+    "vendorClaim": true,
+    "confidence": "high",
+    "verifiedAt": "2026-12-22"
+  },
+  {
+    "id": "eu-ai-omnibus-in-force",
+    "date": "2026-07-27",
+    "datePrecision": "day",
+    "title": "The EU’s changes to its AI law take effect",
+    "summary": "The new dates became law: December 2027 for high-risk uses such as hiring and education, and August 2028 for AI built into products such as lifts and toys.",
+    "category": "policy",
+    "entities": [
+      "European Union"
+    ],
+    "impact": "There are now fixed dates to plan around.",
+    "sources": [
+      {
+        "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+        "kind": "primary"
+      }
+    ],
+    "vendorClaim": false,
+    "confidence": "high",
+    "verifiedAt": "2026-12-22"
+  },
+  {
+    "id": "eu-ai-act-applies",
+    "date": "2026-08-02",
+    "datePrecision": "day",
+    "title": "The EU AI Act becomes applicable, with exceptions",
+    "summary": "National authorities and the EU’s AI Office became responsible for enforcing the law. Some high-risk rules were given later dates.",
+    "category": "policy",
+    "entities": [
+      "European Union"
+    ],
+    "impact": "AI used in Europe now falls under a dedicated law with people in charge of enforcing it.",
+    "sources": [
+      {
+        "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+        "kind": "primary"
+      }
+    ],
+    "vendorClaim": false,
+    "confidence": "high",
+    "verifiedAt": "2026-12-22"
+  },
+  {
+    "id": "gpt-6-astra",
+    "date": "2026-09-03",
+    "datePrecision": "day",
+    "title": "OpenAI introduces GPT-6 Astra",
+    "summary": "OpenAI’s new flagship model, released first to a limited set of organisations. OpenAI reported near-perfect scores on several hard tests.",
+    "category": "model",
+    "entities": [
+      "OpenAI"
+    ],
+    "impact": "When a model tops out a test, the test stops telling us much, so new ones are needed.",
+    "sources": [
+      {
+        "url": "https://openai.com/index/gpt-6-astra",
+        "kind": "primary"
+      },
+      {
+        "url": "https://openai.com/news/rss.xml",
+        "kind": "primary"
+      }
+    ],
+    "vendorClaim": true,
+    "confidence": "high",
+    "verifiedAt": "2026-12-22"
+  },
+  {
+    "id": "gpt-6-1-sol",
+    "date": "2026-09-29",
+    "datePrecision": "day",
+    "title": "OpenAI releases GPT-6.1 Sol",
+    "summary": "A model OpenAI says nearly matches GPT-6 Astra on several kinds of work at one-fifth of the price per token.",
+    "category": "model",
+    "entities": [
+      "OpenAI"
+    ],
+    "impact": "Falling prices decide which AI ideas a student or small business can afford to try.",
+    "sources": [
+      {
+        "url": "https://openai.com/index/introducing-gpt-6-1-sol",
+        "kind": "primary"
+      },
+      {
+        "url": "https://openai.com/news/rss.xml",
+        "kind": "primary"
+      }
+    ],
+    "vendorClaim": true,
+    "confidence": "high",
+    "verifiedAt": "2026-12-22"
+  },
+  {
+    "id": "gpt-6-for-everyone",
+    "date": "2026-10-07",
+    "datePrecision": "day",
+    "title": "GPT-6 reaches all ChatGPT users",
+    "summary": "OpenAI brought a GPT-6 model to everyone on ChatGPT, with answers that can appear as small interactive tools instead of plain text.",
+    "category": "product",
+    "entities": [
+      "OpenAI"
+    ],
+    "impact": "OpenAI said more than 1.2 billion people were using ChatGPT each week, so the change reached a huge audience.",
+    "sources": [
+      {
+        "url": "https://openai.com/index/gpt-6-for-everyone",
+        "kind": "primary"
+      }
+    ],
+    "vendorClaim": true,
+    "confidence": "high",
+    "verifiedAt": "2026-12-22"
+  },
+  {
+    "id": "gpt-6-2",
+    "date": "2026-11-17",
+    "datePrecision": "day",
+    "title": "OpenAI releases GPT-6.2 Astra and Sol",
+    "summary": "Two updated models focused on professional documents, spreadsheets, slides and code.",
+    "category": "model",
+    "entities": [
+      "OpenAI"
+    ],
+    "impact": "The updates targeted the kind of files many office workers make every day.",
+    "sources": [
+      {
+        "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
+        "kind": "primary"
+      },
+      {
+        "url": "https://openai.com/news/rss.xml",
+        "kind": "primary"
+      }
+    ],
+    "vendorClaim": true,
+    "confidence": "high",
+    "verifiedAt": "2026-12-22"
+  },
+  {
+    "id": "gpt-6-3-astra",
+    "date": "2026-12-11",
+    "datePrecision": "day",
+    "title": "OpenAI releases GPT-6.3 Astra",
+    "summary": "A new flagship model. OpenAI’s own comparison table shows it ahead of rivals on some tests and behind on others.",
+    "category": "model",
+    "entities": [
+      "OpenAI"
+    ],
+    "impact": "No single model led every test, so the best choice still depended on the job.",
+    "sources": [
+      {
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+        "kind": "primary"
+      },
+      {
+        "url": "https://openai.com/news/rss.xml",
+        "kind": "primary"
+      }
+    ],
+    "vendorClaim": true,
+    "confidence": "high",
+    "verifiedAt": "2026-12-22"
+  },
+  {
+    "id": "deepseek-v4-1-flash-1214",
+    "date": "2026-12-14",
+    "datePrecision": "day",
+    "title": "DeepSeek updates V4.1 Flash",
+    "summary": "An update aimed at long computer tasks. DeepSeek says the model was trained on both NVIDIA and Huawei Ascend chips.",
+    "category": "model",
+    "entities": [
+      "DeepSeek",
+      "NVIDIA",
+      "Huawei"
+    ],
+    "impact": "Training on more than one maker’s chips matters when access to chips is limited.",
+    "sources": [
+      {
+        "url": "https://api-docs.deepseek.com/updates/",
+        "kind": "primary"
+      }
+    ],
+    "vendorClaim": true,
+    "confidence": "high",
+    "verifiedAt": "2026-12-22"
+  }
+]
