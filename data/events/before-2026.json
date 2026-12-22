@@ -196,6 +196,27 @@
     "verifiedAt": "2026-12-22"
   },
   {
+    "id": "dqn-atari",
+    "date": "2013-12-19",
+    "datePrecision": "day",
+    "title": "One program learns seven Atari games from the screen",
+    "summary": "DeepMind trained a network to play Atari 2600 games using only the pixels and the score.",
+    "category": "research",
+    "entities": [
+      "DeepMind"
+    ],
+    "impact": "It joined deep learning with learning by trial and error, the pairing that later beat champions at Go.",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/1312.5602",
+        "kind": "primary"
+      }
+    ],
+    "vendorClaim": false,
+    "confidence": "high",
+    "verifiedAt": "2026-12-22"
+  },
+  {
     "id": "alphago-nature",
     "date": "2016-01-27",
     "datePrecision": "day",
