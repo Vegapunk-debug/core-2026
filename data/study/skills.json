@@ -548,5 +548,73 @@
         "why": "You can only go back to something you kept."
       }
     ]
+  },
+  {
+    "id": "evaluation",
+    "name": "Evaluation",
+    "at": [
+      4,
+      1
+    ],
+    "needs": [
+      "ml"
+    ],
+    "plain": "Decide what good means before you look at results. Then measure it the same way every time.",
+    "resources": [
+      {
+        "name": "Your AI Product Needs Evals",
+        "url": "https://hamel.dev/blog/posts/evals/"
+      },
+      {
+        "name": "scikit-learn: metrics and scoring",
+        "url": "https://scikit-learn.org/stable/modules/model_evaluation.html"
+      }
+    ],
+    "exercises": [
+      "Write 30 test questions with answers before choosing a model.",
+      "Grade 20 answers by hand, wait a day, then grade them again."
+    ],
+    "project": "A test set and a script that compares two models on your own task.",
+    "check": "Someone else can run your test and reach the same conclusion.",
+    "cards": [
+      {
+        "ask": "What is a golden set?",
+        "answer": "Examples with trusted answers, used for every comparison."
+      },
+      {
+        "ask": "What is the risk of a model as judge?",
+        "answer": "It can prefer certain styles or positions, so check it against people."
+      },
+      {
+        "ask": "Why report a range?",
+        "answer": "A small test can differ by luck alone."
+      },
+      {
+        "ask": "What is contamination?",
+        "answer": "Test questions that were already in the training data."
+      }
+    ],
+    "quiz": [
+      {
+        "ask": "Model A gets 41 of 50 and model B gets 42 of 50. Which is better?",
+        "options": [
+          "B",
+          "A",
+          "You cannot tell yet"
+        ],
+        "answer": 2,
+        "why": "One question is within luck on a test this small."
+      },
+      {
+        "ask": "Your judge model prefers longer answers. What do you do?",
+        "options": [
+          "Accept it",
+          "Compare it with human grades and adjust",
+          "Write longer answers"
+        ],
+        "answer": 1,
+        "why": "A judge has to be tested too."
+      }
+    ]
   }
 ]
