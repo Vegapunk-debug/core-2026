@@ -267,5 +267,77 @@
         "why": "It memorised rather than learned."
       }
     ]
+  },
+  {
+    "id": "dl",
+    "name": "Deep learning",
+    "at": [
+      3,
+      -1
+    ],
+    "needs": [
+      "ml"
+    ],
+    "plain": "Stack simple layers and let the error adjust every number a little. Depth lets it build complex ideas from small ones.",
+    "resources": [
+      {
+        "name": "Neural Networks: Zero to Hero",
+        "url": "https://karpathy.ai/zero-to-hero.html"
+      },
+      {
+        "name": "Practical Deep Learning for Coders",
+        "url": "https://course.fast.ai/"
+      },
+      {
+        "name": "Dive into Deep Learning",
+        "url": "https://d2l.ai/"
+      }
+    ],
+    "exercises": [
+      "Write backpropagation for two layers without a library.",
+      "Make a network memorise ten examples to prove the loop works."
+    ],
+    "project": "An image classifier trained from scratch, with its training curves explained.",
+    "check": "You can find why a network is not learning by checking one thing at a time.",
+    "cards": [
+      {
+        "ask": "What does backpropagation compute?",
+        "answer": "How much each number contributed to the error."
+      },
+      {
+        "ask": "Why are activation functions needed?",
+        "answer": "Without them, many layers act like one."
+      },
+      {
+        "ask": "What does a high learning rate risk?",
+        "answer": "Jumping past good values, or growing without limit."
+      },
+      {
+        "ask": "What does dropout do?",
+        "answer": "It switches off random units in training so the network does not rely on a few."
+      }
+    ],
+    "quiz": [
+      {
+        "ask": "The loss becomes 'not a number' after a few steps. What do you try first?",
+        "options": [
+          "More layers",
+          "A lower learning rate",
+          "More data"
+        ],
+        "answer": 1,
+        "why": "Steps that are too large often make values explode."
+      },
+      {
+        "ask": "Why add a skip connection?",
+        "options": [
+          "To use less memory",
+          "To let the signal and gradient pass more easily",
+          "To remove noise"
+        ],
+        "answer": 1,
+        "why": "It gives gradients a direct path through deep networks."
+      }
+    ]
   }
 ]
