@@ -9,6 +9,8 @@ import { SCENES } from './scenes.tsx'
 import { Still } from './still.tsx'
 
 const LENGTH = 1.7
+/** The experiment that goes deeper into each scene. */
+const LAB: Record<string, string> = { learning: 'training', attention: 'attention', agents: 'agent' }
 const calm = matchMedia('(prefers-reduced-motion: reduce)')
 
 /** Sets each headline as large as its longest line allows, at its widest letters. */
@@ -85,7 +87,7 @@ export function Story({ world, header, active }: { world: World | null; header: 
           {i === 0
             ? <h1 className="title" id={`t-${id}`}>{lines.map((l) => <span key={l}>{l}</span>)}</h1>
             : <h2 className="title" id={`t-${id}`}>{lines.map((l) => <span key={l}>{l} </span>)}</h2>}
-          <div className="below"><div><p>{text()}</p><History scene={id} name={name} /></div><Act /></div>
+          <div className="below"><div><p>{text()}</p><p className="more"><History scene={id} name={name} />{LAB[id] ? <a href={`./lab.html#${LAB[id]}`}>Change it in the lab</a> : null}</p></div><Act /></div>
         </section>
       ))}
       {flat ? null : (

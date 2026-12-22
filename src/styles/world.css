@@ -17,7 +17,7 @@
 .below > a, .below > button { margin: 0; }
 .below { display: flex; justify-content: space-between; align-items: end; gap: 1rem 3rem; margin-top: 1.3rem; }
 .below > div:first-child { max-width: 34rem; }
-.below > div:first-child > p { font-size: clamp(1.05rem, 1.35vw, 1.35rem); line-height: 1.4; }
+.below > div:first-child > p:first-child { font-size: clamp(1.05rem, 1.35vw, 1.35rem); line-height: 1.4; }
 .on .below > * { pointer-events: auto; }
 .act { display: flex; flex-wrap: wrap; align-items: center; gap: 0.7rem 1rem; }
 .hint { opacity: 0.85; }
@@ -145,3 +145,6 @@
 .words-list > div:hover dt { font-variation-settings: 'wdth' 125; }
 .words-list dd span { display: block; margin-top: 0.3rem; font-size: 0.95rem; }
 @media (prefers-reduced-motion: reduce) { .words-list dt { transition: none; } }
+.more { display: flex; flex-wrap: wrap; gap: 0 1.4rem; align-items: baseline; }
+.more a { padding: 0.5rem 0 0; font-weight: 650; text-decoration-thickness: 2px; text-underline-offset: 0.25em; }
+.more a:hover { text-decoration-color: var(--signal); }
