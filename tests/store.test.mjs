@@ -12,3 +12,12 @@ test('unrelated or damaged files are refused', () => {
     assert.equal(parsePersonal(bad), null, bad)
   }
 })
+
+test('older exports without ideas or cards still open', () => {
+  const { ideas, cards, ...old } = blank()
+  assert.deepEqual(parsePersonal(JSON.stringify(old)), { ...old, ideas, cards })
+})
+test('broken ideas and cards are refused', () => {
+  assert.equal(parsePersonal(JSON.stringify({ ...blank(), ideas: [{ name: 'x', answers: { pain: 9 } }] })), null)
+  assert.equal(parsePersonal(JSON.stringify({ ...blank(), cards: { a: { step: 1, due: 'soon' } } })), null)
+})
