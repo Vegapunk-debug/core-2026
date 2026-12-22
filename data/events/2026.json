@@ -191,6 +191,30 @@
     "verifiedAt": "2026-12-22"
   },
   {
+    "id": "distillation-attacks",
+    "date": "2026-02-23",
+    "datePrecision": "day",
+    "title": "Anthropic says rivals copied its model at scale",
+    "summary": "Anthropic accused DeepSeek, Moonshot and MiniMax of running large campaigns to train their models on Claude's answers.",
+    "category": "safety",
+    "entities": [
+      "Anthropic",
+      "DeepSeek",
+      "Moonshot AI",
+      "MiniMax"
+    ],
+    "impact": "Copying a model through its answers became a trade and security argument. This is one company's account.",
+    "sources": [
+      {
+        "url": "https://www.anthropic.com/news/detecting-and-preventing-distillation-attacks",
+        "kind": "primary"
+      }
+    ],
+    "vendorClaim": true,
+    "confidence": "high",
+    "verifiedAt": "2026-12-22"
+  },
+  {
     "id": "gpt-5-4",
     "date": "2026-03-05",
     "datePrecision": "day",
