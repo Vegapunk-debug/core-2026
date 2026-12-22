@@ -339,5 +339,77 @@
         "why": "It gives gradients a direct path through deep networks."
       }
     ]
+  },
+  {
+    "id": "llms",
+    "name": "Language models",
+    "at": [
+      4,
+      -1
+    ],
+    "needs": [
+      "dl"
+    ],
+    "plain": "Predict the next piece of text, many times. Attention decides which earlier pieces matter.",
+    "resources": [
+      {
+        "name": "The Illustrated Transformer",
+        "url": "https://jalammar.github.io/illustrated-transformer/"
+      },
+      {
+        "name": "Hugging Face LLM course",
+        "url": "https://huggingface.co/learn/llm-course/chapter1/1"
+      },
+      {
+        "name": "Stanford CS224N",
+        "url": "https://web.stanford.edu/class/cs224n/"
+      }
+    ],
+    "exercises": [
+      "Build a tokenizer and compare its pieces with a real one.",
+      "Answer 20 questions with and without retrieval, and count mistakes."
+    ],
+    "project": "A question answerer that quotes its source and admits when it has none.",
+    "check": "You can trace one word from text to tokens to attention to an answer.",
+    "cards": [
+      {
+        "ask": "What is a token?",
+        "answer": "A piece of text that a model reads as one unit."
+      },
+      {
+        "ask": "What does temperature change?",
+        "answer": "How evenly the next word is chosen."
+      },
+      {
+        "ask": "What does retrieval add?",
+        "answer": "Text found at question time, so the answer can rest on a source."
+      },
+      {
+        "ask": "What does LoRA train?",
+        "answer": "A few small added matrices, while the original weights stay fixed."
+      }
+    ],
+    "quiz": [
+      {
+        "ask": "Why can a model state something false with confidence?",
+        "options": [
+          "It lies on purpose",
+          "It predicts likely text, not checked facts",
+          "Its memory is full"
+        ],
+        "answer": 1,
+        "why": "Likely and true are different things."
+      },
+      {
+        "ask": "What does a causal mask hide?",
+        "options": [
+          "Later words",
+          "Rare words",
+          "Punctuation"
+        ],
+        "answer": 0,
+        "why": "While writing, the later words do not exist yet."
+      }
+    ]
   }
 ]
