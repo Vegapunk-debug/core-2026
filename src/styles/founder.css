@@ -17,3 +17,10 @@
 .huge span { font-size: 0.14em; letter-spacing: 0; }
 .warning { border-left: 14px solid var(--signal); padding-left: 0.9rem; font-weight: 600; }
 @media (min-width: 861px) { .verdict { position: sticky; top: 6rem; } }
+.sheet .titles li { max-width: none; }
+.titles button { width: 100%; text-align: left; border: 0; border-top: 1.5px solid var(--ink); padding: 0.55rem 0; font: 700 clamp(1.1rem, 1.7vw, 1.5rem)/1.15 'Anybody Variable', sans-serif; font-variation-settings: 'wdth' 78; transition: font-variation-settings 0.3s, padding 0.3s; }
+.titles button:hover { background: none; color: inherit; font-variation-settings: 'wdth' 92; }
+.titles button[aria-pressed='true'] { background: var(--signal); color: var(--ink); padding: 0.8rem 0.7rem; font-variation-settings: 'wdth' 100; }
+.facts-sheet { display: grid; grid-template-columns: 9.5rem 1fr; gap: 0.6rem 1rem; margin: 0; }
+@media (max-width: 860px) { .facts-sheet { grid-template-columns: 1fr; gap: 0.1rem; } .facts-sheet dd { margin-bottom: 0.6rem; } }
+@media (prefers-reduced-motion: reduce) { .titles button { transition: none; } }
