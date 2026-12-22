@@ -11,3 +11,10 @@
 .options .right:disabled { background: var(--ink); color: var(--paper); }
 .options .wrong:disabled { text-decoration: line-through; text-decoration-thickness: 2px; }
 .thirds h3 { font-size: 1.2rem; line-height: 1.25; }
+.flash { background: var(--signal); padding: clamp(1.2rem, 4vw, 3.5rem); min-height: 24rem; display: grid; gap: 1.2rem; align-content: space-between; }
+.sheet section .flash p { max-width: 24ch; }
+.sheet section .flash p:not(.title) { max-width: 40rem; }
+.flash .title { font-size: clamp(2rem, 5.4vw, 5rem); line-height: 0.98; }
+.flash button { background: var(--ink); color: var(--paper); font-weight: 650; padding: 0.7rem 1.2rem; }
+.flash button:hover { background: var(--paper); color: var(--ink); }
+.flash :focus-visible { outline-color: var(--ink); }
