@@ -729,6 +729,28 @@
     "verifiedAt": "2026-12-22"
   },
   {
+    "id": "bletchley-declaration",
+    "date": "2023-11-01",
+    "datePrecision": "day",
+    "title": "Countries agree that advanced AI carries serious risks",
+    "summary": "Governments meeting at Bletchley Park in the UK signed a shared statement on understanding and managing the risks of the most capable AI.",
+    "category": "policy",
+    "entities": [
+      "United Kingdom",
+      "28 countries and the EU"
+    ],
+    "impact": "It was an early joint statement on advanced AI signed by both the United States and China.",
+    "sources": [
+      {
+        "url": "https://www.gov.uk/government/publications/ai-safety-summit-2023-the-bletchley-declaration/the-bletchley-declaration-by-countries-attending-the-ai-safety-summit-1-2-november-2023",
+        "kind": "primary"
+      }
+    ],
+    "vendorClaim": false,
+    "confidence": "high",
+    "verifiedAt": "2026-12-22"
+  },
+  {
     "id": "nobel-physics-2024",
     "date": "2024-10-08",
     "datePrecision": "day",
