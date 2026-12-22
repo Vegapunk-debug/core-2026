@@ -22,6 +22,7 @@ The home page is one mesh of tiles. On a strong computer there are 52,650, one f
 - **One clock.** GSAP's ticker drives scrolling, type and the scene, so they never drift apart.
 - **Shapes are lists of numbers.** The graphics card moves tiles between two lists, so a scene change costs almost nothing.
 - **A flying tile makes a whole turn or none.** Part of a turn would leave it tilted.
+- **Breaking the AI is real.** `src/brain/damage.ts` sets the chosen numbers to zero and runs the same network again. On a strong computer each floor tile that drops is one number switched off.
 - **Quality adapts.** The tile count is chosen at the start, and the resolution drops if frames are slow.
 - **Content pages do not load Three.js.** They draw their opening shape on an ordinary canvas.
 - **No 3D is a real version.** It uses pictures of the scenes and the same controls. Add `?flat` to see it.

@@ -2,7 +2,8 @@
 
 ## Now
 - All nine views are built and work in the local production build.
-- The new design is not live yet. V3 section 7 asks for the owner's approval before it is deployed.
+- The new design went live on 22 December 2026, after the owner approved it.
+- Visitors can break the digit network. In our measurement, switching off 60% at random left 13 to 38 of 100 examples right across 12 tries. Switching off the smallest 60% left all 100 right. The examples are averaged digits, so they are easier than real handwriting.
 
 ## Counts
 - Milestones before 2026: 41

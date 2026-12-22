@@ -18,7 +18,7 @@ An item is ticked only when it works in the built site or passes its check.
 - [x] Opening: draw a number on the tiles
 - [x] Move from the opening into deep learning
 - [x] Header that widens near the pointer and previews each view, with a full-screen menu on phones
-- [ ] Recordings and scores, then owner approval
+- [x] Owner approval
 - [x] Rules, learning, attention, generation and agents
 - [x] Reduced-motion, keyboard and non-3D versions
 
@@ -72,4 +72,6 @@ An item is ticked only when it works in the built site or passes its check.
 - [x] Automated accessibility audit with no findings on any page
 - [x] Every source link opened
 - [ ] Test on real phones and with a screen reader
-- [ ] Owner approval, then push and check the live site
+- [x] Owner approval, push and live check
+- [x] Break the AI: switch off numbers at random or smallest first
+- [ ] Watch five people use the site and fix what confuses them

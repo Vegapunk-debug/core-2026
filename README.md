@@ -8,7 +8,7 @@ Draw a number and watch a real AI read it. Then see how AI started, how it works
 
 | Page | What you can do |
 | --- | --- |
-| Story | Scroll through nine scenes made from the same tiles, each with its real history |
+| Story | Scroll through nine scenes made from the same tiles, each with its real history. Draw a number, then switch off parts of the AI until it fails |
 | 2026 | Walk through 61 events, month by month |
 | Atlas | Tell 25 types of AI apart, and look up 32 words |
 | Lab | Change eight experiments that run in your browser |
