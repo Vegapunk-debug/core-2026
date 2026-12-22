@@ -449,6 +449,31 @@
     "verifiedAt": "2026-12-22"
   },
   {
+    "id": "colorado-ai-law",
+    "date": "2026-05",
+    "datePrecision": "month",
+    "title": "Colorado rewrites its AI law",
+    "summary": "The state replaced its 2024 act with new rules for automated systems used in important decisions about people.",
+    "category": "policy",
+    "entities": [
+      "Colorado"
+    ],
+    "impact": "It is due to take effect on 1 January 2027, so companies outside the state are watching it too.",
+    "sources": [
+      {
+        "url": "https://leg.colorado.gov/bills/sb26-189",
+        "kind": "primary"
+      },
+      {
+        "url": "https://crimsonumbrella.com/insights/state-ai-laws-in-2027",
+        "kind": "secondary"
+      }
+    ],
+    "vendorClaim": false,
+    "confidence": "medium",
+    "verifiedAt": "2026-12-22"
+  },
+  {
     "id": "eu-ai-omnibus-agreement",
     "date": "2026-05-07",
     "datePrecision": "day",
