@@ -816,5 +816,26 @@
     "vendorClaim": false,
     "confidence": "high",
     "verifiedAt": "2026-12-22"
+  },
+  {
+    "id": "model-context-protocol",
+    "date": "2024-11-25",
+    "datePrecision": "day",
+    "title": "A shared plug for connecting AI to tools",
+    "summary": "Anthropic released the Model Context Protocol, an open standard for linking AI assistants to files, apps and data.",
+    "category": "product",
+    "entities": [
+      "Anthropic"
+    ],
+    "impact": "Before this, each connection was usually built separately. Common standards made agents easier to build.",
+    "sources": [
+      {
+        "url": "https://www.anthropic.com/news/model-context-protocol",
+        "kind": "primary"
+      }
+    ],
+    "vendorClaim": true,
+    "confidence": "high",
+    "verifiedAt": "2026-12-22"
   }
 ]
