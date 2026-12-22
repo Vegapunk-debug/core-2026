@@ -5,3 +5,5 @@
 .map > button:hover { background: var(--paper); color: var(--ink); }
 .map > button[aria-pressed='true'] { background: var(--signal); color: var(--ink); z-index: 1; }
 .turns { position: absolute; left: clamp(1rem, 4vw, 3rem); bottom: 1.2rem; display: flex; gap: 0.5rem; }
+.title { font: 820 clamp(2.4rem, 6vw, 6rem)/0.9 'Anybody Variable', sans-serif; font-variation-settings: 'wdth' 118; letter-spacing: -0.05em; }
+.skill h3 { margin-top: 0.4rem; }
