@@ -5,6 +5,7 @@ import { allNumbers, openModel } from '../src/brain/net.ts'
 import { Draft, digitOf, strengths } from '../src/world/draft.ts'
 import { makeGrid } from '../src/world/grid.ts'
 import { opening } from '../src/world/shapes/opening.ts'
+import { rules } from '../src/world/shapes/rules.ts'
 
 const net = openModel(JSON.parse(await readFile(new URL('../data/model/digits.json', import.meta.url), 'utf8')))
 const grid = makeGrid('low')
@@ -30,3 +31,4 @@ test('the floor is sound and never hands out the same tile twice', () => {
   assert.equal(new Set(taken).size, 500)
 })
 test('opening: 784 tiles invite a drawing', () => { const s = opening(grid, strength); sound(s); assert.equal(s.groups.pad.length, 784) })
+test('rules: one question leads to eight endings', () => { const s = rules(grid, strength); sound(s); assert.equal(Object.keys(s.groups).filter((g) => g.startsWith('node-3')).length, 8) })
