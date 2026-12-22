@@ -1,8 +1,8 @@
-import { CLAY, Draft, INK, SIGNAL } from '../draft.ts'
+import { CLAY, Draft, hex } from '../draft.ts'
 import type { Grid } from '../grid.ts'
 
 export const PATHS = ['slow', 'expected', 'fast'] as const
-const LEAN = [-1, 0, 1], CLIMB = [5, 13, 24], TONES = [CLAY, INK, SIGNAL]
+const LEAN = [-1, 0, 1], CLIMB = [5, 13, 24], TONES = [CLAY, hex('#6E6454'), hex('#3B342B')]
 
 /** Where a path is after a share of 2027, from 0 to 1. */
 export function pathPoint(path: number, t: number): [number, number, number] {
