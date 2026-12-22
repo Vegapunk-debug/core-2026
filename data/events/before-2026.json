@@ -431,6 +431,27 @@
     "verifiedAt": "2026-12-22"
   },
   {
+    "id": "scaling-laws",
+    "date": "2020-01-23",
+    "datePrecision": "day",
+    "title": "Bigger models improve in a predictable way",
+    "summary": "OpenAI researchers found that errors fall along smooth curves as models, data and computing power grow.",
+    "category": "research",
+    "entities": [
+      "OpenAI"
+    ],
+    "impact": "It gave companies a reason to spend far more on training, which shaped the years that followed.",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2001.08361",
+        "kind": "primary"
+      }
+    ],
+    "vendorClaim": false,
+    "confidence": "high",
+    "verifiedAt": "2026-12-22"
+  },
+  {
     "id": "gpt-3-paper",
     "date": "2020-05-28",
     "datePrecision": "day",
