@@ -43,5 +43,20 @@
       "qwen-3-8-27b"
     ],
     "trend": "open-models"
+  },
+  {
+    "id": "language-tutor",
+    "name": "Exam practice in the student's own language",
+    "user": "School students who study in a language other than English",
+    "problem": "Good practice material and explanations are mostly in English.",
+    "today": "Private tutors, printed guides, and videos that cannot answer back.",
+    "smallest": "One subject, one chapter and one language, with 50 questions checked by a teacher.",
+    "firstStep": "Give a printed version to one class and watch where they get stuck.",
+    "fails": "Mistakes in the explanations would lose the teacher's trust.",
+    "evidence": [
+      "openai-for-india",
+      "delhi-declaration"
+    ],
+    "trend": "open-models"
   }
 ]
