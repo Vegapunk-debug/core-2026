@@ -21,6 +21,27 @@
     "verifiedAt": "2026-12-22"
   },
   {
+    "id": "alphagenome-nature",
+    "date": "2026-01",
+    "datePrecision": "month",
+    "title": "AlphaGenome is published in Nature",
+    "summary": "Google DeepMind's model predicts how small changes in DNA affect the way genes are controlled. The model was made available to researchers.",
+    "category": "science",
+    "entities": [
+      "Google DeepMind"
+    ],
+    "impact": "Most of our DNA does not build proteins directly, and this helps scientists study what that part does.",
+    "sources": [
+      {
+        "url": "https://deepmind.google/blog/alphagenome-ai-for-better-understanding-the-genome/",
+        "kind": "primary"
+      }
+    ],
+    "vendorClaim": true,
+    "confidence": "high",
+    "verifiedAt": "2026-12-22"
+  },
+  {
     "id": "chatgpt-health",
     "date": "2026-01-07",
     "datePrecision": "day",
