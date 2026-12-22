@@ -1,0 +1,68 @@
+[
+  {
+    "id": "maths",
+    "name": "Maths",
+    "at": [
+      0,
+      -1
+    ],
+    "needs": [],
+    "plain": "Vectors hold data, derivatives show which way to change a number, and probability describes doubt.",
+    "resources": [
+      {
+        "name": "3Blue1Brown: linear algebra",
+        "url": "https://www.3blue1brown.com/?topic=linear-algebra"
+      },
+      {
+        "name": "Mathematics for Machine Learning",
+        "url": "https://mml-book.github.io/"
+      }
+    ],
+    "exercises": [
+      "Multiply two 3 by 3 matrices by hand, then check with NumPy.",
+      "Find the slope of (x - 3)² at x = 5, then step downhill three times."
+    ],
+    "project": "A one-page site that shows gradient descent on a curve you can edit.",
+    "check": "You can explain a gradient to a friend without using the word derivative.",
+    "cards": [
+      {
+        "ask": "What does a dot product measure?",
+        "answer": "How far two vectors point the same way, scaled by their lengths."
+      },
+      {
+        "ask": "What does a gradient point towards?",
+        "answer": "The direction in which the function rises fastest."
+      },
+      {
+        "ask": "What does Bayes' rule do?",
+        "answer": "It updates a belief after seeing evidence."
+      },
+      {
+        "ask": "What is an eigenvector?",
+        "answer": "A direction that a matrix only stretches, shrinks or flips."
+      }
+    ],
+    "quiz": [
+      {
+        "ask": "A gradient is positive. Which way should the number move to reduce the error?",
+        "options": [
+          "Up",
+          "Down",
+          "It should stay"
+        ],
+        "answer": 1,
+        "why": "Moving against the slope lowers the error."
+      },
+      {
+        "ask": "Two unit vectors have a dot product of 0. What does this mean?",
+        "options": [
+          "They are equal",
+          "They point in opposite directions",
+          "They are at right angles"
+        ],
+        "answer": 2,
+        "why": "A dot product of zero means neither points along the other."
+      }
+    ]
+  }
+]
