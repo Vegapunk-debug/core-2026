@@ -205,5 +205,20 @@
       "nvidia-rubin"
     ],
     "trend": "longer-tasks"
+  },
+  {
+    "id": "robot-practice",
+    "name": "Practice tasks for small robots",
+    "user": "School robotics clubs",
+    "problem": "Robots take a long time to program and often break during practice.",
+    "today": "Fixed kits with set exercises.",
+    "smallest": "One simulated task in the browser that a club can solve and then run on its own robot.",
+    "firstStep": "Spend an afternoon with one club and list what goes wrong first.",
+    "fails": "Clubs have small budgets and many kinds of robot.",
+    "evidence": [
+      "gemini-robotics-er-2",
+      "genie-4"
+    ],
+    "trend": "longer-tasks"
   }
 ]
