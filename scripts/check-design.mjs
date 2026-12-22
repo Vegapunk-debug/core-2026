@@ -7,7 +7,7 @@ const BANNED = [
   [/\p{Extended_Pictographic}/u, 'emoji'],
 ]
 const root = new URL('../src/', import.meta.url)
-const names = (await readdir(root, { recursive: true })).filter((n) => /\.(ts|css|html)$/.test(n))
+const names = (await readdir(root, { recursive: true })).filter((n) => /\.(tsx?|css|html)$/.test(n))
 const problems = []
 for (const name of names) {
   const text = await readFile(new URL(name, root), 'utf8')
