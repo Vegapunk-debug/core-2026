@@ -495,6 +495,28 @@
     "verifiedAt": "2026-12-22"
   },
   {
+    "id": "florida-sues-openai",
+    "date": "2026-06-01",
+    "datePrecision": "day",
+    "title": "Florida sues OpenAI and Sam Altman",
+    "summary": "The lawsuit says the company failed to warn people that ChatGPT could be dangerous and marketed it as safe.",
+    "category": "society",
+    "entities": [
+      "Florida",
+      "OpenAI"
+    ],
+    "impact": "Courts, rather than new laws, may be first to decide what AI companies owe their users. These are claims, not findings.",
+    "sources": [
+      {
+        "url": "https://www.npr.org/2026/06/01/nx-s1-5843132/openai-florida-lawsuit-safety-chatgpt",
+        "kind": "secondary"
+      }
+    ],
+    "vendorClaim": false,
+    "confidence": "high",
+    "verifiedAt": "2026-12-22"
+  },
+  {
     "id": "claude-fable-5",
     "date": "2026-06-09",
     "datePrecision": "day",
