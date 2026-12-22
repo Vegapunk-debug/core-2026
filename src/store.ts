@@ -47,9 +47,11 @@ export function save(data: Personal): boolean {
   try { localStorage.setItem(KEY, JSON.stringify(data)); return true } catch { return false }
 }
 
+export type Change = Partial<Personal> | ((now: Personal) => Partial<Personal>)
+
 /** Saves only the given fields, so two parts of a page, or two tabs, cannot undo each other's work. */
-export function update(fields: Partial<Personal>): { data: Personal; saved: boolean } {
-  const data = { ...load(), ...fields }
+export function update(change: Change): { data: Personal; saved: boolean } {
+  const now = load(), data = { ...now, ...(typeof change === 'function' ? change(now) : change) }
   return { data, saved: save(data) }
 }
 

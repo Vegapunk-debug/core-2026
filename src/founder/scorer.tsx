@@ -1,13 +1,13 @@
 import { useState } from 'react'
-import type { Personal } from '../store.ts'
+import type { Change, Personal } from '../store.ts'
 import { MEASURES, scoreIdea } from './score.ts'
 
 const middle = () => Object.fromEntries(MEASURES.map((m) => [m.id, 3]))
 
-export function Scorer({ me, change }: { me: Personal; change: (next: Partial<Personal>) => void }) {
+export function Scorer({ me, change }: { me: Personal; change: (next: Change) => void }) {
   const [name, setName] = useState(''), [answers, setAnswers] = useState<Record<string, number>>(middle)
   const { score, lines, blocker, next } = scoreIdea(answers), title = name.trim()
-  const keep = () => { change({ ideas: [...me.ideas.filter((i) => i.name !== title), { name: title, answers }] }) }
+  const keep = () => { change((now) => ({ ideas: [...now.ideas.filter((i) => i.name !== title), { name: title, answers }] })) }
   const ranked = me.ideas.map((i) => ({ ...i, score: scoreIdea(i.answers).score })).sort((a, b) => b.score - a.score)
   return (
     <section aria-labelledby="score-h">
@@ -28,7 +28,7 @@ export function Scorer({ me, change }: { me: Personal; change: (next: Partial<Pe
           <p className="answer">{next}</p>
           <ul className="bullets">{lines.map((l) => <li key={l}>{l}</li>)}</ul>
           <div className="row"><button type="button" disabled={!title} onClick={keep}>Save this idea</button>{title ? null : <span>Name it to save it</span>}</div>
-          {ranked.length ? <><h3>Your ideas</h3><ul className="levels">{ranked.map((i) => <li key={i.name}><span>{i.score}, {i.name}</span><span className="row"><button type="button" onClick={() => { setName(i.name); setAnswers(i.answers) }}>Open</button><button type="button" aria-label={`Remove ${i.name}`} onClick={() => change({ ideas: me.ideas.filter((x) => x.name !== i.name) })}>Remove</button></span></li>)}</ul></> : null}
+          {ranked.length ? <><h3>Your ideas</h3><ul className="levels">{ranked.map((i) => <li key={i.name}><span>{i.score}, {i.name}</span><span className="row"><button type="button" onClick={() => { setName(i.name); setAnswers(i.answers) }}>Open</button><button type="button" aria-label={`Remove ${i.name}`} onClick={() => change((now) => ({ ideas: now.ideas.filter((x) => x.name !== i.name) }))}>Remove</button></span></li>)}</ul></> : null}
           <p className="note">The weights are this site's judgement. The score helps you compare ideas. It does not predict success.</p>
         </div>
       </div>
