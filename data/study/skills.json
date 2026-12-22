@@ -411,5 +411,73 @@
         "why": "While writing, the later words do not exist yet."
       }
     ]
+  },
+  {
+    "id": "systems",
+    "name": "Systems",
+    "at": [
+      1,
+      2
+    ],
+    "needs": [
+      "python"
+    ],
+    "plain": "Know what happens under your code: memory, disks, networks and many things at once.",
+    "resources": [
+      {
+        "name": "Operating Systems: Three Easy Pieces",
+        "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/"
+      },
+      {
+        "name": "The Missing Semester of Your CS Education",
+        "url": "https://missing.csail.mit.edu/"
+      }
+    ],
+    "exercises": [
+      "Measure how long memory, disk and network reads take on your laptop.",
+      "Find the slowest line in a program with a profiler."
+    ],
+    "project": "A small web service that stays up when 100 people call it together.",
+    "check": "You can guess where a slow program spends its time, then prove it.",
+    "cards": [
+      {
+        "ask": "What do threads share?",
+        "answer": "Memory, which is why they can disturb each other."
+      },
+      {
+        "ask": "What is a race condition?",
+        "answer": "A result that depends on which task happens to finish first."
+      },
+      {
+        "ask": "What does a cache trade?",
+        "answer": "Memory for speed, with a risk of old data."
+      },
+      {
+        "ask": "What does an index speed up?",
+        "answer": "Finding rows, while making writes a little slower."
+      }
+    ],
+    "quiz": [
+      {
+        "ask": "Adding threads does not speed up pure Python maths in the standard build. Why?",
+        "options": [
+          "Threads are broken",
+          "One lock lets only one thread run Python code at a time",
+          "Python has no threads"
+        ],
+        "answer": 1,
+        "why": "The global interpreter lock allows one at a time in the standard build."
+      },
+      {
+        "ask": "Latency is high but the processor is idle. Where do you look first?",
+        "options": [
+          "At waiting on disk or network",
+          "At the loops",
+          "At the compiler"
+        ],
+        "answer": 0,
+        "why": "An idle processor is usually waiting for something."
+      }
+    ]
   }
 ]
