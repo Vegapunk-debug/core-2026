@@ -1,0 +1,41 @@
+[
+  {
+    "id": "recorder",
+    "name": "A black box recorder for one agent",
+    "idea": "agent-log",
+    "skills": [
+      "security",
+      "evaluation",
+      "python"
+    ],
+    "build": "Record every tool call of an agent you already have, and show it as a timeline.",
+    "proof": "A stranger can use it to find what went wrong in a broken run you recorded.",
+    "weeks": 4
+  },
+  {
+    "id": "notes",
+    "name": "Study notes that answer back, offline",
+    "idea": "local-notes",
+    "skills": [
+      "llms",
+      "evaluation",
+      "product"
+    ],
+    "build": "Answer questions from one folder on your laptop, and quote the note each answer came from.",
+    "proof": "Thirty test questions with a published score, including ten it must refuse to answer.",
+    "weeks": 5
+  },
+  {
+    "id": "reproduction",
+    "name": "One paper, rebuilt in the browser",
+    "idea": "paper-to-lab",
+    "skills": [
+      "research",
+      "dl",
+      "maths"
+    ],
+    "build": "Reproduce one result from the reading track as an experiment that anyone can change.",
+    "proof": "Your numbers beside the paper's numbers, with every difference explained.",
+    "weeks": 6
+  }
+]
