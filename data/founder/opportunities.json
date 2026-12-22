@@ -73,5 +73,20 @@
       "eu-ai-omnibus-in-force"
     ],
     "trend": "eu-delay"
+  },
+  {
+    "id": "model-switch",
+    "name": "A test kit for changing AI models",
+    "user": "Developers whose product depends on one model",
+    "problem": "Models are replaced every few weeks, and a switch can break things quietly.",
+    "today": "Trying a few examples by hand and hoping.",
+    "smallest": "A command that runs 50 saved examples on two models and shows what changed.",
+    "firstStep": "Ask five developers how they decided on their last model change.",
+    "fails": "Developers may prefer to build it themselves.",
+    "evidence": [
+      "gpt-6-3-astra",
+      "sora-closed"
+    ],
+    "trend": "open-models"
   }
 ]
