@@ -42,5 +42,77 @@
         ]
       }
     ]
+  },
+  {
+    "id": "learning",
+    "name": "How it learns",
+    "note": "The kind of feedback a system gets while it is being trained.",
+    "entries": [
+      {
+        "id": "supervised",
+        "name": "Learning from labelled examples",
+        "status": "",
+        "what": "The system sees questions together with the right answers.",
+        "example": "A phone that recognises a face after seeing named photos.",
+        "how": "It guesses, compares the guess with the answer, and adjusts its numbers to be less wrong.",
+        "strengths": "Accurate when there are many good labels.",
+        "limits": "Labels cost time, and mistakes in them are copied.",
+        "related": [
+          "narrow"
+        ]
+      },
+      {
+        "id": "unsupervised",
+        "name": "Finding groups without answers",
+        "status": "",
+        "what": "The system looks for structure in data that has no labels.",
+        "example": "A shop that finds groups of customers who buy alike.",
+        "how": "It measures how similar things are and puts close ones together.",
+        "strengths": "It needs no labels and can show patterns nobody asked about.",
+        "limits": "The groups may mean nothing, so a person has to judge them.",
+        "related": [
+          "supervised"
+        ]
+      },
+      {
+        "id": "self-supervised",
+        "name": "Learning by filling the gaps",
+        "status": "",
+        "what": "The system hides part of the data and learns to predict it.",
+        "example": "Predicting the next word, which is how language models are first trained.",
+        "how": "The text itself supplies the answer, so no one has to label it.",
+        "strengths": "It can learn from enormous amounts of text, images or sound.",
+        "limits": "It learns what is common, which is not always what is true or fair.",
+        "related": [
+          "supervised",
+          "unsupervised"
+        ]
+      },
+      {
+        "id": "reinforcement",
+        "name": "Learning by trial and reward",
+        "status": "",
+        "what": "The system tries actions and gets a score for the result.",
+        "example": "A program that becomes strong at chess by playing itself.",
+        "how": "Actions that led to a better score become more likely next time.",
+        "strengths": "It can find strategies no person taught it.",
+        "limits": "If the score is badly chosen, it learns to win the score instead of doing the job.",
+        "related": []
+      },
+      {
+        "id": "human-feedback",
+        "name": "Learning from people's preferences",
+        "status": "",
+        "what": "People compare answers, and the system learns which kind they prefer.",
+        "example": "A chatbot that answers politely instead of just continuing your sentence.",
+        "how": "A model of human preference gives the score, then trial and reward does the rest.",
+        "strengths": "It turns a text predictor into a useful assistant.",
+        "limits": "It can learn to please people when it should correct them.",
+        "related": [
+          "reinforcement",
+          "self-supervised"
+        ]
+      }
+    ]
   }
 ]
