@@ -5,6 +5,7 @@ import roadmap from '../data/study/roadmap.json'
 import { setUpDataControls } from './data-controls'
 import { AREAS, levelFor, studyOrder, weekPlan, type AreaId, type Level, type WeekType } from './diagnostic'
 import { byId, el, sourceLink } from './dom'
+import { mountLearn } from './study/learn'
 import { load, update, type Personal } from './store'
 
 openPage('study')
@@ -170,3 +171,4 @@ setUpDataControls(load)
 drawResults()
 drawWeek()
 drawRoadmap()
+mountLearn(byId('learn'))

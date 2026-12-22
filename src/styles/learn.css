@@ -1,0 +1,7 @@
+.map { position: relative; height: clamp(26rem, 74vh, 44rem); margin: 0 calc(-1 * clamp(1rem, 4vw, 3rem)); background: var(--ink); overflow: hidden; touch-action: pan-y; cursor: grab; user-select: none; }
+.map:active { cursor: grabbing; }
+.map canvas { width: 100%; height: 100%; display: block; }
+.map > button { position: absolute; left: 0; top: 0; border: 0; padding: 0.3rem 0.5rem; background: var(--ink); color: var(--paper); font: 750 clamp(0.8rem, 1.5vw, 1.35rem)/1 'Anybody Variable', sans-serif; white-space: nowrap; }
+.map > button:hover { background: var(--paper); color: var(--ink); }
+.map > button[aria-pressed='true'] { background: var(--signal); color: var(--ink); z-index: 1; }
+.turns { position: absolute; left: clamp(1rem, 4vw, 3rem); bottom: 1.2rem; display: flex; gap: 0.5rem; }
