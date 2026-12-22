@@ -38,7 +38,12 @@ export function App() {
   }))
 
   useEffect(() => {
-    const change = () => { setView(viewNow()); scrollTo(0, 0) }
+    const change = () => {
+      // The skip link points at the page itself, which is not another view.
+      if (location.hash === '#app') return
+      setView(viewNow())
+      scrollTo(0, 0)
+    }
     addEventListener('hashchange', change)
     return () => removeEventListener('hashchange', change)
   }, [])
