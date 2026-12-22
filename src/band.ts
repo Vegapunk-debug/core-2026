@@ -1,7 +1,7 @@
 import { EVENTS } from './events'
 import { blocksFor, type Block } from './world/blocks.ts'
 
-const FLOOR = [27, 24, 20], FAR = 44, STEP = 3.2
+const FLOOR: Block['colour'] = [27, 24, 20], STEP = 3.2
 const shade = (c: number[], k: number) => `rgb(${c.map((v) => Math.round(v * k)).join(' ')})`
 const ease = (t: number) => 1 - (1 - Math.min(1, Math.max(0, t))) ** 3
 
@@ -11,8 +11,6 @@ export function mountBand(host: HTMLElement, view: string): { show(id: string | 
   canvas.setAttribute('aria-hidden', 'true')
   host.prepend(canvas)
   const still = matchMedia('(prefers-reduced-motion: reduce)')
-  const floor: Block[] = []
-  for (let x = -FAR * 2; x <= FAR * 2; x++) for (let z = -FAR; z <= FAR; z++) floor.push({ x: x * STEP, z: z * STEP, low: 0, high: 0, wide: STEP - 0.35, deep: STEP - 0.35, colour: FLOOR as Block['colour'] })
 
   let blocks = blocksFor(view, EVENTS.length) ?? [], shown = view, began = performance.now(), frame = 0, seen = true, goal = { unit: 10, x: 0, y: 0 }
   let mouse = { x: -999, z: -999 }, target = mouse, unit = 10, midX = 0, midY = 0
@@ -34,6 +32,23 @@ export function mountBand(host: HTMLElement, view: string): { show(id: string | 
     }
     face([[x - w, top, z - d], [x + w, top, z - d], [x + w, top, z + d], [x - w, top, z + d]], shade(tone, 1 + near * (b.high ? 0.12 : 1.6)))
   }
+  /** Fills the band with floor and cuts the gaps between tiles as lines, so the floor reaches every edge at any size. */
+  const floor = () => {
+    const { width: w, height: h } = canvas, slope = 0.42 / 0.87, gap = STEP * unit * 0.84, shift = STEP * unit * 0.42
+    c!.fillStyle = shade(FLOOR, 1)
+    c!.fillRect(0, 0, w, h)
+    c!.beginPath()
+    for (const lean of [slope, -slope]) {
+      // Each line crosses the left edge at a height that repeats every gap.
+      const at = midY - lean * midX + shift, first = Math.floor((Math.min(0, -lean * w) - at) / gap)
+      for (let y = at + first * gap; y < Math.max(h, h - lean * w); y += gap) { c!.moveTo(0, y); c!.lineTo(w, y + lean * w) }
+    }
+    c!.strokeStyle = '#0E0D0B'
+    c!.lineWidth = unit * 0.3
+    c!.stroke()
+    const cx = Math.round(mouse.x / STEP), cz = Math.round(mouse.z / STEP)
+    if (Math.abs(cx) < 200) for (let x = cx - 4; x <= cx + 4; x++) for (let z = cz - 4; z <= cz + 4; z++) block({ x: x * STEP, z: z * STEP, low: 0, high: 0, wide: STEP - 0.35, deep: STEP - 0.35, colour: FLOOR }, 1)
+  }
   const draw = (now: number) => {
     frame = 0
     if (!c || !seen) return
@@ -41,13 +56,8 @@ export function mountBand(host: HTMLElement, view: string): { show(id: string | 
     midX += (goal.x - midX) * 0.14
     midY += (goal.y - midY) * 0.14
     mouse = { x: mouse.x + (target.x - mouse.x) * 0.16, z: mouse.z + (target.z - mouse.z) * 0.16 }
-    c.fillStyle = '#0E0D0B'
-    c.fillRect(0, 0, canvas.width, canvas.height)
+    floor()
     const time = still.matches ? 99 : (now - began) / 1000
-    for (const f of floor) {
-      const px = midX + (f.x - f.z) * unit * 0.87, py = midY + (f.x + f.z) * unit * 0.42
-      if (px > -40 && px < canvas.width + 40 && py > -40 && py < canvas.height + 40) block(f, 1)
-    }
     for (const b of blocks) block(b, ease((time - Math.hypot(b.x, b.z) * 0.018) / 0.9))
     if (time < 2.2 || Math.hypot(target.x - mouse.x, target.z - mouse.z) > 0.05) wake()
   }
