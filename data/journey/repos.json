@@ -1,0 +1,179 @@
+{
+  "checkedAt": "2026-12-22",
+  "repos": [
+    {
+      "name": "typing-test-app",
+      "url": "https://github.com/Vegapunk-debug/typing-test-app",
+      "created": "2025-05-02",
+      "pushed": "2026-01-29",
+      "languages": [
+        "JavaScript",
+        "CSS",
+        "HTML"
+      ],
+      "about": "A typing test in the browser.",
+      "skill": "product"
+    },
+    {
+      "name": "Ai-Maths-Project",
+      "url": "https://github.com/Vegapunk-debug/Ai-Maths-Project",
+      "created": "2025-05-04",
+      "pushed": "2025-05-04",
+      "languages": [
+        "Jupyter Notebook"
+      ],
+      "about": "A maths project in notebooks.",
+      "skill": "maths"
+    },
+    {
+      "name": "strader-the-trading-manager",
+      "url": "https://github.com/Vegapunk-debug/strader-the-trading-manager",
+      "created": "2025-12-12",
+      "pushed": "2026-02-26",
+      "languages": [
+        "JavaScript",
+        "CSS",
+        "HTML"
+      ],
+      "about": "Shows market data from a server in a React interface.",
+      "skill": "systems"
+    },
+    {
+      "name": "ShopOn",
+      "url": "https://github.com/Vegapunk-debug/ShopOn",
+      "created": "2026-01-19",
+      "pushed": "2026-05-10",
+      "languages": [
+        "JavaScript",
+        "Dockerfile",
+        "Shell",
+        "CSS",
+        "HTML"
+      ],
+      "about": "A shop with containers and automatic releases.",
+      "skill": "mlops"
+    },
+    {
+      "name": "public-abuse-reporting-system-justicex",
+      "url": "https://github.com/Vegapunk-debug/public-abuse-reporting-system-justicex",
+      "created": "2026-01-20",
+      "pushed": "2026-05-27",
+      "languages": [
+        "JavaScript",
+        "CSS",
+        "HTML"
+      ],
+      "about": "Lets people report abuse without giving their name, and follow the case.",
+      "skill": "security"
+    },
+    {
+      "name": "crud-app-backend-ts",
+      "url": "https://github.com/Vegapunk-debug/crud-app-backend-ts",
+      "created": "2026-02-01",
+      "pushed": "2026-02-07",
+      "languages": [
+        "TypeScript"
+      ],
+      "about": "A server split into controller, service and repository layers.",
+      "skill": "systems"
+    },
+    {
+      "name": "the-professor",
+      "url": "https://github.com/Vegapunk-debug/the-professor",
+      "created": "2026-02-03",
+      "pushed": "2026-06-04",
+      "languages": [
+        "TypeScript",
+        "JavaScript",
+        "CSS"
+      ],
+      "about": "Turns lecture notes into summaries and quizzes with a language model.",
+      "skill": "llms"
+    },
+    {
+      "name": "customer-churn-agentic-retention-system",
+      "url": "https://github.com/Vegapunk-debug/customer-churn-agentic-retention-system",
+      "created": "2026-02-06",
+      "pushed": "2026-04-20",
+      "languages": [
+        "Jupyter Notebook"
+      ],
+      "about": "Predicts which customers may leave, then drafts a plan to keep them. A team project.",
+      "skill": "ml"
+    },
+    {
+      "name": "cli-tool-node-typescript",
+      "url": "https://github.com/Vegapunk-debug/cli-tool-node-typescript",
+      "created": "2026-03-01",
+      "pushed": "2026-03-05",
+      "languages": [
+        "TypeScript",
+        "JavaScript"
+      ],
+      "about": "A command-line tool built from classes.",
+      "skill": "python"
+    },
+    {
+      "name": "autonomous-financial-advisor",
+      "url": "https://github.com/Vegapunk-debug/autonomous-financial-advisor",
+      "created": "2026-04-22",
+      "pushed": "2026-04-24",
+      "languages": [
+        "Python",
+        "JavaScript",
+        "HTML"
+      ],
+      "about": "An agent that explains how market news relates to a portfolio. Its README calls it an assignment.",
+      "skill": "llms"
+    },
+    {
+      "name": "snapcheck-vehicle-inspector",
+      "url": "https://github.com/Vegapunk-debug/snapcheck-vehicle-inspector",
+      "created": "2026-05-14",
+      "pushed": "2026-05-18",
+      "languages": [
+        "TypeScript",
+        "JavaScript",
+        "CSS",
+        "HTML"
+      ],
+      "about": "Runs seven checks on vehicle photos in the background.",
+      "skill": "systems"
+    },
+    {
+      "name": "ai-multi-modal-agent",
+      "url": "https://github.com/Vegapunk-debug/ai-multi-modal-agent",
+      "created": "2026-05-22",
+      "pushed": "2026-05-22",
+      "languages": [
+        "Python"
+      ],
+      "about": "A language tutor that listens and speaks. A take-home assignment.",
+      "skill": "evaluation"
+    },
+    {
+      "name": "admin-panel",
+      "url": "https://github.com/Vegapunk-debug/admin-panel",
+      "created": "2026-07-01",
+      "pushed": "2026-07-01",
+      "languages": [
+        "TypeScript",
+        "JavaScript",
+        "CSS"
+      ],
+      "about": "An admin page that looks up known software weaknesses.",
+      "skill": "security"
+    },
+    {
+      "name": "core-2026",
+      "url": "https://github.com/Vegapunk-debug/core-2026",
+      "created": "2026-12-22",
+      "pushed": "2026-12-22",
+      "languages": [
+        "TypeScript"
+      ],
+      "about": "This site.",
+      "skill": "dl"
+    }
+  ]
+}
